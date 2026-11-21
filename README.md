@@ -359,3 +359,10 @@ With Character Mode on, a wild Pokémon off your character's roster says so in i
 
 ### Fix: instant HP bar drew low-max-HP bars red (2026-11-14)
 The 2026-10-28 instant HP bar drew any Pokémon with under 48 max HP (most early-game Pokémon) as a nearly empty red bar at the start of a battle, and after every hit. The bar is now drawn at its real value and is still instant. Build 2026-11-14: `build/seaglass_cm.gba` sha1 `b492c53fc192820299b98d5f7441947c5a6c5200`, `build/seaglass_cm.bps` sha1 `d568cb7fea133cab08c0850ec70e178d747344b1` (round trip checked; differs from the old patch in 5 bytes). Save-compatible: on My Boy!, keep the old ROM and save, and load the new ROM under the same file name so the `.sav` carries over.
+
+### Roster change: the Pokémon Stadium games no longer count (2026-11-21)
+A Pokémon that a character used only in *Pokémon Stadium* or *Pokémon Stadium 2* is no longer on that character's
+roster. Anything they also have in a main-series game, the anime or the manga stays, and a whole evolution family stays
+if any member does. 28 characters lose 171 families in all (Kanto and Johto gym leaders, the Elite Four, the rivals and
+Team Rocket's executives). No character drops below the six-fully-evolved threshold here. The roster docs now show Eevee's evolutions as one "Eevee (any evolution)" entry; all of
+them are still allowed in the game. Build 2026-11-21: `build/seaglass_cm.gba` sha1 `9fc19ae84093a35ac5b589df5cfb294564373240`, `build/seaglass_cm.bps` sha1 `424c4b7910f67bd7a19034de39efb7b826053b0c` (round trip checked; every checker, negative test, guard and live layer pass). The legendary flag table (one dedicated flag per species) is unchanged, so saves keep their caught-legendary state.

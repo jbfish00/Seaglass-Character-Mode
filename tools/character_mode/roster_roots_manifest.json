@@ -1,9 +1,9 @@
 {
  "characters": 193,
- "total_roots": 1621,
+ "total_roots": 1450,
  "entry_size_bytes": 4,
  "roots_offset_bytes": 772,
- "blob_size_bytes": 4014,
+ "blob_size_bytes": 3672,
  "max_roots_per_character": 57,
  "empty_roster": [
   "Rowan",

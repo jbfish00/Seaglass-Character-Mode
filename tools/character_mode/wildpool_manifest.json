@@ -3,7 +3,7 @@
  "characters": [
   {
    "character": "Red",
-   "pool_size": 87,
+   "pool_size": 71,
    "pool": [
     {
      "species_id": 1,
@@ -101,16 +101,6 @@
      "min_level": 1
     },
     {
-     "species_id": 123,
-     "species": "Scyther",
-     "min_level": 1
-    },
-    {
-     "species_id": 128,
-     "species": "Tauros",
-     "min_level": 1
-    },
-    {
      "species_id": 129,
      "species": "Magikarp",
      "min_level": 1
@@ -128,26 +118,6 @@
     {
      "species_id": 140,
      "species": "Kabuto",
-     "min_level": 1
-    },
-    {
-     "species_id": 147,
-     "species": "Dratini",
-     "min_level": 1
-    },
-    {
-     "species_id": 152,
-     "species": "Chikorita",
-     "min_level": 1
-    },
-    {
-     "species_id": 155,
-     "species": "Cyndaquil",
-     "min_level": 1
-    },
-    {
-     "species_id": 158,
-     "species": "Totodile",
      "min_level": 1
     },
     {
@@ -169,11 +139,6 @@
      "species_id": 446,
      "species": "Munchlax",
      "min_level": 1
-    },
-    {
-     "species_id": 156,
-     "species": "Quilava",
-     "min_level": 14
     },
     {
      "species_id": 2,
@@ -198,11 +163,6 @@
     {
      "species_id": 33,
      "species": "Nidorino",
-     "min_level": 16
-    },
-    {
-     "species_id": 153,
-     "species": "Bayleef",
      "min_level": 16
     },
     {
@@ -251,11 +211,6 @@
      "min_level": 17
     },
     {
-     "species_id": 212,
-     "species": "Scizor",
-     "min_level": 17
-    },
-    {
      "species_id": 470,
      "species": "Leafeon",
      "min_level": 17
@@ -271,18 +226,8 @@
      "min_level": 17
     },
     {
-     "species_id": 900,
-     "species": "Kleavor",
-     "min_level": 17
-    },
-    {
      "species_id": 17,
      "species": "Pidgeotto",
-     "min_level": 18
-    },
-    {
-     "species_id": 159,
-     "species": "Croconaw",
      "min_level": 18
     },
     {
@@ -346,16 +291,6 @@
      "min_level": 30
     },
     {
-     "species_id": 148,
-     "species": "Dragonair",
-     "min_level": 30
-    },
-    {
-     "species_id": 160,
-     "species": "Feraligatr",
-     "min_level": 30
-    },
-    {
      "species_id": 85,
      "species": "Dodrio",
      "min_level": 31
@@ -363,11 +298,6 @@
     {
      "species_id": 3,
      "species": "Venusaur",
-     "min_level": 32
-    },
-    {
-     "species_id": 154,
-     "species": "Meganium",
      "min_level": 32
     },
     {
@@ -388,11 +318,6 @@
     {
      "species_id": 18,
      "species": "Pidgeot",
-     "min_level": 36
-    },
-    {
-     "species_id": 157,
-     "species": "Typhlosion",
      "min_level": 36
     },
     {
@@ -424,11 +349,6 @@
      "species_id": 71,
      "species": "Victreebel",
      "min_level": 53
-    },
-    {
-     "species_id": 149,
-     "species": "Dragonite",
-     "min_level": 55
     },
     {
      "species_id": 94,
@@ -540,7 +460,7 @@
   },
   {
    "character": "Blue",
-   "pool_size": 76,
+   "pool_size": 54,
    "pool": [
     {
      "species_id": 1,
@@ -588,11 +508,6 @@
      "min_level": 1
     },
     {
-     "species_id": 79,
-     "species": "Slowpoke",
-     "min_level": 1
-    },
-    {
      "species_id": 81,
      "species": "Magnemite",
      "min_level": 1
@@ -618,21 +533,6 @@
      "min_level": 1
     },
     {
-     "species_id": 116,
-     "species": "Horsea",
-     "min_level": 1
-    },
-    {
-     "species_id": 123,
-     "species": "Scyther",
-     "min_level": 1
-    },
-    {
-     "species_id": 127,
-     "species": "Pinsir",
-     "min_level": 1
-    },
-    {
      "species_id": 128,
      "species": "Tauros",
      "min_level": 1
@@ -653,33 +553,8 @@
      "min_level": 1
     },
     {
-     "species_id": 173,
-     "species": "Cleffa",
-     "min_level": 1
-    },
-    {
      "species_id": 214,
      "species": "Heracross",
-     "min_level": 1
-    },
-    {
-     "species_id": 220,
-     "species": "Swinub",
-     "min_level": 1
-    },
-    {
-     "species_id": 228,
-     "species": "Houndour",
-     "min_level": 1
-    },
-    {
-     "species_id": 239,
-     "species": "Elekid",
-     "min_level": 1
-    },
-    {
-     "species_id": 241,
-     "species": "Miltank",
      "min_level": 1
     },
     {
@@ -706,11 +581,6 @@
      "species_id": 64,
      "species": "Kadabra",
      "min_level": 16
-    },
-    {
-     "species_id": 35,
-     "species": "Clefairy",
-     "min_level": 17
     },
     {
      "species_id": 38,
@@ -758,16 +628,6 @@
      "min_level": 17
     },
     {
-     "species_id": 199,
-     "species": "Slowking",
-     "min_level": 17
-    },
-    {
-     "species_id": 212,
-     "species": "Scizor",
-     "min_level": 17
-    },
-    {
      "species_id": 470,
      "species": "Leafeon",
      "min_level": 17
@@ -780,11 +640,6 @@
     {
      "species_id": 700,
      "species": "Sylveon",
-     "min_level": 17
-    },
-    {
-     "species_id": 900,
-     "species": "Kleavor",
      "min_level": 17
     },
     {
@@ -803,11 +658,6 @@
      "min_level": 22
     },
     {
-     "species_id": 229,
-     "species": "Houndoom",
-     "min_level": 24
-    },
-    {
      "species_id": 93,
      "species": "Haunter",
      "min_level": 25
@@ -823,11 +673,6 @@
      "min_level": 30
     },
     {
-     "species_id": 125,
-     "species": "Electabuzz",
-     "min_level": 30
-    },
-    {
      "species_id": 247,
      "species": "Pupitar",
      "min_level": 30
@@ -836,16 +681,6 @@
      "species_id": 3,
      "species": "Venusaur",
      "min_level": 32
-    },
-    {
-     "species_id": 117,
-     "species": "Seadra",
-     "min_level": 32
-    },
-    {
-     "species_id": 221,
-     "species": "Piloswine",
-     "min_level": 33
     },
     {
      "species_id": 6,
@@ -863,11 +698,6 @@
      "min_level": 36
     },
     {
-     "species_id": 80,
-     "species": "Slowbro",
-     "min_level": 37
-    },
-    {
      "species_id": 112,
      "species": "Rhydon",
      "min_level": 42
@@ -876,11 +706,6 @@
      "species_id": 65,
      "species": "Alakazam",
      "min_level": 48
-    },
-    {
-     "species_id": 36,
-     "species": "Clefable",
-     "min_level": 49
     },
     {
      "species_id": 248,
@@ -903,21 +728,6 @@
      "min_level": 62
     },
     {
-     "species_id": 466,
-     "species": "Electivire",
-     "min_level": 62
-    },
-    {
-     "species_id": 230,
-     "species": "Kingdra",
-     "min_level": 64
-    },
-    {
-     "species_id": 473,
-     "species": "Mamoswine",
-     "min_level": 65
-    },
-    {
      "species_id": 464,
      "species": "Rhyperior",
      "min_level": 74
@@ -926,7 +736,7 @@
   },
   {
    "character": "Lance",
-   "pool_size": 39,
+   "pool_size": 26,
    "pool": [
     {
      "species_id": 4,
@@ -934,23 +744,8 @@
      "min_level": 1
     },
     {
-     "species_id": 58,
-     "species": "Growlithe",
-     "min_level": 1
-    },
-    {
-     "species_id": 95,
-     "species": "Onix",
-     "min_level": 1
-    },
-    {
      "species_id": 102,
      "species": "Exeggcute",
-     "min_level": 1
-    },
-    {
-     "species_id": 115,
-     "species": "Kangaskhan",
      "min_level": 1
     },
     {
@@ -979,16 +774,6 @@
      "min_level": 1
     },
     {
-     "species_id": 158,
-     "species": "Totodile",
-     "min_level": 1
-    },
-    {
-     "species_id": 239,
-     "species": "Elekid",
-     "min_level": 1
-    },
-    {
      "species_id": 246,
      "species": "Larvitar",
      "min_level": 1
@@ -1009,19 +794,9 @@
      "min_level": 1
     },
     {
-     "species_id": 446,
-     "species": "Munchlax",
-     "min_level": 1
-    },
-    {
      "species_id": 5,
      "species": "Charmeleon",
      "min_level": 16
-    },
-    {
-     "species_id": 59,
-     "species": "Arcanine",
-     "min_level": 17
     },
     {
      "species_id": 103,
@@ -1029,38 +804,13 @@
      "min_level": 17
     },
     {
-     "species_id": 143,
-     "species": "Snorlax",
-     "min_level": 17
-    },
-    {
-     "species_id": 208,
-     "species": "Steelix",
-     "min_level": 17
-    },
-    {
-     "species_id": 159,
-     "species": "Croconaw",
-     "min_level": 18
-    },
-    {
      "species_id": 130,
      "species": "Gyarados",
      "min_level": 20
     },
     {
-     "species_id": 125,
-     "species": "Electabuzz",
-     "min_level": 30
-    },
-    {
      "species_id": 148,
      "species": "Dragonair",
-     "min_level": 30
-    },
-    {
-     "species_id": 160,
-     "species": "Feraligatr",
      "min_level": 30
     },
     {
@@ -1114,11 +864,6 @@
      "min_level": 55
     },
     {
-     "species_id": 466,
-     "species": "Electivire",
-     "min_level": 62
-    },
-    {
      "species_id": 230,
      "species": "Kingdra",
      "min_level": 64
@@ -1127,7 +872,7 @@
   },
   {
    "character": "Lorelei",
-   "pool_size": 24,
+   "pool_size": 15,
    "pool": [
     {
      "species_id": 27,
@@ -1150,28 +895,8 @@
      "min_level": 1
     },
     {
-     "species_id": 102,
-     "species": "Exeggcute",
-     "min_level": 1
-    },
-    {
-     "species_id": 120,
-     "species": "Staryu",
-     "min_level": 1
-    },
-    {
      "species_id": 131,
      "species": "Lapras",
-     "min_level": 1
-    },
-    {
-     "species_id": 138,
-     "species": "Omanyte",
-     "min_level": 1
-    },
-    {
-     "species_id": 174,
-     "species": "Igglybuff",
      "min_level": 1
     },
     {
@@ -1185,23 +910,8 @@
      "min_level": 1
     },
     {
-     "species_id": 39,
-     "species": "Jigglypuff",
-     "min_level": 17
-    },
-    {
      "species_id": 91,
      "species": "Cloyster",
-     "min_level": 17
-    },
-    {
-     "species_id": 103,
-     "species": "Exeggutor",
-     "min_level": 17
-    },
-    {
-     "species_id": 121,
-     "species": "Starmie",
      "min_level": 17
     },
     {
@@ -1235,16 +945,6 @@
      "min_level": 37
     },
     {
-     "species_id": 139,
-     "species": "Omastar",
-     "min_level": 40
-    },
-    {
-     "species_id": 40,
-     "species": "Wigglytuff",
-     "min_level": 49
-    },
-    {
      "species_id": 473,
      "species": "Mamoswine",
      "min_level": 65
@@ -1253,18 +953,8 @@
   },
   {
    "character": "Bruno",
-   "pool_size": 46,
+   "pool_size": 25,
    "pool": [
-    {
-     "species_id": 7,
-     "species": "Squirtle",
-     "min_level": 1
-    },
-    {
-     "species_id": 56,
-     "species": "Mankey",
-     "min_level": 1
-    },
     {
      "species_id": 60,
      "species": "Poliwag",
@@ -1278,16 +968,6 @@
     {
      "species_id": 74,
      "species": "Geodude",
-     "min_level": 1
-    },
-    {
-     "species_id": 79,
-     "species": "Slowpoke",
-     "min_level": 1
-    },
-    {
-     "species_id": 88,
-     "species": "Grimer",
      "min_level": 1
     },
     {
@@ -1306,33 +986,8 @@
      "min_level": 1
     },
     {
-     "species_id": 111,
-     "species": "Rhyhorn",
-     "min_level": 1
-    },
-    {
-     "species_id": 115,
-     "species": "Kangaskhan",
-     "min_level": 1
-    },
-    {
      "species_id": 173,
      "species": "Cleffa",
-     "min_level": 1
-    },
-    {
-     "species_id": 209,
-     "species": "Snubbull",
-     "min_level": 1
-    },
-    {
-     "species_id": 214,
-     "species": "Heracross",
-     "min_level": 1
-    },
-    {
-     "species_id": 216,
-     "species": "Teddiursa",
      "min_level": 1
     },
     {
@@ -1344,11 +999,6 @@
      "species_id": 296,
      "species": "Makuhita",
      "min_level": 1
-    },
-    {
-     "species_id": 8,
-     "species": "Wartortle",
-     "min_level": 16
     },
     {
      "species_id": 35,
@@ -1363,11 +1013,6 @@
     {
      "species_id": 103,
      "species": "Exeggutor",
-     "min_level": 17
-    },
-    {
-     "species_id": 199,
-     "species": "Slowking",
      "min_level": 17
     },
     {
@@ -1391,11 +1036,6 @@
      "min_level": 20
     },
     {
-     "species_id": 210,
-     "species": "Granbull",
-     "min_level": 23
-    },
-    {
      "species_id": 297,
      "species": "Hariyama",
      "min_level": 24
@@ -1411,39 +1051,9 @@
      "min_level": 25
     },
     {
-     "species_id": 57,
-     "species": "Primeape",
-     "min_level": 28
-    },
-    {
      "species_id": 67,
      "species": "Machoke",
      "min_level": 28
-    },
-    {
-     "species_id": 217,
-     "species": "Ursaring",
-     "min_level": 30
-    },
-    {
-     "species_id": 9,
-     "species": "Blastoise",
-     "min_level": 36
-    },
-    {
-     "species_id": 80,
-     "species": "Slowbro",
-     "min_level": 37
-    },
-    {
-     "species_id": 89,
-     "species": "Muk",
-     "min_level": 38
-    },
-    {
-     "species_id": 112,
-     "species": "Rhydon",
-     "min_level": 42
     },
     {
      "species_id": 36,
@@ -1469,33 +1079,13 @@
      "species_id": 68,
      "species": "Machamp",
      "min_level": 60
-    },
-    {
-     "species_id": 1370,
-     "species": "Annihilape",
-     "min_level": 60
-    },
-    {
-     "species_id": 901,
-     "species": "Ursaluna",
-     "min_level": 62
-    },
-    {
-     "species_id": 464,
-     "species": "Rhyperior",
-     "min_level": 74
     }
    ]
   },
   {
    "character": "Agatha",
-   "pool_size": 26,
+   "pool_size": 17,
    "pool": [
-    {
-     "species_id": 1,
-     "species": "Bulbasaur",
-     "min_level": 1
-    },
     {
      "species_id": 23,
      "species": "Ekans",
@@ -1509,11 +1099,6 @@
     {
      "species_id": 63,
      "species": "Abra",
-     "min_level": 1
-    },
-    {
-     "species_id": 88,
-     "species": "Grimer",
      "min_level": 1
     },
     {
@@ -1532,24 +1117,9 @@
      "min_level": 1
     },
     {
-     "species_id": 129,
-     "species": "Magikarp",
-     "min_level": 1
-    },
-    {
      "species_id": 200,
      "species": "Misdreavus",
      "min_level": 1
-    },
-    {
-     "species_id": 238,
-     "species": "Smoochum",
-     "min_level": 1
-    },
-    {
-     "species_id": 2,
-     "species": "Ivysaur",
-     "min_level": 16
     },
     {
      "species_id": 64,
@@ -1567,11 +1137,6 @@
      "min_level": 17
     },
     {
-     "species_id": 130,
-     "species": "Gyarados",
-     "min_level": 20
-    },
-    {
      "species_id": 24,
      "species": "Arbok",
      "min_level": 22
@@ -1587,24 +1152,9 @@
      "min_level": 25
     },
     {
-     "species_id": 124,
-     "species": "Jynx",
-     "min_level": 30
-    },
-    {
-     "species_id": 3,
-     "species": "Venusaur",
-     "min_level": 32
-    },
-    {
      "species_id": 110,
      "species": "Weezing",
      "min_level": 35
-    },
-    {
-     "species_id": 89,
-     "species": "Muk",
-     "min_level": 38
     },
     {
      "species_id": 65,
@@ -1625,21 +1175,11 @@
   },
   {
    "character": "Koga",
-   "pool_size": 54,
+   "pool_size": 32,
    "pool": [
     {
      "species_id": 23,
      "species": "Ekans",
-     "min_level": 1
-    },
-    {
-     "species_id": 29,
-     "species": "Nidoran\u2640",
-     "min_level": 1
-    },
-    {
-     "species_id": 32,
-     "species": "Nidoran\u2642",
      "min_level": 1
     },
     {
@@ -1650,11 +1190,6 @@
     {
      "species_id": 41,
      "species": "Zubat",
-     "min_level": 1
-    },
-    {
-     "species_id": 46,
-     "species": "Paras",
      "min_level": 1
     },
     {
@@ -1678,11 +1213,6 @@
      "min_level": 1
     },
     {
-     "species_id": 96,
-     "species": "Drowzee",
-     "min_level": 1
-    },
-    {
      "species_id": 100,
      "species": "Voltorb",
      "min_level": 1
@@ -1698,18 +1228,8 @@
      "min_level": 1
     },
     {
-     "species_id": 114,
-     "species": "Tangela",
-     "min_level": 1
-    },
-    {
      "species_id": 123,
      "species": "Scyther",
-     "min_level": 1
-    },
-    {
-     "species_id": 131,
-     "species": "Lapras",
      "min_level": 1
     },
     {
@@ -1718,44 +1238,14 @@
      "min_level": 1
     },
     {
-     "species_id": 170,
-     "species": "Chinchou",
-     "min_level": 1
-    },
-    {
      "species_id": 204,
      "species": "Pineco",
-     "min_level": 1
-    },
-    {
-     "species_id": 207,
-     "species": "Gligar",
-     "min_level": 1
-    },
-    {
-     "species_id": 234,
-     "species": "Stantler",
-     "min_level": 1
-    },
-    {
-     "species_id": 240,
-     "species": "Magby",
      "min_level": 1
     },
     {
      "species_id": 316,
      "species": "Gulpin",
      "min_level": 1
-    },
-    {
-     "species_id": 30,
-     "species": "Nidorina",
-     "min_level": 16
-    },
-    {
-     "species_id": 33,
-     "species": "Nidorino",
-     "min_level": 16
     },
     {
      "species_id": 38,
@@ -1765,21 +1255,6 @@
     {
      "species_id": 212,
      "species": "Scizor",
-     "min_level": 17
-    },
-    {
-     "species_id": 465,
-     "species": "Tangrowth",
-     "min_level": 17
-    },
-    {
-     "species_id": 472,
-     "species": "Gliscor",
-     "min_level": 17
-    },
-    {
-     "species_id": 899,
-     "species": "Wyrdeer",
      "min_level": 17
     },
     {
@@ -1803,29 +1278,14 @@
      "min_level": 22
     },
     {
-     "species_id": 47,
-     "species": "Parasect",
-     "min_level": 24
-    },
-    {
      "species_id": 93,
      "species": "Haunter",
      "min_level": 25
     },
     {
-     "species_id": 97,
-     "species": "Hypno",
-     "min_level": 26
-    },
-    {
      "species_id": 317,
      "species": "Swalot",
      "min_level": 26
-    },
-    {
-     "species_id": 171,
-     "species": "Lanturn",
-     "min_level": 27
     },
     {
      "species_id": 73,
@@ -1835,11 +1295,6 @@
     {
      "species_id": 101,
      "species": "Electrode",
-     "min_level": 30
-    },
-    {
-     "species_id": 126,
-     "species": "Magmar",
      "min_level": 30
     },
     {
@@ -1868,16 +1323,6 @@
      "min_level": 42
     },
     {
-     "species_id": 31,
-     "species": "Nidoqueen",
-     "min_level": 48
-    },
-    {
-     "species_id": 34,
-     "species": "Nidoking",
-     "min_level": 48
-    },
-    {
      "species_id": 169,
      "species": "Crobat",
      "min_level": 54
@@ -1888,11 +1333,6 @@
      "min_level": 57
     },
     {
-     "species_id": 467,
-     "species": "Magmortar",
-     "min_level": 62
-    },
-    {
      "species_id": 464,
      "species": "Rhyperior",
      "min_level": 74
@@ -1901,7 +1341,7 @@
   },
   {
    "character": "Brock",
-   "pool_size": 55,
+   "pool_size": 40,
    "pool": [
     {
      "species_id": 37,
@@ -1919,18 +1359,8 @@
      "min_level": 1
     },
     {
-     "species_id": 50,
-     "species": "Diglett",
-     "min_level": 1
-    },
-    {
      "species_id": 74,
      "species": "Geodude",
-     "min_level": 1
-    },
-    {
-     "species_id": 79,
-     "species": "Slowpoke",
      "min_level": 1
     },
     {
@@ -1939,18 +1369,8 @@
      "min_level": 1
     },
     {
-     "species_id": 104,
-     "species": "Cubone",
-     "min_level": 1
-    },
-    {
      "species_id": 111,
      "species": "Rhyhorn",
-     "min_level": 1
-    },
-    {
-     "species_id": 127,
-     "species": "Pinsir",
      "min_level": 1
     },
     {
@@ -1971,26 +1391,6 @@
     {
      "species_id": 172,
      "species": "Pichu",
-     "min_level": 1
-    },
-    {
-     "species_id": 204,
-     "species": "Pineco",
-     "min_level": 1
-    },
-    {
-     "species_id": 213,
-     "species": "Shuckle",
-     "min_level": 1
-    },
-    {
-     "species_id": 214,
-     "species": "Heracross",
-     "min_level": 1
-    },
-    {
-     "species_id": 216,
-     "species": "Teddiursa",
      "min_level": 1
     },
     {
@@ -2044,11 +1444,6 @@
      "min_level": 17
     },
     {
-     "species_id": 105,
-     "species": "Marowak",
-     "min_level": 17
-    },
-    {
      "species_id": 113,
      "species": "Chansey",
      "min_level": 17
@@ -2056,11 +1451,6 @@
     {
      "species_id": 185,
      "species": "Sudowoodo",
-     "min_level": 17
-    },
-    {
-     "species_id": 199,
-     "species": "Slowking",
      "min_level": 17
     },
     {
@@ -2084,34 +1474,14 @@
      "min_level": 25
     },
     {
-     "species_id": 51,
-     "species": "Dugtrio",
-     "min_level": 26
-    },
-    {
-     "species_id": 217,
-     "species": "Ursaring",
-     "min_level": 30
-    },
-    {
      "species_id": 247,
      "species": "Pupitar",
      "min_level": 30
     },
     {
-     "species_id": 205,
-     "species": "Forretress",
-     "min_level": 31
-    },
-    {
      "species_id": 260,
      "species": "Swampert",
      "min_level": 36
-    },
-    {
-     "species_id": 80,
-     "species": "Slowbro",
-     "min_level": 37
     },
     {
      "species_id": 139,
@@ -2169,11 +1539,6 @@
      "min_level": 57
     },
     {
-     "species_id": 901,
-     "species": "Ursaluna",
-     "min_level": 62
-    },
-    {
      "species_id": 464,
      "species": "Rhyperior",
      "min_level": 74
@@ -2182,21 +1547,11 @@
   },
   {
    "character": "Misty",
-   "pool_size": 71,
+   "pool_size": 59,
    "pool": [
     {
      "species_id": 7,
      "species": "Squirtle",
-     "min_level": 1
-    },
-    {
-     "species_id": 29,
-     "species": "Nidoran\u2640",
-     "min_level": 1
-    },
-    {
-     "species_id": 50,
-     "species": "Diglett",
      "min_level": 1
     },
     {
@@ -2227,11 +1582,6 @@
     {
      "species_id": 90,
      "species": "Shellder",
-     "min_level": 1
-    },
-    {
-     "species_id": 102,
-     "species": "Exeggcute",
      "min_level": 1
     },
     {
@@ -2290,16 +1640,6 @@
      "min_level": 1
     },
     {
-     "species_id": 179,
-     "species": "Mareep",
-     "min_level": 1
-    },
-    {
-     "species_id": 191,
-     "species": "Sunkern",
-     "min_level": 1
-    },
-    {
      "species_id": 194,
      "species": "Wooper",
      "min_level": 1
@@ -2325,18 +1665,8 @@
      "min_level": 1
     },
     {
-     "species_id": 180,
-     "species": "Flaaffy",
-     "min_level": 15
-    },
-    {
      "species_id": 8,
      "species": "Wartortle",
-     "min_level": 16
-    },
-    {
-     "species_id": 30,
-     "species": "Nidorina",
      "min_level": 16
     },
     {
@@ -2347,11 +1677,6 @@
     {
      "species_id": 91,
      "species": "Cloyster",
-     "min_level": 17
-    },
-    {
-     "species_id": 103,
-     "species": "Exeggutor",
      "min_level": 17
     },
     {
@@ -2382,11 +1707,6 @@
     {
      "species_id": 183,
      "species": "Marill",
-     "min_level": 17
-    },
-    {
-     "species_id": 192,
-     "species": "Sunflora",
      "min_level": 17
     },
     {
@@ -2445,11 +1765,6 @@
      "min_level": 25
     },
     {
-     "species_id": 51,
-     "species": "Dugtrio",
-     "min_level": 26
-    },
-    {
      "species_id": 171,
      "species": "Lanturn",
      "min_level": 27
@@ -2462,11 +1777,6 @@
     {
      "species_id": 148,
      "species": "Dragonair",
-     "min_level": 30
-    },
-    {
-     "species_id": 181,
-     "species": "Ampharos",
      "min_level": 30
     },
     {
@@ -2505,11 +1815,6 @@
      "min_level": 40
     },
     {
-     "species_id": 31,
-     "species": "Nidoqueen",
-     "min_level": 48
-    },
-    {
      "species_id": 40,
      "species": "Wigglytuff",
      "min_level": 49
@@ -2543,7 +1848,7 @@
   },
   {
    "character": "Lt. Surge",
-   "pool_size": 52,
+   "pool_size": 38,
    "pool": [
     {
      "species_id": 25,
@@ -2556,18 +1861,8 @@
      "min_level": 1
     },
     {
-     "species_id": 69,
-     "species": "Bellsprout",
-     "min_level": 1
-    },
-    {
      "species_id": 81,
      "species": "Magnemite",
-     "min_level": 1
-    },
-    {
-     "species_id": 84,
-     "species": "Doduo",
      "min_level": 1
     },
     {
@@ -2586,16 +1881,6 @@
      "min_level": 1
     },
     {
-     "species_id": 108,
-     "species": "Lickitung",
-     "min_level": 1
-    },
-    {
-     "species_id": 114,
-     "species": "Tangela",
-     "min_level": 1
-    },
-    {
      "species_id": 116,
      "species": "Horsea",
      "min_level": 1
@@ -2603,11 +1888,6 @@
     {
      "species_id": 133,
      "species": "Eevee",
-     "min_level": 1
-    },
-    {
-     "species_id": 137,
-     "species": "Porygon",
      "min_level": 1
     },
     {
@@ -2623,11 +1903,6 @@
     {
      "species_id": 179,
      "species": "Mareep",
-     "min_level": 1
-    },
-    {
-     "species_id": 194,
-     "species": "Wooper",
      "min_level": 1
     },
     {
@@ -2676,21 +1951,6 @@
      "min_level": 17
     },
     {
-     "species_id": 233,
-     "species": "Porygon2",
-     "min_level": 17
-    },
-    {
-     "species_id": 463,
-     "species": "Lickilicky",
-     "min_level": 17
-    },
-    {
-     "species_id": 465,
-     "species": "Tangrowth",
-     "min_level": 17
-    },
-    {
      "species_id": 470,
      "species": "Leafeon",
      "min_level": 17
@@ -2704,16 +1964,6 @@
      "species_id": 700,
      "species": "Sylveon",
      "min_level": 17
-    },
-    {
-     "species_id": 195,
-     "species": "Quagsire",
-     "min_level": 20
-    },
-    {
-     "species_id": 70,
-     "species": "Weepinbell",
-     "min_level": 21
     },
     {
      "species_id": 61,
@@ -2756,11 +2006,6 @@
      "min_level": 30
     },
     {
-     "species_id": 85,
-     "species": "Dodrio",
-     "min_level": 31
-    },
-    {
      "species_id": 117,
      "species": "Seadra",
      "min_level": 32
@@ -2769,16 +2014,6 @@
      "species_id": 87,
      "species": "Dewgong",
      "min_level": 34
-    },
-    {
-     "species_id": 474,
-     "species": "Porygon\u30fcZ",
-     "min_level": 49
-    },
-    {
-     "species_id": 71,
-     "species": "Victreebel",
-     "min_level": 53
     },
     {
      "species_id": 62,
@@ -2809,16 +2044,11 @@
   },
   {
    "character": "Erika",
-   "pool_size": 50,
+   "pool_size": 41,
    "pool": [
     {
      "species_id": 1,
      "species": "Bulbasaur",
-     "min_level": 1
-    },
-    {
-     "species_id": 37,
-     "species": "Vulpix",
      "min_level": 1
     },
     {
@@ -2834,11 +2064,6 @@
     {
      "species_id": 69,
      "species": "Bellsprout",
-     "min_level": 1
-    },
-    {
-     "species_id": 86,
-     "species": "Seel",
      "min_level": 1
     },
     {
@@ -2887,16 +2112,6 @@
      "min_level": 1
     },
     {
-     "species_id": 440,
-     "species": "Happiny",
-     "min_level": 1
-    },
-    {
-     "species_id": 458,
-     "species": "Mantyke",
-     "min_level": 1
-    },
-    {
      "species_id": 274,
      "species": "Nuzleaf",
      "min_level": 14
@@ -2912,11 +2127,6 @@
      "min_level": 17
     },
     {
-     "species_id": 38,
-     "species": "Ninetales",
-     "min_level": 17
-    },
-    {
      "species_id": 103,
      "species": "Exeggutor",
      "min_level": 17
@@ -2924,11 +2134,6 @@
     {
      "species_id": 105,
      "species": "Marowak",
-     "min_level": 17
-    },
-    {
-     "species_id": 113,
-     "species": "Chansey",
      "min_level": 17
     },
     {
@@ -2954,11 +2159,6 @@
     {
      "species_id": 197,
      "species": "Umbreon",
-     "min_level": 17
-    },
-    {
-     "species_id": 226,
-     "species": "Mantine",
      "min_level": 17
     },
     {
@@ -3017,11 +2217,6 @@
      "min_level": 32
     },
     {
-     "species_id": 87,
-     "species": "Dewgong",
-     "min_level": 34
-    },
-    {
      "species_id": 346,
      "species": "Cradily",
      "min_level": 40
@@ -3034,11 +2229,6 @@
     {
      "species_id": 36,
      "species": "Clefable",
-     "min_level": 49
-    },
-    {
-     "species_id": 242,
-     "species": "Blissey",
      "min_level": 49
     },
     {
@@ -3065,13 +2255,8 @@
   },
   {
    "character": "Sabrina",
-   "pool_size": 56,
+   "pool_size": 40,
    "pool": [
-    {
-     "species_id": 27,
-     "species": "Sandshrew",
-     "min_level": 1
-    },
     {
      "species_id": 48,
      "species": "Venonat",
@@ -3113,26 +2298,6 @@
      "min_level": 1
     },
     {
-     "species_id": 155,
-     "species": "Cyndaquil",
-     "min_level": 1
-    },
-    {
-     "species_id": 161,
-     "species": "Sentret",
-     "min_level": 1
-    },
-    {
-     "species_id": 174,
-     "species": "Igglybuff",
-     "min_level": 1
-    },
-    {
-     "species_id": 236,
-     "species": "Tyrogue",
-     "min_level": 1
-    },
-    {
      "species_id": 238,
      "species": "Smoochum",
      "min_level": 1
@@ -3158,21 +2323,6 @@
      "min_level": 1
     },
     {
-     "species_id": 446,
-     "species": "Munchlax",
-     "min_level": 1
-    },
-    {
-     "species_id": 156,
-     "species": "Quilava",
-     "min_level": 14
-    },
-    {
-     "species_id": 162,
-     "species": "Furret",
-     "min_level": 15
-    },
-    {
      "species_id": 202,
      "species": "Wobbuffet",
      "min_level": 15
@@ -3181,11 +2331,6 @@
      "species_id": 64,
      "species": "Kadabra",
      "min_level": 16
-    },
-    {
-     "species_id": 39,
-     "species": "Jigglypuff",
-     "min_level": 17
     },
     {
      "species_id": 103,
@@ -3205,11 +2350,6 @@
     {
      "species_id": 136,
      "species": "Flareon",
-     "min_level": 17
-    },
-    {
-     "species_id": 143,
-     "species": "Snorlax",
      "min_level": 17
     },
     {
@@ -3258,21 +2398,6 @@
      "min_level": 17
     },
     {
-     "species_id": 106,
-     "species": "Hitmonlee",
-     "min_level": 20
-    },
-    {
-     "species_id": 107,
-     "species": "Hitmonchan",
-     "min_level": 20
-    },
-    {
-     "species_id": 237,
-     "species": "Hitmontop",
-     "min_level": 20
-    },
-    {
      "species_id": 281,
      "species": "Kirlia",
      "min_level": 20
@@ -3281,11 +2406,6 @@
      "species_id": 375,
      "species": "Metang",
      "min_level": 20
-    },
-    {
-     "species_id": 28,
-     "species": "Sandslash",
-     "min_level": 22
     },
     {
      "species_id": 93,
@@ -3313,11 +2433,6 @@
      "min_level": 31
     },
     {
-     "species_id": 157,
-     "species": "Typhlosion",
-     "min_level": 36
-    },
-    {
      "species_id": 80,
      "species": "Slowbro",
      "min_level": 37
@@ -3333,11 +2448,6 @@
      "min_level": 48
     },
     {
-     "species_id": 40,
-     "species": "Wigglytuff",
-     "min_level": 49
-    },
-    {
      "species_id": 475,
      "species": "Gallade",
      "min_level": 52
@@ -3351,7 +2461,7 @@
   },
   {
    "character": "Blaine",
-   "pool_size": 58,
+   "pool_size": 44,
    "pool": [
     {
      "species_id": 4,
@@ -3361,16 +2471,6 @@
     {
      "species_id": 37,
      "species": "Vulpix",
-     "min_level": 1
-    },
-    {
-     "species_id": 43,
-     "species": "Oddish",
-     "min_level": 1
-    },
-    {
-     "species_id": 46,
-     "species": "Paras",
      "min_level": 1
     },
     {
@@ -3409,16 +2509,6 @@
      "min_level": 1
     },
     {
-     "species_id": 114,
-     "species": "Tangela",
-     "min_level": 1
-    },
-    {
-     "species_id": 115,
-     "species": "Kangaskhan",
-     "min_level": 1
-    },
-    {
      "species_id": 133,
      "species": "Eevee",
      "min_level": 1
@@ -3431,11 +2521,6 @@
     {
      "species_id": 218,
      "species": "Slugma",
-     "min_level": 1
-    },
-    {
-     "species_id": 223,
-     "species": "Remoraid",
      "min_level": 1
     },
     {
@@ -3459,11 +2544,6 @@
      "min_level": 1
     },
     {
-     "species_id": 440,
-     "species": "Happiny",
-     "min_level": 1
-    },
-    {
      "species_id": 5,
      "species": "Charmeleon",
      "min_level": 16
@@ -3481,11 +2561,6 @@
     {
      "species_id": 59,
      "species": "Arcanine",
-     "min_level": 17
-    },
-    {
-     "species_id": 113,
-     "species": "Chansey",
      "min_level": 17
     },
     {
@@ -3514,11 +2589,6 @@
      "min_level": 17
     },
     {
-     "species_id": 465,
-     "species": "Tangrowth",
-     "min_level": 17
-    },
-    {
      "species_id": 470,
      "species": "Leafeon",
      "min_level": 17
@@ -3534,16 +2604,6 @@
      "min_level": 17
     },
     {
-     "species_id": 44,
-     "species": "Gloom",
-     "min_level": 21
-    },
-    {
-     "species_id": 47,
-     "species": "Parasect",
-     "min_level": 24
-    },
-    {
      "species_id": 229,
      "species": "Houndoom",
      "min_level": 24
@@ -3551,11 +2611,6 @@
     {
      "species_id": 75,
      "species": "Graveler",
-     "min_level": 25
-    },
-    {
-     "species_id": 224,
-     "species": "Octillery",
      "min_level": 25
     },
     {
@@ -3609,21 +2664,6 @@
      "min_level": 49
     },
     {
-     "species_id": 242,
-     "species": "Blissey",
-     "min_level": 49
-    },
-    {
-     "species_id": 45,
-     "species": "Vileplume",
-     "min_level": 53
-    },
-    {
-     "species_id": 182,
-     "species": "Bellossom",
-     "min_level": 53
-    },
-    {
      "species_id": 76,
      "species": "Golem",
      "min_level": 57
@@ -3647,7 +2687,7 @@
   },
   {
    "character": "Giovanni",
-   "pool_size": 49,
+   "pool_size": 45,
    "pool": [
     {
      "species_id": 4,
@@ -3700,11 +2740,6 @@
      "min_level": 1
     },
     {
-     "species_id": 92,
-     "species": "Gastly",
-     "min_level": 1
-    },
-    {
      "species_id": 95,
      "species": "Onix",
      "min_level": 1
@@ -3737,11 +2772,6 @@
     {
      "species_id": 115,
      "species": "Kangaskhan",
-     "min_level": 1
-    },
-    {
-     "species_id": 128,
-     "species": "Tauros",
      "min_level": 1
     },
     {
@@ -3825,11 +2855,6 @@
      "min_level": 25
     },
     {
-     "species_id": 93,
-     "species": "Haunter",
-     "min_level": 25
-    },
-    {
      "species_id": 51,
      "species": "Dugtrio",
      "min_level": 26
@@ -3877,11 +2902,6 @@
     {
      "species_id": 76,
      "species": "Golem",
-     "min_level": 57
-    },
-    {
-     "species_id": 94,
-     "species": "Gengar",
      "min_level": 57
     },
     {
@@ -5427,31 +4447,16 @@
   },
   {
    "character": "Will",
-   "pool_size": 42,
+   "pool_size": 18,
    "pool": [
-    {
-     "species_id": 63,
-     "species": "Abra",
-     "min_level": 1
-    },
     {
      "species_id": 79,
      "species": "Slowpoke",
      "min_level": 1
     },
     {
-     "species_id": 96,
-     "species": "Drowzee",
-     "min_level": 1
-    },
-    {
      "species_id": 102,
      "species": "Exeggcute",
-     "min_level": 1
-    },
-    {
-     "species_id": 133,
-     "species": "Eevee",
      "min_level": 1
     },
     {
@@ -5465,18 +4470,8 @@
      "min_level": 1
     },
     {
-     "species_id": 203,
-     "species": "Girafarig",
-     "min_level": 1
-    },
-    {
      "species_id": 238,
      "species": "Smoochum",
-     "min_level": 1
-    },
-    {
-     "species_id": 239,
-     "species": "Elekid",
      "min_level": 1
     },
     {
@@ -5490,21 +4485,6 @@
      "min_level": 1
     },
     {
-     "species_id": 440,
-     "species": "Happiny",
-     "min_level": 1
-    },
-    {
-     "species_id": 458,
-     "species": "Mantyke",
-     "min_level": 1
-    },
-    {
-     "species_id": 64,
-     "species": "Kadabra",
-     "min_level": 16
-    },
-    {
      "species_id": 35,
      "species": "Clefairy",
      "min_level": 17
@@ -5515,63 +4495,8 @@
      "min_level": 17
     },
     {
-     "species_id": 113,
-     "species": "Chansey",
-     "min_level": 17
-    },
-    {
-     "species_id": 134,
-     "species": "Vaporeon",
-     "min_level": 17
-    },
-    {
-     "species_id": 135,
-     "species": "Jolteon",
-     "min_level": 17
-    },
-    {
-     "species_id": 136,
-     "species": "Flareon",
-     "min_level": 17
-    },
-    {
-     "species_id": 196,
-     "species": "Espeon",
-     "min_level": 17
-    },
-    {
-     "species_id": 197,
-     "species": "Umbreon",
-     "min_level": 17
-    },
-    {
      "species_id": 199,
      "species": "Slowking",
-     "min_level": 17
-    },
-    {
-     "species_id": 226,
-     "species": "Mantine",
-     "min_level": 17
-    },
-    {
-     "species_id": 470,
-     "species": "Leafeon",
-     "min_level": 17
-    },
-    {
-     "species_id": 471,
-     "species": "Glaceon",
-     "min_level": 17
-    },
-    {
-     "species_id": 700,
-     "species": "Sylveon",
-     "min_level": 17
-    },
-    {
-     "species_id": 1372,
-     "species": "Farigiraf",
      "min_level": 17
     },
     {
@@ -5585,18 +4510,8 @@
      "min_level": 25
     },
     {
-     "species_id": 97,
-     "species": "Hypno",
-     "min_level": 26
-    },
-    {
      "species_id": 124,
      "species": "Jynx",
-     "min_level": 30
-    },
-    {
-     "species_id": 125,
-     "species": "Electabuzz",
      "min_level": 30
     },
     {
@@ -5615,35 +4530,20 @@
      "min_level": 37
     },
     {
-     "species_id": 65,
-     "species": "Alakazam",
-     "min_level": 48
-    },
-    {
      "species_id": 36,
      "species": "Clefable",
-     "min_level": 49
-    },
-    {
-     "species_id": 242,
-     "species": "Blissey",
      "min_level": 49
     },
     {
      "species_id": 475,
      "species": "Gallade",
      "min_level": 52
-    },
-    {
-     "species_id": 466,
-     "species": "Electivire",
-     "min_level": 62
     }
    ]
   },
   {
    "character": "Karen",
-   "pool_size": 38,
+   "pool_size": 23,
    "pool": [
     {
      "species_id": 43,
@@ -5651,28 +4551,8 @@
      "min_level": 1
     },
     {
-     "species_id": 52,
-     "species": "Meowth",
-     "min_level": 1
-    },
-    {
-     "species_id": 69,
-     "species": "Bellsprout",
-     "min_level": 1
-    },
-    {
-     "species_id": 79,
-     "species": "Slowpoke",
-     "min_level": 1
-    },
-    {
      "species_id": 92,
      "species": "Gastly",
-     "min_level": 1
-    },
-    {
-     "species_id": 100,
-     "species": "Voltorb",
      "min_level": 1
     },
     {
@@ -5686,11 +4566,6 @@
      "min_level": 1
     },
     {
-     "species_id": 200,
-     "species": "Misdreavus",
-     "min_level": 1
-    },
-    {
      "species_id": 215,
      "species": "Sneasel",
      "min_level": 1
@@ -5698,11 +4573,6 @@
     {
      "species_id": 228,
      "species": "Houndour",
-     "min_level": 1
-    },
-    {
-     "species_id": 240,
-     "species": "Magby",
      "min_level": 1
     },
     {
@@ -5736,16 +4606,6 @@
      "min_level": 17
     },
     {
-     "species_id": 199,
-     "species": "Slowking",
-     "min_level": 17
-    },
-    {
-     "species_id": 429,
-     "species": "Mismagius",
-     "min_level": 17
-    },
-    {
      "species_id": 430,
      "species": "Honchkrow",
      "min_level": 17
@@ -5776,11 +4636,6 @@
      "min_level": 21
     },
     {
-     "species_id": 70,
-     "species": "Weepinbell",
-     "min_level": 21
-    },
-    {
      "species_id": 229,
      "species": "Houndoom",
      "min_level": 24
@@ -5791,33 +4646,8 @@
      "min_level": 25
     },
     {
-     "species_id": 53,
-     "species": "Persian",
-     "min_level": 28
-    },
-    {
-     "species_id": 101,
-     "species": "Electrode",
-     "min_level": 30
-    },
-    {
-     "species_id": 126,
-     "species": "Magmar",
-     "min_level": 30
-    },
-    {
-     "species_id": 80,
-     "species": "Slowbro",
-     "min_level": 37
-    },
-    {
      "species_id": 45,
      "species": "Vileplume",
-     "min_level": 53
-    },
-    {
-     "species_id": 71,
-     "species": "Victreebel",
      "min_level": 53
     },
     {
@@ -5829,17 +4659,12 @@
      "species_id": 94,
      "species": "Gengar",
      "min_level": 57
-    },
-    {
-     "species_id": 467,
-     "species": "Magmortar",
-     "min_level": 62
     }
    ]
   },
   {
    "character": "Janine",
-   "pool_size": 41,
+   "pool_size": 23,
    "pool": [
     {
      "species_id": 23,
@@ -5877,38 +4702,13 @@
      "min_level": 1
     },
     {
-     "species_id": 133,
-     "species": "Eevee",
-     "min_level": 1
-    },
-    {
-     "species_id": 152,
-     "species": "Chikorita",
-     "min_level": 1
-    },
-    {
      "species_id": 167,
      "species": "Spinarak",
      "min_level": 1
     },
     {
-     "species_id": 203,
-     "species": "Girafarig",
-     "min_level": 1
-    },
-    {
      "species_id": 204,
      "species": "Pineco",
-     "min_level": 1
-    },
-    {
-     "species_id": 207,
-     "species": "Gligar",
-     "min_level": 1
-    },
-    {
-     "species_id": 234,
-     "species": "Stantler",
      "min_level": 1
     },
     {
@@ -5922,68 +4722,8 @@
      "min_level": 16
     },
     {
-     "species_id": 153,
-     "species": "Bayleef",
-     "min_level": 16
-    },
-    {
-     "species_id": 134,
-     "species": "Vaporeon",
-     "min_level": 17
-    },
-    {
-     "species_id": 135,
-     "species": "Jolteon",
-     "min_level": 17
-    },
-    {
-     "species_id": 136,
-     "species": "Flareon",
-     "min_level": 17
-    },
-    {
-     "species_id": 196,
-     "species": "Espeon",
-     "min_level": 17
-    },
-    {
-     "species_id": 197,
-     "species": "Umbreon",
-     "min_level": 17
-    },
-    {
      "species_id": 315,
      "species": "Roselia",
-     "min_level": 17
-    },
-    {
-     "species_id": 470,
-     "species": "Leafeon",
-     "min_level": 17
-    },
-    {
-     "species_id": 471,
-     "species": "Glaceon",
-     "min_level": 17
-    },
-    {
-     "species_id": 472,
-     "species": "Gliscor",
-     "min_level": 17
-    },
-    {
-     "species_id": 700,
-     "species": "Sylveon",
-     "min_level": 17
-    },
-    {
-     "species_id": 899,
-     "species": "Wyrdeer",
-     "min_level": 17
-    },
-    {
-     "species_id": 1372,
-     "species": "Farigiraf",
      "min_level": 17
     },
     {
@@ -6017,11 +4757,6 @@
      "min_level": 31
     },
     {
-     "species_id": 154,
-     "species": "Meganium",
-     "min_level": 32
-    },
-    {
      "species_id": 110,
      "species": "Weezing",
      "min_level": 35
@@ -6050,7 +4785,7 @@
   },
   {
    "character": "Falkner",
-   "pool_size": 31,
+   "pool_size": 29,
    "pool": [
     {
      "species_id": 4,
@@ -6103,11 +4838,6 @@
      "min_level": 1
     },
     {
-     "species_id": 207,
-     "species": "Gligar",
-     "min_level": 1
-    },
-    {
      "species_id": 225,
      "species": "Delibird",
      "min_level": 1
@@ -6140,11 +4870,6 @@
     {
      "species_id": 430,
      "species": "Honchkrow",
-     "min_level": 17
-    },
-    {
-     "species_id": 472,
-     "species": "Gliscor",
      "min_level": 17
     },
     {
@@ -6211,7 +4936,7 @@
   },
   {
    "character": "Bugsy",
-   "pool_size": 35,
+   "pool_size": 23,
    "pool": [
     {
      "species_id": 10,
@@ -6221,16 +4946,6 @@
     {
      "species_id": 13,
      "species": "Weedle",
-     "min_level": 1
-    },
-    {
-     "species_id": 19,
-     "species": "Rattata",
-     "min_level": 1
-    },
-    {
-     "species_id": 69,
-     "species": "Bellsprout",
      "min_level": 1
     },
     {
@@ -6254,11 +4969,6 @@
      "min_level": 1
     },
     {
-     "species_id": 194,
-     "species": "Wooper",
-     "min_level": 1
-    },
-    {
      "species_id": 204,
      "species": "Pineco",
      "min_level": 1
@@ -6274,11 +4984,6 @@
      "min_level": 1
     },
     {
-     "species_id": 246,
-     "species": "Larvitar",
-     "min_level": 1
-    },
-    {
      "species_id": 290,
      "species": "Nincada",
      "min_level": 1
@@ -6286,11 +4991,6 @@
     {
      "species_id": 347,
      "species": "Anorith",
-     "min_level": 1
-    },
-    {
-     "species_id": 438,
-     "species": "Bonsly",
      "min_level": 1
     },
     {
@@ -6314,11 +5014,6 @@
      "min_level": 10
     },
     {
-     "species_id": 185,
-     "species": "Sudowoodo",
-     "min_level": 17
-    },
-    {
      "species_id": 212,
      "species": "Scizor",
      "min_level": 17
@@ -6339,34 +5034,14 @@
      "min_level": 17
     },
     {
-     "species_id": 20,
-     "species": "Raticate",
-     "min_level": 20
-    },
-    {
-     "species_id": 195,
-     "species": "Quagsire",
-     "min_level": 20
-    },
-    {
      "species_id": 291,
      "species": "Ninjask",
      "min_level": 20
     },
     {
-     "species_id": 70,
-     "species": "Weepinbell",
-     "min_level": 21
-    },
-    {
      "species_id": 168,
      "species": "Ariados",
      "min_level": 22
-    },
-    {
-     "species_id": 247,
-     "species": "Pupitar",
-     "min_level": 30
     },
     {
      "species_id": 205,
@@ -6377,22 +5052,12 @@
      "species_id": 348,
      "species": "Armaldo",
      "min_level": 40
-    },
-    {
-     "species_id": 71,
-     "species": "Victreebel",
-     "min_level": 53
-    },
-    {
-     "species_id": 248,
-     "species": "Tyranitar",
-     "min_level": 55
     }
    ]
   },
   {
    "character": "Whitney",
-   "pool_size": 44,
+   "pool_size": 32,
    "pool": [
     {
      "species_id": 29,
@@ -6400,23 +5065,8 @@
      "min_level": 1
     },
     {
-     "species_id": 43,
-     "species": "Oddish",
-     "min_level": 1
-    },
-    {
-     "species_id": 52,
-     "species": "Meowth",
-     "min_level": 1
-    },
-    {
      "species_id": 54,
      "species": "Psyduck",
-     "min_level": 1
-    },
-    {
-     "species_id": 84,
-     "species": "Doduo",
      "min_level": 1
     },
     {
@@ -6457,16 +5107,6 @@
     {
      "species_id": 216,
      "species": "Teddiursa",
-     "min_level": 1
-    },
-    {
-     "species_id": 231,
-     "species": "Phanpy",
-     "min_level": 1
-    },
-    {
-     "species_id": 234,
-     "species": "Stantler",
      "min_level": 1
     },
     {
@@ -6530,29 +5170,9 @@
      "min_level": 17
     },
     {
-     "species_id": 899,
-     "species": "Wyrdeer",
-     "min_level": 17
-    },
-    {
      "species_id": 1372,
      "species": "Farigiraf",
      "min_level": 17
-    },
-    {
-     "species_id": 44,
-     "species": "Gloom",
-     "min_level": 21
-    },
-    {
-     "species_id": 232,
-     "species": "Donphan",
-     "min_level": 25
-    },
-    {
-     "species_id": 53,
-     "species": "Persian",
-     "min_level": 28
     },
     {
      "species_id": 126,
@@ -6563,11 +5183,6 @@
      "species_id": 217,
      "species": "Ursaring",
      "min_level": 30
-    },
-    {
-     "species_id": 85,
-     "species": "Dodrio",
-     "min_level": 31
     },
     {
      "species_id": 55,
@@ -6595,16 +5210,6 @@
      "min_level": 49
     },
     {
-     "species_id": 45,
-     "species": "Vileplume",
-     "min_level": 53
-    },
-    {
-     "species_id": 182,
-     "species": "Bellossom",
-     "min_level": 53
-    },
-    {
      "species_id": 467,
      "species": "Magmortar",
      "min_level": 62
@@ -6618,7 +5223,7 @@
   },
   {
    "character": "Morty",
-   "pool_size": 34,
+   "pool_size": 19,
    "pool": [
     {
      "species_id": 92,
@@ -6626,33 +5231,8 @@
      "min_level": 1
     },
     {
-     "species_id": 102,
-     "species": "Exeggcute",
-     "min_level": 1
-    },
-    {
-     "species_id": 104,
-     "species": "Cubone",
-     "min_level": 1
-    },
-    {
-     "species_id": 131,
-     "species": "Lapras",
-     "min_level": 1
-    },
-    {
      "species_id": 155,
      "species": "Cyndaquil",
-     "min_level": 1
-    },
-    {
-     "species_id": 163,
-     "species": "Hoothoot",
-     "min_level": 1
-    },
-    {
-     "species_id": 167,
-     "species": "Spinarak",
      "min_level": 1
     },
     {
@@ -6663,11 +5243,6 @@
     {
      "species_id": 203,
      "species": "Girafarig",
-     "min_level": 1
-    },
-    {
-     "species_id": 209,
-     "species": "Snubbull",
      "min_level": 1
     },
     {
@@ -6691,39 +5266,9 @@
      "min_level": 1
     },
     {
-     "species_id": 438,
-     "species": "Bonsly",
-     "min_level": 1
-    },
-    {
-     "species_id": 458,
-     "species": "Mantyke",
-     "min_level": 1
-    },
-    {
      "species_id": 156,
      "species": "Quilava",
      "min_level": 14
-    },
-    {
-     "species_id": 103,
-     "species": "Exeggutor",
-     "min_level": 17
-    },
-    {
-     "species_id": 105,
-     "species": "Marowak",
-     "min_level": 17
-    },
-    {
-     "species_id": 185,
-     "species": "Sudowoodo",
-     "min_level": 17
-    },
-    {
-     "species_id": 226,
-     "species": "Mantine",
-     "min_level": 17
     },
     {
      "species_id": 429,
@@ -6739,21 +5284,6 @@
      "species_id": 1372,
      "species": "Farigiraf",
      "min_level": 17
-    },
-    {
-     "species_id": 164,
-     "species": "Noctowl",
-     "min_level": 20
-    },
-    {
-     "species_id": 168,
-     "species": "Ariados",
-     "min_level": 22
-    },
-    {
-     "species_id": 210,
-     "species": "Granbull",
-     "min_level": 23
     },
     {
      "species_id": 93,
@@ -6794,13 +5324,8 @@
   },
   {
    "character": "Chuck",
-   "pool_size": 30,
+   "pool_size": 18,
    "pool": [
-    {
-     "species_id": 27,
-     "species": "Sandshrew",
-     "min_level": 1
-    },
     {
      "species_id": 56,
      "species": "Mankey",
@@ -6814,26 +5339,6 @@
     {
      "species_id": 66,
      "species": "Machop",
-     "min_level": 1
-    },
-    {
-     "species_id": 96,
-     "species": "Drowzee",
-     "min_level": 1
-    },
-    {
-     "species_id": 179,
-     "species": "Mareep",
-     "min_level": 1
-    },
-    {
-     "species_id": 209,
-     "species": "Snubbull",
-     "min_level": 1
-    },
-    {
-     "species_id": 216,
-     "species": "Teddiursa",
      "min_level": 1
     },
     {
@@ -6852,11 +5357,6 @@
      "min_level": 1
     },
     {
-     "species_id": 180,
-     "species": "Flaaffy",
-     "min_level": 15
-    },
-    {
      "species_id": 106,
      "species": "Hitmonlee",
      "min_level": 20
@@ -6872,16 +5372,6 @@
      "min_level": 20
     },
     {
-     "species_id": 28,
-     "species": "Sandslash",
-     "min_level": 22
-    },
-    {
-     "species_id": 210,
-     "species": "Granbull",
-     "min_level": 23
-    },
-    {
      "species_id": 286,
      "species": "Breloom",
      "min_level": 23
@@ -6892,11 +5382,6 @@
      "min_level": 25
     },
     {
-     "species_id": 97,
-     "species": "Hypno",
-     "min_level": 26
-    },
-    {
      "species_id": 57,
      "species": "Primeape",
      "min_level": 28
@@ -6905,16 +5390,6 @@
      "species_id": 67,
      "species": "Machoke",
      "min_level": 28
-    },
-    {
-     "species_id": 181,
-     "species": "Ampharos",
-     "min_level": 30
-    },
-    {
-     "species_id": 217,
-     "species": "Ursaring",
-     "min_level": 30
     },
     {
      "species_id": 308,
@@ -6940,31 +5415,16 @@
      "species_id": 1370,
      "species": "Annihilape",
      "min_level": 60
-    },
-    {
-     "species_id": 901,
-     "species": "Ursaluna",
-     "min_level": 62
     }
    ]
   },
   {
    "character": "Jasmine",
-   "pool_size": 34,
+   "pool_size": 21,
    "pool": [
     {
      "species_id": 7,
      "species": "Squirtle",
-     "min_level": 1
-    },
-    {
-     "species_id": 77,
-     "species": "Ponyta",
-     "min_level": 1
-    },
-    {
-     "species_id": 79,
-     "species": "Slowpoke",
      "min_level": 1
     },
     {
@@ -6975,11 +5435,6 @@
     {
      "species_id": 95,
      "species": "Onix",
-     "min_level": 1
-    },
-    {
-     "species_id": 123,
-     "species": "Scyther",
      "min_level": 1
     },
     {
@@ -6998,18 +5453,8 @@
      "min_level": 1
     },
     {
-     "species_id": 222,
-     "species": "Corsola",
-     "min_level": 1
-    },
-    {
      "species_id": 227,
      "species": "Skarmory",
-     "min_level": 1
-    },
-    {
-     "species_id": 234,
-     "species": "Stantler",
      "min_level": 1
     },
     {
@@ -7020,11 +5465,6 @@
     {
      "species_id": 374,
      "species": "Beldum",
-     "min_level": 1
-    },
-    {
-     "species_id": 458,
-     "species": "Mantyke",
      "min_level": 1
     },
     {
@@ -7043,33 +5483,8 @@
      "min_level": 17
     },
     {
-     "species_id": 199,
-     "species": "Slowking",
-     "min_level": 17
-    },
-    {
      "species_id": 208,
      "species": "Steelix",
-     "min_level": 17
-    },
-    {
-     "species_id": 212,
-     "species": "Scizor",
-     "min_level": 17
-    },
-    {
-     "species_id": 226,
-     "species": "Mantine",
-     "min_level": 17
-    },
-    {
-     "species_id": 899,
-     "species": "Wyrdeer",
-     "min_level": 17
-    },
-    {
-     "species_id": 900,
-     "species": "Kleavor",
      "min_level": 17
     },
     {
@@ -7098,16 +5513,6 @@
      "min_level": 36
     },
     {
-     "species_id": 80,
-     "species": "Slowbro",
-     "min_level": 37
-    },
-    {
-     "species_id": 78,
-     "species": "Rapidash",
-     "min_level": 40
-    },
-    {
      "species_id": 376,
      "species": "Metagross",
      "min_level": 45
@@ -7126,13 +5531,8 @@
   },
   {
    "character": "Pryce",
-   "pool_size": 34,
+   "pool_size": 19,
    "pool": [
-    {
-     "species_id": 72,
-     "species": "Tentacool",
-     "min_level": 1
-    },
     {
      "species_id": 86,
      "species": "Seel",
@@ -7149,23 +5549,8 @@
      "min_level": 1
     },
     {
-     "species_id": 194,
-     "species": "Wooper",
-     "min_level": 1
-    },
-    {
-     "species_id": 203,
-     "species": "Girafarig",
-     "min_level": 1
-    },
-    {
      "species_id": 215,
      "species": "Sneasel",
-     "min_level": 1
-    },
-    {
-     "species_id": 216,
-     "species": "Teddiursa",
      "min_level": 1
     },
     {
@@ -7176,16 +5561,6 @@
     {
      "species_id": 225,
      "species": "Delibird",
-     "min_level": 1
-    },
-    {
-     "species_id": 231,
-     "species": "Phanpy",
-     "min_level": 1
-    },
-    {
-     "species_id": 236,
-     "species": "Tyrogue",
      "min_level": 1
     },
     {
@@ -7219,48 +5594,8 @@
      "min_level": 17
     },
     {
-     "species_id": 1372,
-     "species": "Farigiraf",
-     "min_level": 17
-    },
-    {
-     "species_id": 106,
-     "species": "Hitmonlee",
-     "min_level": 20
-    },
-    {
-     "species_id": 107,
-     "species": "Hitmonchan",
-     "min_level": 20
-    },
-    {
-     "species_id": 195,
-     "species": "Quagsire",
-     "min_level": 20
-    },
-    {
-     "species_id": 237,
-     "species": "Hitmontop",
-     "min_level": 20
-    },
-    {
-     "species_id": 232,
-     "species": "Donphan",
-     "min_level": 25
-    },
-    {
-     "species_id": 73,
-     "species": "Tentacruel",
-     "min_level": 30
-    },
-    {
      "species_id": 124,
      "species": "Jynx",
-     "min_level": 30
-    },
-    {
-     "species_id": 217,
-     "species": "Ursaring",
      "min_level": 30
     },
     {
@@ -7289,11 +5624,6 @@
      "min_level": 44
     },
     {
-     "species_id": 901,
-     "species": "Ursaluna",
-     "min_level": 62
-    },
-    {
      "species_id": 473,
      "species": "Mamoswine",
      "min_level": 65
@@ -7302,26 +5632,11 @@
   },
   {
    "character": "Clair",
-   "pool_size": 29,
+   "pool_size": 17,
    "pool": [
     {
      "species_id": 4,
      "species": "Charmander",
-     "min_level": 1
-    },
-    {
-     "species_id": 32,
-     "species": "Nidoran\u2642",
-     "min_level": 1
-    },
-    {
-     "species_id": 58,
-     "species": "Growlithe",
-     "min_level": 1
-    },
-    {
-     "species_id": 111,
-     "species": "Rhyhorn",
      "min_level": 1
     },
     {
@@ -7335,11 +5650,6 @@
      "min_level": 1
     },
     {
-     "species_id": 131,
-     "species": "Lapras",
-     "min_level": 1
-    },
-    {
      "species_id": 142,
      "species": "Aerodactyl",
      "min_level": 1
@@ -7347,11 +5657,6 @@
     {
      "species_id": 147,
      "species": "Dratini",
-     "min_level": 1
-    },
-    {
-     "species_id": 179,
-     "species": "Mareep",
      "min_level": 1
     },
     {
@@ -7365,24 +5670,9 @@
      "min_level": 1
     },
     {
-     "species_id": 180,
-     "species": "Flaaffy",
-     "min_level": 15
-    },
-    {
      "species_id": 5,
      "species": "Charmeleon",
      "min_level": 16
-    },
-    {
-     "species_id": 33,
-     "species": "Nidorino",
-     "min_level": 16
-    },
-    {
-     "species_id": 59,
-     "species": "Arcanine",
-     "min_level": 17
     },
     {
      "species_id": 130,
@@ -7392,11 +5682,6 @@
     {
      "species_id": 148,
      "species": "Dragonair",
-     "min_level": 30
-    },
-    {
-     "species_id": 181,
-     "species": "Ampharos",
      "min_level": 30
     },
     {
@@ -7420,16 +5705,6 @@
      "min_level": 36
     },
     {
-     "species_id": 112,
-     "species": "Rhydon",
-     "min_level": 42
-    },
-    {
-     "species_id": 34,
-     "species": "Nidoking",
-     "min_level": 48
-    },
-    {
      "species_id": 373,
      "species": "Salamence",
      "min_level": 50
@@ -7443,11 +5718,6 @@
      "species_id": 230,
      "species": "Kingdra",
      "min_level": 64
-    },
-    {
-     "species_id": 464,
-     "species": "Rhyperior",
-     "min_level": 74
     }
    ]
   },
@@ -7604,7 +5874,7 @@
   },
   {
    "character": "Archer",
-   "pool_size": 34,
+   "pool_size": 16,
    "pool": [
     {
      "species_id": 19,
@@ -7617,28 +5887,8 @@
      "min_level": 1
     },
     {
-     "species_id": 46,
-     "species": "Paras",
-     "min_level": 1
-    },
-    {
-     "species_id": 52,
-     "species": "Meowth",
-     "min_level": 1
-    },
-    {
-     "species_id": 69,
-     "species": "Bellsprout",
-     "min_level": 1
-    },
-    {
      "species_id": 88,
      "species": "Grimer",
-     "min_level": 1
-    },
-    {
-     "species_id": 96,
-     "species": "Drowzee",
      "min_level": 1
     },
     {
@@ -7652,16 +5902,6 @@
      "min_level": 1
     },
     {
-     "species_id": 200,
-     "species": "Misdreavus",
-     "min_level": 1
-    },
-    {
-     "species_id": 223,
-     "species": "Remoraid",
-     "min_level": 1
-    },
-    {
      "species_id": 228,
      "species": "Houndour",
      "min_level": 1
@@ -7672,34 +5912,9 @@
      "min_level": 1
     },
     {
-     "species_id": 246,
-     "species": "Larvitar",
-     "min_level": 1
-    },
-    {
-     "species_id": 360,
-     "species": "Wynaut",
-     "min_level": 1
-    },
-    {
-     "species_id": 202,
-     "species": "Wobbuffet",
-     "min_level": 15
-    },
-    {
-     "species_id": 429,
-     "species": "Mismagius",
-     "min_level": 17
-    },
-    {
      "species_id": 20,
      "species": "Raticate",
      "min_level": 20
-    },
-    {
-     "species_id": 70,
-     "species": "Weepinbell",
-     "min_level": 21
     },
     {
      "species_id": 42,
@@ -7707,29 +5922,9 @@
      "min_level": 22
     },
     {
-     "species_id": 47,
-     "species": "Parasect",
-     "min_level": 24
-    },
-    {
      "species_id": 229,
      "species": "Houndoom",
      "min_level": 24
-    },
-    {
-     "species_id": 224,
-     "species": "Octillery",
-     "min_level": 25
-    },
-    {
-     "species_id": 97,
-     "species": "Hypno",
-     "min_level": 26
-    },
-    {
-     "species_id": 53,
-     "species": "Persian",
-     "min_level": 28
     },
     {
      "species_id": 101,
@@ -7739,11 +5934,6 @@
     {
      "species_id": 126,
      "species": "Magmar",
-     "min_level": 30
-    },
-    {
-     "species_id": 247,
-     "species": "Pupitar",
      "min_level": 30
     },
     {
@@ -7757,19 +5947,9 @@
      "min_level": 38
     },
     {
-     "species_id": 71,
-     "species": "Victreebel",
-     "min_level": 53
-    },
-    {
      "species_id": 169,
      "species": "Crobat",
      "min_level": 54
-    },
-    {
-     "species_id": 248,
-     "species": "Tyranitar",
-     "min_level": 55
     },
     {
      "species_id": 467,
@@ -7780,31 +5960,16 @@
   },
   {
    "character": "Ariana",
-   "pool_size": 28,
+   "pool_size": 12,
    "pool": [
-    {
-     "species_id": 19,
-     "species": "Rattata",
-     "min_level": 1
-    },
     {
      "species_id": 23,
      "species": "Ekans",
      "min_level": 1
     },
     {
-     "species_id": 41,
-     "species": "Zubat",
-     "min_level": 1
-    },
-    {
      "species_id": 43,
      "species": "Oddish",
-     "min_level": 1
-    },
-    {
-     "species_id": 69,
-     "species": "Bellsprout",
      "min_level": 1
     },
     {
@@ -7818,28 +5983,8 @@
      "min_level": 1
     },
     {
-     "species_id": 108,
-     "species": "Lickitung",
-     "min_level": 1
-    },
-    {
-     "species_id": 140,
-     "species": "Kabuto",
-     "min_level": 1
-    },
-    {
      "species_id": 198,
      "species": "Murkrow",
-     "min_level": 1
-    },
-    {
-     "species_id": 215,
-     "species": "Sneasel",
-     "min_level": 1
-    },
-    {
-     "species_id": 218,
-     "species": "Slugma",
      "min_level": 1
     },
     {
@@ -7848,38 +5993,13 @@
      "min_level": 17
     },
     {
-     "species_id": 461,
-     "species": "Weavile",
-     "min_level": 17
-    },
-    {
-     "species_id": 463,
-     "species": "Lickilicky",
-     "min_level": 17
-    },
-    {
-     "species_id": 20,
-     "species": "Raticate",
-     "min_level": 20
-    },
-    {
      "species_id": 44,
      "species": "Gloom",
      "min_level": 21
     },
     {
-     "species_id": 70,
-     "species": "Weepinbell",
-     "min_level": 21
-    },
-    {
      "species_id": 24,
      "species": "Arbok",
-     "min_level": 22
-    },
-    {
-     "species_id": 42,
-     "species": "Golbat",
      "min_level": 22
     },
     {
@@ -7893,34 +6013,14 @@
      "min_level": 38
     },
     {
-     "species_id": 219,
-     "species": "Magcargo",
-     "min_level": 38
-    },
-    {
-     "species_id": 141,
-     "species": "Kabutops",
-     "min_level": 40
-    },
-    {
      "species_id": 45,
      "species": "Vileplume",
-     "min_level": 53
-    },
-    {
-     "species_id": 71,
-     "species": "Victreebel",
      "min_level": 53
     },
     {
      "species_id": 182,
      "species": "Bellossom",
      "min_level": 53
-    },
-    {
-     "species_id": 169,
-     "species": "Crobat",
-     "min_level": 54
     }
    ]
   },

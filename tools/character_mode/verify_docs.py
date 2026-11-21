@@ -95,6 +95,10 @@ BITMAP_STRIDE = 187
 CODE_LEN = 11
 
 
+EEVEELUTIONS = {"Vaporeon", "Jolteon", "Flareon", "Espeon", "Umbreon", "Leafeon", "Glaceon", "Sylveon"}
+EEVEE_ROW = "Eevee (any evolution)"   # Eevee's evolutions are one doc row (user 2026-11-20; emit_roster_docs.py)
+
+
 def read(path):
     with open(path, encoding="utf-8") as f:
         return f.read()
@@ -238,6 +242,11 @@ def main():
                     finals.add(donor[const]["name"])
         rom_finals[rec["character"]] = finals
 
+    # Eevee's evolutions are one "Eevee (any evolution)" doc row (user 2026-11-20).
+    for _c, _f in rom_finals.items():
+        if set(_f) & EEVEELUTIONS:
+            rom_finals[_c] = (set(_f) - EEVEELUTIONS) | {EEVEE_ROW}
+
     doc = parse_doc(read(os.path.join(ROOT, "ROSTERS.md")))
 
     # --- 0. the parse itself worked ---------------------------------------
@@ -274,6 +283,13 @@ def main():
         allowed_norm = {normalize(x) for x in rom_allowed[char]}
         bare = {re.sub(r"[ᵃᵍ]", "", m) for m in listed}
         for mon in sorted(bare):
+            if mon == EEVEE_ROW:
+                if not (allowed_norm & {normalize(x) for x in EEVEELUTIONS}):
+                    fails.append("%s: doc lists %s, but its in-ROM roster allows no Eevee evolution" % (char, mon))
+                continue
+            if mon in EEVEELUTIONS:
+                fails.append("%s: doc lists %s on its own row; Eevee's evolutions are one '%s' row" % (char, mon, EEVEE_ROW))
+                continue
             if normalize(mon) not in allowed_norm:
                 fails.append("%s: doc lists %s, which its in-ROM bitmap does "
                              "not allow" % (char, mon))
