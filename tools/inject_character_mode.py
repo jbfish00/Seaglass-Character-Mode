@@ -544,6 +544,10 @@ def egg_relearner(data, syms, count_fn, list_site, gmrm):
 
 EGG_COUNT_FN, EGG_LIST_SITE, EGG_GMRM = 0x081AD818, 0x0816F4E4, 0x081AD6DC   # QoL 2026-10-17 (symmatch vs expansion; see the shim)
 FREE_TUTOR_GATE, FREE_TUTOR_BP_CONFIRM, FREE_TUTOR_TEXT = 0x829a72b, 0x8301904, 0x8f1d000   # QoL 2026-10-17
+# Move best-version (2026-11-23): the live gMovesInfo (261 literal refs), 56-byte MoveInfo; priority nibble = byte 20 low,
+# additionalEffects pointer at +36; new effect arrays go in the free-tutor text block after the text (+0x100, 0x300 B).
+MOVE_TABLE = 0x086d29e0
+MOVE_GEOM = dict(stride=56, pri=(20, 0), effptr=36, neff=(20, 18), alloc=(FREE_TUTOR_TEXT + 0x100, 0x300))
 
 
 # ---- QoL A3 instant HP bar (2026-10-28, fixed 2026-11-14) -------------------------------------------------------------
@@ -1550,6 +1554,20 @@ def main():
     print("EXP rate:", exp_rate(data, syms, cm, splice))
     if os.environ.get("CM_NO_EXPRATE") == "1":
         out_rom = BUILD / "seaglass_cm_noexprate.gba"
+    # Move "best version" (user 2026-11-23: raise every move to its best value), cheap tier: numbers + type + priority +
+    # never-miss (expansion: accuracy 0 always hits) + secondary chance (a move whose chance changes is repointed at an
+    # existing additionalEffects array with the new bytes, else at a new one after the free-tutor text; arrays are shared
+    # between moves, so none is edited in place). Last step, so the 0xFF check sees every other splice. Each edit asserts
+    # the value it replaces. CM_NO_MOVEBEST=1 builds the control (seaglass_cm_nomovebest.gba).
+    if os.environ.get("CM_NO_MOVEBEST") == "1":
+        out_rom = BUILD / "seaglass_cm_nomovebest.gba"
+    else:
+        sys.path.insert(0, str(HERE))
+        import movepatch
+        assert bytes(data).count(struct.pack("<I", MOVE_TABLE)) >= 250, "move table literal refs"
+        _mb = movepatch.apply(data, json.load((ROOT / "tools/character_mode/move_changes.json").open()), MOVE_TABLE - 0x08000000,
+                              "exp", **MOVE_GEOM)
+        print(f"move best-version: {_mb['applied']} applied, {_mb['deferred']} deferred, new effect arrays {_mb['new_effect_arrays']}")
     out_rom.write_bytes(data)
     print(f"wrote {out_rom} sha1={hashlib.sha1(data).hexdigest()}")
     if out_rom.name == "seaglass_cm.gba":         # a control build never replaces the shipped BPS

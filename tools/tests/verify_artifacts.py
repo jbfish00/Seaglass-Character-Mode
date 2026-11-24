@@ -470,6 +470,14 @@ def main():
     windows += [(i + 2, 4) for i in range(_bye, _bye + 8) if orig[i] == 0x0F and orig[i + 1] == 0]
     windows += [(m.start() + 3, 2) for m in re.finditer(rb"\x16\x08\x80..(?:\x16\x05\x80..)?\x05"
                                                       + re.escape(struct.pack("<I", 0x08301904)), bytes(orig), re.S)]
+    # move best-version (2026-11-23): the exact bytes of each applied move_changes.json row (literal geometry, not the
+    # injector's) + the new effect-array block after the free-tutor text; tools/tests/check_move_best.py checks values
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+    import movepatch
+    _mg = dict(stride=56, pri=(20, 0), effptr=36, neff=(20, 18))
+    _mb = [movepatch.touched_bytes("exp", 0x6D29E0, _c["hack_move_id"], _c["field"], _mg)
+           for _c in movepatch.plan(json.load(open(Path(__file__).resolve().parents[1] / "character_mode" / "move_changes.json")), "exp")[0]]
+    windows += [(_r.start, len(_r)) for _r in _mb] + [(0x08F1D100 - 0x08000000, 0x300)]
     def allowed(b):
         return any(w <= b < w + n for w, n in windows)
     bad = [b for b in range(len(orig)) if orig[b] != patched[b] and not allowed(b)]
