@@ -475,8 +475,9 @@ def main():
     sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
     import movepatch
     _mg = dict(stride=56, pri=(20, 0), effptr=36, neff=(20, 18))
-    _mb = [movepatch.touched_bytes("exp", 0x6D29E0, _c["hack_move_id"], _c["field"], _mg)
-           for _c in movepatch.plan(json.load(open(Path(__file__).resolve().parents[1] / "character_mode" / "move_changes.json")), "exp")[0]]
+    _sl = json.load(open(Path(__file__).resolve().parents[1] / "character_mode" / "move_changes.json"))
+    _mb = [movepatch.touched_bytes("exp", 0x6D29E0, _c["hack_move_id"], _c["field"], movepatch.slice_geom(_sl, _mg))
+           for _c in movepatch.plan(_sl, "exp")[0]]   # medium tier: the slice carries flagbits / tgt
     windows += [(_r.start, len(_r)) for _r in _mb] + [(0x08F1D100 - 0x08000000, 0x300)]
     def allowed(b):
         return any(w <= b < w + n for w, n in windows)
