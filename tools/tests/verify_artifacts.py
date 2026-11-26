@@ -479,6 +479,10 @@ def main():
     _mb = [movepatch.touched_bytes("exp", 0x6D29E0, _c["hack_move_id"], _c["field"], movepatch.slice_geom(_sl, _mg))
            for _c in movepatch.plan(_sl, "exp")[0]]   # medium tier: the slice carries flagbits / tgt
     windows += [(_r.start, len(_r)) for _r in _mb] + [(0x08F1D100 - 0x08000000, 0x300)]
+    # behaviour cards (2026-11-25): the exact bytes of each tools/character_mode/behaviour_cards.json edit;
+    # tools/tests/check_behaviour.py checks their values against the CM_NO_BEHAVIOUR control and decodes their meaning
+    _bc = json.load(open(Path(__file__).resolve().parents[1] / "character_mode" / "behaviour_cards.json"))["edits"]
+    windows += [(int(_e["addr"], 16) - 0x08000000, len(_e["to"]) // 2) for _e in _bc]
     def allowed(b):
         return any(w <= b < w + n for w, n in windows)
     bad = [b for b in range(len(orig)) if orig[b] != patched[b] and not allowed(b)]

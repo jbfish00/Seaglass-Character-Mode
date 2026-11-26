@@ -1,0 +1,488 @@
+{
+ "hack": "seaglass",
+ "engine": "pokeemerald-expansion binary (ref 1.9.2)",
+ "generator": "game_plans/move_ability_best_2026-11-22/behaviour_all/gba/make_exp.py",
+ "block": "0x8f64800",
+ "edits": [
+  {
+   "card": "Double-Edge (Gen I)",
+   "kind": "data",
+   "addr": "0x086d3244",
+   "from": "1002",
+   "to": "9001",
+   "why": "recoil 33 -> 25 %"
+  },
+  {
+   "card": "Astonish (Gen III)",
+   "kind": "data",
+   "addr": "0x086d6dc8",
+   "from": "00",
+   "to": "10",
+   "why": "minimizeDoubleDamage set"
+  },
+  {
+   "card": "Extrasensory (Gen III)",
+   "kind": "data",
+   "addr": "0x086d7148",
+   "from": "00",
+   "to": "10",
+   "why": "minimizeDoubleDamage set"
+  },
+  {
+   "card": "Needle Arm (Gen III)",
+   "kind": "data",
+   "addr": "0x086d6c08",
+   "from": "00",
+   "to": "10",
+   "why": "minimizeDoubleDamage set"
+  },
+  {
+   "card": "Phantom Force (Gen VI)",
+   "kind": "data",
+   "addr": "0x086da5c8",
+   "from": "00",
+   "to": "10",
+   "why": "minimizeDoubleDamage set"
+  },
+  {
+   "card": "Substitute (Gen II-V)",
+   "kind": "data",
+   "addr": "0x086d33d1",
+   "from": "20",
+   "to": "00",
+   "why": "growl: sound move, ignoresSubstitute cleared"
+  },
+  {
+   "card": "Substitute (Gen II-V)",
+   "kind": "data",
+   "addr": "0x086d3409",
+   "from": "20",
+   "to": "00",
+   "why": "roar: sound move, ignoresSubstitute cleared"
+  },
+  {
+   "card": "Substitute (Gen II-V)",
+   "kind": "data",
+   "addr": "0x086d3441",
+   "from": "20",
+   "to": "00",
+   "why": "sing: sound move, ignoresSubstitute cleared"
+  },
+  {
+   "card": "Substitute (Gen II-V)",
+   "kind": "data",
+   "addr": "0x086d3479",
+   "from": "20",
+   "to": "00",
+   "why": "supersonic: sound move, ignoresSubstitute cleared"
+  },
+  {
+   "card": "Substitute (Gen II-V)",
+   "kind": "data",
+   "addr": "0x086d4081",
+   "from": "20",
+   "to": "00",
+   "why": "screech: sound move, ignoresSubstitute cleared"
+  },
+  {
+   "card": "Substitute (Gen II-V)",
+   "kind": "data",
+   "addr": "0x086d4fd1",
+   "from": "20",
+   "to": "00",
+   "why": "snore: sound move, ignoresSubstitute cleared"
+  },
+  {
+   "card": "Substitute (Gen II-V)",
+   "kind": "data",
+   "addr": "0x086d54a1",
+   "from": "20",
+   "to": "00",
+   "why": "perishsong: sound move, ignoresSubstitute cleared"
+  },
+  {
+   "card": "Substitute (Gen II-V)",
+   "kind": "data",
+   "addr": "0x086d5901",
+   "from": "20",
+   "to": "00",
+   "why": "healbell: sound move, ignoresSubstitute cleared"
+  },
+  {
+   "card": "Substitute (Gen II-V)",
+   "kind": "data",
+   "addr": "0x086d6151",
+   "from": "20",
+   "to": "00",
+   "why": "uproar: sound move, ignoresSubstitute cleared"
+  },
+  {
+   "card": "Substitute (Gen II-V)",
+   "kind": "data",
+   "addr": "0x086d6c79",
+   "from": "20",
+   "to": "00",
+   "why": "hypervoice: sound move, ignoresSubstitute cleared"
+  },
+  {
+   "card": "Substitute (Gen II-V)",
+   "kind": "data",
+   "addr": "0x086d6fc1",
+   "from": "20",
+   "to": "00",
+   "why": "metalsound: sound move, ignoresSubstitute cleared"
+  },
+  {
+   "card": "Substitute (Gen II-V)",
+   "kind": "data",
+   "addr": "0x086d6ff9",
+   "from": "20",
+   "to": "00",
+   "why": "grasswhistle: sound move, ignoresSubstitute cleared"
+  },
+  {
+   "card": "Substitute (Gen II-V)",
+   "kind": "data",
+   "addr": "0x086d8291",
+   "from": "20",
+   "to": "00",
+   "why": "bugbuzz: sound move, ignoresSubstitute cleared"
+  },
+  {
+   "card": "Substitute (Gen II-V)",
+   "kind": "data",
+   "addr": "0x086d8bf9",
+   "from": "20",
+   "to": "00",
+   "why": "chatter: sound move, ignoresSubstitute cleared"
+  },
+  {
+   "card": "Substitute (Gen II-V)",
+   "kind": "data",
+   "addr": "0x086d9679",
+   "from": "20",
+   "to": "00",
+   "why": "round: sound move, ignoresSubstitute cleared"
+  },
+  {
+   "card": "Substitute (Gen II-V)",
+   "kind": "data",
+   "addr": "0x086d96b1",
+   "from": "20",
+   "to": "00",
+   "why": "echoedvoice: sound move, ignoresSubstitute cleared"
+  },
+  {
+   "card": "Substitute (Gen II-V)",
+   "kind": "data",
+   "addr": "0x086da1a1",
+   "from": "20",
+   "to": "00",
+   "why": "relicsong: sound move, ignoresSubstitute cleared"
+  },
+  {
+   "card": "Substitute (Gen II-V)",
+   "kind": "data",
+   "addr": "0x086da361",
+   "from": "20",
+   "to": "00",
+   "why": "snarl: sound move, ignoresSubstitute cleared"
+  },
+  {
+   "card": "Substitute (Gen II-V)",
+   "kind": "data",
+   "addr": "0x086da639",
+   "from": "20",
+   "to": "00",
+   "why": "nobleroar: sound move, ignoresSubstitute cleared"
+  },
+  {
+   "card": "Substitute (Gen II-V)",
+   "kind": "data",
+   "addr": "0x086da789",
+   "from": "20",
+   "to": "00",
+   "why": "disarmingvoice: sound move, ignoresSubstitute cleared"
+  },
+  {
+   "card": "Substitute (Gen II-V)",
+   "kind": "data",
+   "addr": "0x086da7c1",
+   "from": "20",
+   "to": "00",
+   "why": "partingshot: sound move, ignoresSubstitute cleared"
+  },
+  {
+   "card": "Substitute (Gen II-V)",
+   "kind": "data",
+   "addr": "0x086daa29",
+   "from": "20",
+   "to": "00",
+   "why": "boomburst: sound move, ignoresSubstitute cleared"
+  },
+  {
+   "card": "Substitute (Gen II-V)",
+   "kind": "data",
+   "addr": "0x086dab09",
+   "from": "20",
+   "to": "00",
+   "why": "confide: sound move, ignoresSubstitute cleared"
+  },
+  {
+   "card": "Substitute (Gen II-V)",
+   "kind": "data",
+   "addr": "0x086db321",
+   "from": "20",
+   "to": "00",
+   "why": "sparklingaria: sound move, ignoresSubstitute cleared"
+  },
+  {
+   "card": "Substitute (Gen II-V)",
+   "kind": "data",
+   "addr": "0x086db909",
+   "from": "20",
+   "to": "00",
+   "why": "clangingscales: sound move, ignoresSubstitute cleared"
+  },
+  {
+   "card": "Substitute (Gen II-V)",
+   "kind": "data",
+   "addr": "0x086dc629",
+   "from": "20",
+   "to": "00",
+   "why": "overdrive: sound move, ignoresSubstitute cleared"
+  },
+  {
+   "card": "Substitute (Gen II-V)",
+   "kind": "data",
+   "addr": "0x086dcee9",
+   "from": "20",
+   "to": "00",
+   "why": "eeriespell: sound move, ignoresSubstitute cleared"
+  },
+  {
+   "card": "Substitute (Gen II-V)",
+   "kind": "data",
+   "addr": "0x086dd8c1",
+   "from": "20",
+   "to": "00",
+   "why": "torchsong: sound move, ignoresSubstitute cleared"
+  },
+  {
+   "card": "Substitute (Gen II-V)",
+   "kind": "data",
+   "addr": "0x086de229",
+   "from": "20",
+   "to": "00",
+   "why": "alluringvoice: sound move, ignoresSubstitute cleared"
+  },
+  {
+   "card": "Substitute (Gen II-V)",
+   "kind": "data",
+   "addr": "0x086de2d1",
+   "from": "20",
+   "to": "00",
+   "why": "psychicnoise: sound move, ignoresSubstitute cleared"
+  },
+  {
+   "card": "Cute Charm (Gen III)",
+   "kind": "imm",
+   "addr": "0x080c3084",
+   "from": "6421",
+   "to": "6921",
+   "why": "RandomWeightedArray sum 100 -> 105 with weights {70,30}: 35/105 = 1/3"
+  },
+  {
+   "card": "Flame Body (Gen III)",
+   "kind": "imm",
+   "addr": "0x080c31d4",
+   "from": "6421",
+   "to": "6921",
+   "why": "RandomWeightedArray sum 100 -> 105 with weights {70,30}: 35/105 = 1/3"
+  },
+  {
+   "card": "Poison Point (Gen III)",
+   "kind": "imm",
+   "addr": "0x080c31f2",
+   "from": "6421",
+   "to": "6921",
+   "why": "RandomWeightedArray sum 100 -> 105 with weights {70,30}: 35/105 = 1/3"
+  },
+  {
+   "card": "Static (Gen III)",
+   "kind": "imm",
+   "addr": "0x080c2e7c",
+   "from": "6421",
+   "to": "6921",
+   "why": "RandomWeightedArray sum 100 -> 105 with weights {70,30}: 35/105 = 1/3"
+  },
+  {
+   "card": "Aerilate / Pixilate / Refrigerate (Gen VI)",
+   "kind": "repoint",
+   "addr": "0x080cd16c",
+   "from": "be4b",
+   "to": "bc4b",
+   "why": "ldr of the -ate multiplier now loads 0x14cc (1.3) at 0x80cd460"
+  },
+  {
+   "card": "Protect / Detect / Endure (Gen IV)",
+   "kind": "blob",
+   "addr": "0x08f64800",
+   "from": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+   "to": "ffffff7fff3fff1fff1fff1fff1fff1fff1fff1fff1fff1fff1fff1fff1fff1f",
+   "why": "16-entry success table, 1/8 floor"
+  },
+  {
+   "card": "Protect / Detect / Endure (Gen IV)",
+   "kind": "repoint",
+   "addr": "0x080a0234",
+   "from": "1cf04c08",
+   "to": "0048f608",
+   "why": "sProtectSuccessRates literal"
+  },
+  {
+   "card": "Protect / Detect / Endure (Gen IV)",
+   "kind": "repoint",
+   "addr": "0x080a9884",
+   "from": "1cf04c08",
+   "to": "0048f608",
+   "why": "sProtectSuccessRates literal"
+  },
+  {
+   "card": "Parental Bond (Gen VI)",
+   "kind": "imm",
+   "addr": "0x080cbc3c",
+   "from": "c023",
+   "to": "8023",
+   "why": "second-hit add-on 3072 -> 2048"
+  },
+  {
+   "card": "Parental Bond (Gen VI)",
+   "kind": "imm",
+   "addr": "0x080cbc46",
+   "from": "db00",
+   "to": "1b01",
+   "why": "base 1024 -> 2048 (lsls #3 -> #4)"
+  },
+  {
+   "card": "High Jump Kick / Jump Kick (Gen I)",
+   "kind": "inplace",
+   "addr": "0x080a07aa",
+   "from": "c003000c",
+   "to": "01200120",
+   "why": "maxHP/2 -> 1 (lsls #15; lsrs #16 -> movs r0,#1 x2)"
+  },
+  {
+   "card": "Transistor (Gen VIII)",
+   "kind": "inplace",
+   "addr": "0x080cd360",
+   "from": "00e5",
+   "to": "9ee6",
+   "why": "Electric: b.n after-switch -> the 1.5x block at 0x80cd0a0"
+  },
+  {
+   "card": "Brick Break (Gen III)",
+   "kind": "imm",
+   "addr": "0x080a60c8",
+   "from": "2920",
+   "to": "0020",
+   "why": "NO_EFFECT mask 41 -> 0: never fails"
+  },
+  {
+   "card": "Payback (Gen IV)",
+   "kind": "inplace",
+   "addr": "0x080cb844",
+   "from": "00d0",
+   "to": "c046",
+   "why": "isFirstTurn == 2 (switched in) no longer cancels the doubling"
+  },
+  {
+   "card": "Gale Wings (Gen VI)",
+   "kind": "inplace",
+   "addr": "0x08084eb2",
+   "from": "34d0",
+   "to": "34e0",
+   "why": "hp == maxHP test: beq -> b (always on to the Flying check)"
+  },
+  {
+   "card": "Intimidate (Gen VII)",
+   "kind": "script",
+   "addr": "0x0826b148",
+   "from": "ddb12608",
+   "to": "4cb12608",
+   "why": "jumpifability (Inner Focus/Scrappy/Own Tempo/Oblivious)[0] -> falls through"
+  },
+  {
+   "card": "Intimidate (Gen VII)",
+   "kind": "script",
+   "addr": "0x0826b150",
+   "from": "ddb12608",
+   "to": "54b12608",
+   "why": "jumpifability (Inner Focus/Scrappy/Own Tempo/Oblivious)[1] -> falls through"
+  },
+  {
+   "card": "Intimidate (Gen VII)",
+   "kind": "script",
+   "addr": "0x0826b158",
+   "from": "ddb12608",
+   "to": "5cb12608",
+   "why": "jumpifability (Inner Focus/Scrappy/Own Tempo/Oblivious)[2] -> falls through"
+  },
+  {
+   "card": "Intimidate (Gen VII)",
+   "kind": "script",
+   "addr": "0x0826b160",
+   "from": "ddb12608",
+   "to": "64b12608",
+   "why": "jumpifability (Inner Focus/Scrappy/Own Tempo/Oblivious)[3] -> falls through"
+  },
+  {
+   "card": "Leaf Guard (Gen IV)",
+   "kind": "script",
+   "addr": "0x08267c2a",
+   "from": "677c2608",
+   "to": "2e7c2608",
+   "why": "jumpifleafguardprotected -> falls through to trysetrest"
+  },
+  {
+   "card": "Parting Shot (Gen VI)",
+   "kind": "script",
+   "addr": "0x08266048",
+   "from": "3a932608",
+   "to": "4c602608",
+   "why": "jumpifstat SpAtk == -6 -> CantLowerMultipleStats now falls through (Gen VII bail removed)"
+  },
+  {
+   "card": "Heal Bell / Soundproof (Gen V)",
+   "kind": "inplace",
+   "addr": "0x080a37a2",
+   "from": "e1e7",
+   "to": "dae7",
+   "why": "party loop: Soundproof skip -> heal"
+  },
+  {
+   "card": "Heal Bell / Soundproof (Gen V)",
+   "kind": "inplace",
+   "addr": "0x080a37b2",
+   "from": "05d0",
+   "to": "c046",
+   "why": "active partner: Soundproof branch -> nop (cured)"
+  },
+  {
+   "card": "Protean / Libero (Gen VI-VIII)",
+   "kind": "inplace",
+   "addr": "0x0808f1c2",
+   "from": "da70",
+   "to": "c046",
+   "why": "usedProteanLibero store -> nop"
+  },
+  {
+   "card": "Disguise (Gen VII)",
+   "kind": "script",
+   "addr": "0x0826a949",
+   "from": "26a92608",
+   "to": "4da92608",
+   "why": "jump to the HP-loss script -> the return after it"
+  }
+ ]
+}
