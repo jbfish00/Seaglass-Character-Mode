@@ -1,0 +1,12077 @@
+{
+"source": "game_plans/legacy_balance_2026-11-26/LEGACY_COMPAT_MANIFEST.json[seaglass] (copied 2026-11-29)",
+"teachable": [
+{
+"species": "Venusaur",
+"hack_id": 3,
+"move": "Earthquake",
+"move_id": 89,
+"set": "yellow"
+},
+{
+"species": "Venusaur",
+"hack_id": 3,
+"move": "Rock Slide",
+"move_id": 157,
+"set": "yellow"
+},
+{
+"species": "Venusaur",
+"hack_id": 3,
+"move": "Sludge Bomb",
+"move_id": 188,
+"set": "crystal"
+},
+{
+"species": "Charmander",
+"hack_id": 4,
+"move": "Flamethrower",
+"move_id": 53,
+"set": "yellow"
+},
+{
+"species": "Charmeleon",
+"hack_id": 5,
+"move": "Flamethrower",
+"move_id": 53,
+"set": "yellow"
+},
+{
+"species": "Charizard",
+"hack_id": 6,
+"move": "Flamethrower",
+"move_id": 53,
+"set": "yellow"
+},
+{
+"species": "Caterpie",
+"hack_id": 10,
+"move": "Cut",
+"move_id": 15,
+"set": "yellow"
+},
+{
+"species": "Rattata",
+"hack_id": 19,
+"move": "Cut",
+"move_id": 15,
+"set": "crystal"
+},
+{
+"species": "Rattata",
+"hack_id": 19,
+"move": "Flame Charge",
+"move_id": 488,
+"set": "xy"
+},
+{
+"species": "Rattata",
+"hack_id": 19,
+"move": "Hone Claws",
+"move_id": 468,
+"set": "xy"
+},
+{
+"species": "Rattata",
+"hack_id": 19,
+"move": "Swords Dance",
+"move_id": 14,
+"set": "yellow"
+},
+{
+"species": "Raticate",
+"hack_id": 20,
+"move": "Flame Charge",
+"move_id": 488,
+"set": "xy"
+},
+{
+"species": "Raticate",
+"hack_id": 20,
+"move": "Hone Claws",
+"move_id": 468,
+"set": "xy"
+},
+{
+"species": "Raticate",
+"hack_id": 20,
+"move": "Swords Dance",
+"move_id": 14,
+"set": "yellow"
+},
+{
+"species": "Pikachu",
+"hack_id": 25,
+"move": "Cut",
+"move_id": 15,
+"set": "yellow"
+},
+{
+"species": "Pikachu",
+"hack_id": 25,
+"move": "Fly",
+"move_id": 19,
+"set": "yellow"
+},
+{
+"species": "Pikachu",
+"hack_id": 25,
+"move": "Strength",
+"move_id": 70,
+"set": "yellow"
+},
+{
+"species": "Pikachu",
+"hack_id": 25,
+"move": "Surf",
+"move_id": 57,
+"set": "xy"
+},
+{
+"species": "Nidoqueen",
+"hack_id": 31,
+"move": "Flamethrower",
+"move_id": 53,
+"set": "yellow"
+},
+{
+"species": "Nidoqueen",
+"hack_id": 31,
+"move": "Sludge Bomb",
+"move_id": 188,
+"set": "crystal"
+},
+{
+"species": "Nidoking",
+"hack_id": 34,
+"move": "Flamethrower",
+"move_id": 53,
+"set": "yellow"
+},
+{
+"species": "Nidoking",
+"hack_id": 34,
+"move": "Sludge Bomb",
+"move_id": 188,
+"set": "crystal"
+},
+{
+"species": "Clefairy",
+"hack_id": 35,
+"move": "Flamethrower",
+"move_id": 53,
+"set": "yellow"
+},
+{
+"species": "Clefairy",
+"hack_id": 35,
+"move": "Icy Wind",
+"move_id": 196,
+"set": "crystal"
+},
+{
+"species": "Clefairy",
+"hack_id": 35,
+"move": "Softboiled",
+"move_id": 135,
+"set": "yellow"
+},
+{
+"species": "Clefairy",
+"hack_id": 35,
+"move": "Swift",
+"move_id": 129,
+"set": "crystal"
+},
+{
+"species": "Clefable",
+"hack_id": 36,
+"move": "Flamethrower",
+"move_id": 53,
+"set": "yellow"
+},
+{
+"species": "Clefable",
+"hack_id": 36,
+"move": "Icy Wind",
+"move_id": 196,
+"set": "crystal"
+},
+{
+"species": "Clefable",
+"hack_id": 36,
+"move": "Softboiled",
+"move_id": 135,
+"set": "yellow"
+},
+{
+"species": "Clefable",
+"hack_id": 36,
+"move": "Swift",
+"move_id": 129,
+"set": "crystal"
+},
+{
+"species": "Vulpix",
+"hack_id": 37,
+"move": "Charge Beam",
+"move_id": 451,
+"set": "xy"
+},
+{
+"species": "Vulpix",
+"hack_id": 37,
+"move": "Dream Eater",
+"move_id": 138,
+"set": "crystal"
+},
+{
+"species": "Vulpix",
+"hack_id": 37,
+"move": "Flamethrower",
+"move_id": 53,
+"set": "yellow"
+},
+{
+"species": "Vulpix",
+"hack_id": 37,
+"move": "Flash",
+"move_id": 148,
+"set": "emerald"
+},
+{
+"species": "Vulpix",
+"hack_id": 37,
+"move": "Shadow Ball",
+"move_id": 247,
+"set": "crystal"
+},
+{
+"species": "Vulpix",
+"hack_id": 37,
+"move": "Solarbeam",
+"move_id": 76,
+"set": "crystal"
+},
+{
+"species": "Ninetales",
+"hack_id": 38,
+"move": "Charge Beam",
+"move_id": 451,
+"set": "xy"
+},
+{
+"species": "Ninetales",
+"hack_id": 38,
+"move": "Flamethrower",
+"move_id": 53,
+"set": "yellow"
+},
+{
+"species": "Ninetales",
+"hack_id": 38,
+"move": "Flash",
+"move_id": 148,
+"set": "emerald"
+},
+{
+"species": "Ninetales",
+"hack_id": 38,
+"move": "Shadow Ball",
+"move_id": 247,
+"set": "emerald"
+},
+{
+"species": "Ninetales",
+"hack_id": 38,
+"move": "Solarbeam",
+"move_id": 76,
+"set": "yellow"
+},
+{
+"species": "Jigglypuff",
+"hack_id": 39,
+"move": "Flamethrower",
+"move_id": 53,
+"set": "yellow"
+},
+{
+"species": "Jigglypuff",
+"hack_id": 39,
+"move": "Icy Wind",
+"move_id": 196,
+"set": "crystal"
+},
+{
+"species": "Wigglytuff",
+"hack_id": 40,
+"move": "Flamethrower",
+"move_id": 53,
+"set": "yellow"
+},
+{
+"species": "Wigglytuff",
+"hack_id": 40,
+"move": "Icy Wind",
+"move_id": 196,
+"set": "crystal"
+},
+{
+"species": "Zubat",
+"hack_id": 41,
+"move": "Fly",
+"move_id": 19,
+"set": "yellow"
+},
+{
+"species": "Zubat",
+"hack_id": 41,
+"move": "Sludge Bomb",
+"move_id": 188,
+"set": "crystal"
+},
+{
+"species": "Golbat",
+"hack_id": 42,
+"move": "Fly",
+"move_id": 19,
+"set": "yellow"
+},
+{
+"species": "Golbat",
+"hack_id": 42,
+"move": "Sludge Bomb",
+"move_id": 188,
+"set": "crystal"
+},
+{
+"species": "Dugtrio",
+"hack_id": 51,
+"move": "Infestation",
+"move_id": 611,
+"set": "xy"
+},
+{
+"species": "Dugtrio",
+"hack_id": 51,
+"move": "Poison Jab",
+"move_id": 398,
+"set": "xy"
+},
+{
+"species": "Dugtrio",
+"hack_id": 51,
+"move": "Sandstorm",
+"move_id": 201,
+"set": "crystal"
+},
+{
+"species": "Dugtrio",
+"hack_id": 51,
+"move": "Tri Attack",
+"move_id": 161,
+"set": "yellow"
+},
+{
+"species": "Meowth",
+"hack_id": 52,
+"move": "Charge Beam",
+"move_id": 451,
+"set": "xy"
+},
+{
+"species": "Meowth",
+"hack_id": 52,
+"move": "Cut",
+"move_id": 15,
+"set": "yellow"
+},
+{
+"species": "Meowth",
+"hack_id": 52,
+"move": "Dig",
+"move_id": 91,
+"set": "crystal"
+},
+{
+"species": "Meowth",
+"hack_id": 52,
+"move": "Embargo",
+"move_id": 373,
+"set": "xy"
+},
+{
+"species": "Meowth",
+"hack_id": 52,
+"move": "Swords Dance",
+"move_id": 14,
+"set": "xy"
+},
+{
+"species": "Meowth",
+"hack_id": 52,
+"move": "Thunder Wave",
+"move_id": 86,
+"set": "xy"
+},
+{
+"species": "Meowth",
+"hack_id": 52,
+"move": "X-Scissor",
+"move_id": 404,
+"set": "xy"
+},
+{
+"species": "Persian",
+"hack_id": 53,
+"move": "Acrobatics",
+"move_id": 512,
+"set": "xy"
+},
+{
+"species": "Persian",
+"hack_id": 53,
+"move": "Charge Beam",
+"move_id": 451,
+"set": "xy"
+},
+{
+"species": "Persian",
+"hack_id": 53,
+"move": "Cut",
+"move_id": 15,
+"set": "yellow"
+},
+{
+"species": "Persian",
+"hack_id": 53,
+"move": "Dig",
+"move_id": 91,
+"set": "crystal"
+},
+{
+"species": "Persian",
+"hack_id": 53,
+"move": "Fling",
+"move_id": 374,
+"set": "xy"
+},
+{
+"species": "Persian",
+"hack_id": 53,
+"move": "Swords Dance",
+"move_id": 14,
+"set": "xy"
+},
+{
+"species": "Persian",
+"hack_id": 53,
+"move": "Thunder Wave",
+"move_id": 86,
+"set": "xy"
+},
+{
+"species": "Persian",
+"hack_id": 53,
+"move": "X-Scissor",
+"move_id": 404,
+"set": "xy"
+},
+{
+"species": "Psyduck",
+"hack_id": 54,
+"move": "Cut",
+"move_id": 15,
+"set": "xy"
+},
+{
+"species": "Psyduck",
+"hack_id": 54,
+"move": "Dazzling Gleam",
+"move_id": 605,
+"set": "xy"
+},
+{
+"species": "Psyduck",
+"hack_id": 54,
+"move": "Echoed Voice",
+"move_id": 497,
+"set": "xy"
+},
+{
+"species": "Psyduck",
+"hack_id": 54,
+"move": "Frost Breath",
+"move_id": 524,
+"set": "xy"
+},
+{
+"species": "Psyduck",
+"hack_id": 54,
+"move": "Grass Knot",
+"move_id": 447,
+"set": "xy"
+},
+{
+"species": "Psyduck",
+"hack_id": 54,
+"move": "Psychic",
+"move_id": 94,
+"set": "yellow"
+},
+{
+"species": "Psyduck",
+"hack_id": 54,
+"move": "Psywave",
+"move_id": 149,
+"set": "yellow"
+},
+{
+"species": "Psyduck",
+"hack_id": 54,
+"move": "Shadow Ball",
+"move_id": 247,
+"set": "xy"
+},
+{
+"species": "Psyduck",
+"hack_id": 54,
+"move": "Trick Room",
+"move_id": 433,
+"set": "xy"
+},
+{
+"species": "Golduck",
+"hack_id": 55,
+"move": "Charge Beam",
+"move_id": 451,
+"set": "xy"
+},
+{
+"species": "Golduck",
+"hack_id": 55,
+"move": "Cut",
+"move_id": 15,
+"set": "xy"
+},
+{
+"species": "Golduck",
+"hack_id": 55,
+"move": "Dazzling Gleam",
+"move_id": 605,
+"set": "xy"
+},
+{
+"species": "Golduck",
+"hack_id": 55,
+"move": "Echoed Voice",
+"move_id": 497,
+"set": "xy"
+},
+{
+"species": "Golduck",
+"hack_id": 55,
+"move": "Frost Breath",
+"move_id": 524,
+"set": "xy"
+},
+{
+"species": "Golduck",
+"hack_id": 55,
+"move": "Grass Knot",
+"move_id": 447,
+"set": "xy"
+},
+{
+"species": "Golduck",
+"hack_id": 55,
+"move": "Psychic",
+"move_id": 94,
+"set": "yellow"
+},
+{
+"species": "Golduck",
+"hack_id": 55,
+"move": "Psywave",
+"move_id": 149,
+"set": "yellow"
+},
+{
+"species": "Golduck",
+"hack_id": 55,
+"move": "Rock Slide",
+"move_id": 157,
+"set": "xy"
+},
+{
+"species": "Golduck",
+"hack_id": 55,
+"move": "Rock Tomb",
+"move_id": 317,
+"set": "xy"
+},
+{
+"species": "Golduck",
+"hack_id": 55,
+"move": "Shadow Ball",
+"move_id": 247,
+"set": "xy"
+},
+{
+"species": "Golduck",
+"hack_id": 55,
+"move": "Swords Dance",
+"move_id": 14,
+"set": "xy"
+},
+{
+"species": "Golduck",
+"hack_id": 55,
+"move": "Thunder Wave",
+"move_id": 86,
+"set": "xy"
+},
+{
+"species": "Golduck",
+"hack_id": 55,
+"move": "Trick Room",
+"move_id": 433,
+"set": "xy"
+},
+{
+"species": "Growlithe",
+"hack_id": 58,
+"move": "Flamethrower",
+"move_id": 53,
+"set": "yellow"
+},
+{
+"species": "Growlithe",
+"hack_id": 58,
+"move": "Reflect",
+"move_id": 115,
+"set": "emerald"
+},
+{
+"species": "Arcanine",
+"hack_id": 59,
+"move": "Flamethrower",
+"move_id": 53,
+"set": "yellow"
+},
+{
+"species": "Poliwag",
+"hack_id": 60,
+"move": "Dream Eater",
+"move_id": 138,
+"set": "yellow"
+},
+{
+"species": "Poliwhirl",
+"hack_id": 61,
+"move": "Dream Eater",
+"move_id": 138,
+"set": "yellow"
+},
+{
+"species": "Poliwhirl",
+"hack_id": 61,
+"move": "Smack Down",
+"move_id": 479,
+"set": "xy"
+},
+{
+"species": "Poliwrath",
+"hack_id": 62,
+"move": "Dream Eater",
+"move_id": 138,
+"set": "yellow"
+},
+{
+"species": "Poliwrath",
+"hack_id": 62,
+"move": "Smack Down",
+"move_id": 479,
+"set": "xy"
+},
+{
+"species": "Poliwrath",
+"hack_id": 62,
+"move": "Stone Edge",
+"move_id": 444,
+"set": "xy"
+},
+{
+"species": "Ponyta",
+"hack_id": 77,
+"move": "Flamethrower",
+"move_id": 53,
+"set": "yellow"
+},
+{
+"species": "Ponyta",
+"hack_id": 77,
+"move": "Solarbeam",
+"move_id": 76,
+"set": "crystal"
+},
+{
+"species": "Rapidash",
+"hack_id": 78,
+"move": "Flamethrower",
+"move_id": 53,
+"set": "yellow"
+},
+{
+"species": "Rapidash",
+"hack_id": 78,
+"move": "Rock Smash",
+"move_id": 249,
+"set": "xy"
+},
+{
+"species": "Rapidash",
+"hack_id": 78,
+"move": "Solarbeam",
+"move_id": 76,
+"set": "crystal"
+},
+{
+"species": "Slowbro",
+"hack_id": 80,
+"move": "Flamethrower",
+"move_id": 53,
+"set": "yellow"
+},
+{
+"species": "Slowbro",
+"hack_id": 80,
+"move": "Waterfall",
+"move_id": 127,
+"set": "crystal"
+},
+{
+"species": "Slowbro",
+"hack_id": 80,
+"move": "Whirlpool",
+"move_id": 250,
+"set": "crystal"
+},
+{
+"species": "Magneton",
+"hack_id": 82,
+"move": "Light Screen",
+"move_id": 113,
+"set": "emerald"
+},
+{
+"species": "Magneton",
+"hack_id": 82,
+"move": "Tri Attack",
+"move_id": 161,
+"set": "yellow"
+},
+{
+"species": "Grimer",
+"hack_id": 88,
+"move": "Flamethrower",
+"move_id": 53,
+"set": "yellow"
+},
+{
+"species": "Grimer",
+"hack_id": 88,
+"move": "Smack Down",
+"move_id": 479,
+"set": "xy"
+},
+{
+"species": "Muk",
+"hack_id": 89,
+"move": "Bulk Up",
+"move_id": 339,
+"set": "xy"
+},
+{
+"species": "Muk",
+"hack_id": 89,
+"move": "Flamethrower",
+"move_id": 53,
+"set": "yellow"
+},
+{
+"species": "Muk",
+"hack_id": 89,
+"move": "Smack Down",
+"move_id": 479,
+"set": "xy"
+},
+{
+"species": "Exeggcute",
+"hack_id": 102,
+"move": "Calm Mind",
+"move_id": 347,
+"set": "xy"
+},
+{
+"species": "Exeggcute",
+"hack_id": 102,
+"move": "Dream Eater",
+"move_id": 138,
+"set": "yellow"
+},
+{
+"species": "Exeggcute",
+"hack_id": 102,
+"move": "Mega Drain",
+"move_id": 72,
+"set": "yellow"
+},
+{
+"species": "Exeggcute",
+"hack_id": 102,
+"move": "Softboiled",
+"move_id": 135,
+"set": "yellow"
+},
+{
+"species": "Exeggutor",
+"hack_id": 103,
+"move": "Calm Mind",
+"move_id": 347,
+"set": "xy"
+},
+{
+"species": "Exeggutor",
+"hack_id": 103,
+"move": "Dream Eater",
+"move_id": 138,
+"set": "yellow"
+},
+{
+"species": "Exeggutor",
+"hack_id": 103,
+"move": "Softboiled",
+"move_id": 135,
+"set": "yellow"
+},
+{
+"species": "Cubone",
+"hack_id": 104,
+"move": "Cut",
+"move_id": 15,
+"set": "yellow"
+},
+{
+"species": "Cubone",
+"hack_id": 104,
+"move": "Flamethrower",
+"move_id": 53,
+"set": "yellow"
+},
+{
+"species": "Cubone",
+"hack_id": 104,
+"move": "Swords Dance",
+"move_id": 14,
+"set": "yellow"
+},
+{
+"species": "Cubone",
+"hack_id": 104,
+"move": "Wild Charge",
+"move_id": 528,
+"set": "xy"
+},
+{
+"species": "Marowak",
+"hack_id": 105,
+"move": "Cut",
+"move_id": 15,
+"set": "yellow"
+},
+{
+"species": "Marowak",
+"hack_id": 105,
+"move": "Flamethrower",
+"move_id": 53,
+"set": "yellow"
+},
+{
+"species": "Marowak",
+"hack_id": 105,
+"move": "Rock Slide",
+"move_id": 157,
+"set": "yellow"
+},
+{
+"species": "Marowak",
+"hack_id": 105,
+"move": "Swords Dance",
+"move_id": 14,
+"set": "yellow"
+},
+{
+"species": "Marowak",
+"hack_id": 105,
+"move": "Wild Charge",
+"move_id": 528,
+"set": "xy"
+},
+{
+"species": "Hitmonlee",
+"hack_id": 106,
+"move": "Rock Slide",
+"move_id": 157,
+"set": "yellow"
+},
+{
+"species": "Hitmonchan",
+"hack_id": 107,
+"move": "Poison Jab",
+"move_id": 398,
+"set": "xy"
+},
+{
+"species": "Hitmonchan",
+"hack_id": 107,
+"move": "Rock Slide",
+"move_id": 157,
+"set": "yellow"
+},
+{
+"species": "Koffing",
+"hack_id": 109,
+"move": "Charge Beam",
+"move_id": 451,
+"set": "xy"
+},
+{
+"species": "Koffing",
+"hack_id": 109,
+"move": "Flame Charge",
+"move_id": 488,
+"set": "xy"
+},
+{
+"species": "Koffing",
+"hack_id": 109,
+"move": "Flamethrower",
+"move_id": 53,
+"set": "yellow"
+},
+{
+"species": "Koffing",
+"hack_id": 109,
+"move": "Poison Jab",
+"move_id": 398,
+"set": "xy"
+},
+{
+"species": "Weezing",
+"hack_id": 110,
+"move": "Charge Beam",
+"move_id": 451,
+"set": "xy"
+},
+{
+"species": "Weezing",
+"hack_id": 110,
+"move": "Flame Charge",
+"move_id": 488,
+"set": "xy"
+},
+{
+"species": "Weezing",
+"hack_id": 110,
+"move": "Flamethrower",
+"move_id": 53,
+"set": "yellow"
+},
+{
+"species": "Weezing",
+"hack_id": 110,
+"move": "Flash Cannon",
+"move_id": 430,
+"set": "xy"
+},
+{
+"species": "Weezing",
+"hack_id": 110,
+"move": "Poison Jab",
+"move_id": 398,
+"set": "xy"
+},
+{
+"species": "Rhyhorn",
+"hack_id": 111,
+"move": "Flamethrower",
+"move_id": 53,
+"set": "yellow"
+},
+{
+"species": "Rhydon",
+"hack_id": 112,
+"move": "Flamethrower",
+"move_id": 53,
+"set": "yellow"
+},
+{
+"species": "Chansey",
+"hack_id": 113,
+"move": "Flamethrower",
+"move_id": 53,
+"set": "yellow"
+},
+{
+"species": "Chansey",
+"hack_id": 113,
+"move": "Sweet Scent",
+"move_id": 230,
+"set": "crystal"
+},
+{
+"species": "Goldeen",
+"hack_id": 118,
+"move": "Aerial Ace",
+"move_id": 332,
+"set": "xy"
+},
+{
+"species": "Goldeen",
+"hack_id": 118,
+"move": "Swords Dance",
+"move_id": 14,
+"set": "yellow"
+},
+{
+"species": "Goldeen",
+"hack_id": 118,
+"move": "Whirlpool",
+"move_id": 250,
+"set": "crystal"
+},
+{
+"species": "Goldeen",
+"hack_id": 118,
+"move": "Wild Charge",
+"move_id": 528,
+"set": "xy"
+},
+{
+"species": "Seaking",
+"hack_id": 119,
+"move": "Aerial Ace",
+"move_id": 332,
+"set": "xy"
+},
+{
+"species": "Seaking",
+"hack_id": 119,
+"move": "Swords Dance",
+"move_id": 14,
+"set": "yellow"
+},
+{
+"species": "Seaking",
+"hack_id": 119,
+"move": "Whirlpool",
+"move_id": 250,
+"set": "crystal"
+},
+{
+"species": "Seaking",
+"hack_id": 119,
+"move": "Wild Charge",
+"move_id": 528,
+"set": "xy"
+},
+{
+"species": "Magmar",
+"hack_id": 126,
+"move": "Dark Pulse",
+"move_id": 399,
+"set": "xy"
+},
+{
+"species": "Magmar",
+"hack_id": 126,
+"move": "Flamethrower",
+"move_id": 53,
+"set": "yellow"
+},
+{
+"species": "Magmar",
+"hack_id": 126,
+"move": "Overheat",
+"move_id": 315,
+"set": "emerald"
+},
+{
+"species": "Magmar",
+"hack_id": 126,
+"move": "Solarbeam",
+"move_id": 76,
+"set": "crystal"
+},
+{
+"species": "Tauros",
+"hack_id": 128,
+"move": "Flamethrower",
+"move_id": 53,
+"set": "yellow"
+},
+{
+"species": "Tauros",
+"hack_id": 128,
+"move": "Poison Jab",
+"move_id": 398,
+"set": "xy"
+},
+{
+"species": "Gyarados",
+"hack_id": 130,
+"move": "Fly",
+"move_id": 19,
+"set": "yellow"
+},
+{
+"species": "Eevee",
+"hack_id": 133,
+"move": "Dig",
+"move_id": 91,
+"set": "yellow"
+},
+{
+"species": "Eevee",
+"hack_id": 133,
+"move": "Reflect",
+"move_id": 115,
+"set": "xy"
+},
+{
+"species": "Flareon",
+"hack_id": 136,
+"move": "Bulk Up",
+"move_id": 339,
+"set": "xy"
+},
+{
+"species": "Flareon",
+"hack_id": 136,
+"move": "Dig",
+"move_id": 91,
+"set": "crystal"
+},
+{
+"species": "Flareon",
+"hack_id": 136,
+"move": "Flamethrower",
+"move_id": 53,
+"set": "yellow"
+},
+{
+"species": "Flareon",
+"hack_id": 136,
+"move": "Reflect",
+"move_id": 115,
+"set": "xy"
+},
+{
+"species": "Omanyte",
+"hack_id": 138,
+"move": "Rock Slide",
+"move_id": 157,
+"set": "yellow"
+},
+{
+"species": "Omanyte",
+"hack_id": 138,
+"move": "Waterfall",
+"move_id": 127,
+"set": "crystal"
+},
+{
+"species": "Omastar",
+"hack_id": 139,
+"move": "Rock Slide",
+"move_id": 157,
+"set": "yellow"
+},
+{
+"species": "Omastar",
+"hack_id": 139,
+"move": "Waterfall",
+"move_id": 127,
+"set": "crystal"
+},
+{
+"species": "Kabuto",
+"hack_id": 140,
+"move": "Cut",
+"move_id": 15,
+"set": "crystal"
+},
+{
+"species": "Kabuto",
+"hack_id": 140,
+"move": "Dig",
+"move_id": 91,
+"set": "crystal"
+},
+{
+"species": "Kabuto",
+"hack_id": 140,
+"move": "Rock Slide",
+"move_id": 157,
+"set": "yellow"
+},
+{
+"species": "Kabuto",
+"hack_id": 140,
+"move": "Surf",
+"move_id": 57,
+"set": "crystal"
+},
+{
+"species": "Kabuto",
+"hack_id": 140,
+"move": "Swords Dance",
+"move_id": 14,
+"set": "emerald"
+},
+{
+"species": "Kabuto",
+"hack_id": 140,
+"move": "Waterfall",
+"move_id": 127,
+"set": "crystal"
+},
+{
+"species": "Kabuto",
+"hack_id": 140,
+"move": "Whirlpool",
+"move_id": 250,
+"set": "crystal"
+},
+{
+"species": "Kabuto",
+"hack_id": 140,
+"move": "X-Scissor",
+"move_id": 404,
+"set": "xy"
+},
+{
+"species": "Kabutops",
+"hack_id": 141,
+"move": "Dig",
+"move_id": 91,
+"set": "crystal"
+},
+{
+"species": "Kabutops",
+"hack_id": 141,
+"move": "False Swipe",
+"move_id": 206,
+"set": "xy"
+},
+{
+"species": "Kabutops",
+"hack_id": 141,
+"move": "Low Sweep",
+"move_id": 490,
+"set": "xy"
+},
+{
+"species": "Kabutops",
+"hack_id": 141,
+"move": "Rock Slide",
+"move_id": 157,
+"set": "yellow"
+},
+{
+"species": "Kabutops",
+"hack_id": 141,
+"move": "Shadow Claw",
+"move_id": 421,
+"set": "xy"
+},
+{
+"species": "Kabutops",
+"hack_id": 141,
+"move": "Waterfall",
+"move_id": 127,
+"set": "crystal"
+},
+{
+"species": "Aerodactyl",
+"hack_id": 142,
+"move": "Dragon Tail",
+"move_id": 525,
+"set": "xy"
+},
+{
+"species": "Aerodactyl",
+"hack_id": 142,
+"move": "Earthquake",
+"move_id": 89,
+"set": "yellow"
+},
+{
+"species": "Aerodactyl",
+"hack_id": 142,
+"move": "Flamethrower",
+"move_id": 53,
+"set": "yellow"
+},
+{
+"species": "Aerodactyl",
+"hack_id": 142,
+"move": "Rock Slide",
+"move_id": 157,
+"set": "yellow"
+},
+{
+"species": "Snorlax",
+"hack_id": 143,
+"move": "Flamethrower",
+"move_id": 53,
+"set": "yellow"
+},
+{
+"species": "Moltres",
+"hack_id": 146,
+"move": "Flamethrower",
+"move_id": 53,
+"set": "yellow"
+},
+{
+"species": "Moltres",
+"hack_id": 146,
+"move": "Solarbeam",
+"move_id": 76,
+"set": "crystal"
+},
+{
+"species": "Dratini",
+"hack_id": 147,
+"move": "Flamethrower",
+"move_id": 53,
+"set": "yellow"
+},
+{
+"species": "Dragonair",
+"hack_id": 148,
+"move": "Flamethrower",
+"move_id": 53,
+"set": "yellow"
+},
+{
+"species": "Dragonite",
+"hack_id": 149,
+"move": "Flamethrower",
+"move_id": 53,
+"set": "yellow"
+},
+{
+"species": "Dragonite",
+"hack_id": 149,
+"move": "Fly",
+"move_id": 19,
+"set": "yellow"
+},
+{
+"species": "Mewtwo",
+"hack_id": 150,
+"move": "Flamethrower",
+"move_id": 53,
+"set": "yellow"
+},
+{
+"species": "Mew",
+"hack_id": 151,
+"move": "Flamethrower",
+"move_id": 53,
+"set": "yellow"
+},
+{
+"species": "Bulbasaur",
+"hack_id": 1,
+"move": "Sludge Bomb",
+"move_id": 188,
+"set": "crystal"
+},
+{
+"species": "Ivysaur",
+"hack_id": 2,
+"move": "Sludge Bomb",
+"move_id": 188,
+"set": "crystal"
+},
+{
+"species": "Butterfree",
+"hack_id": 12,
+"move": "Dream Eater",
+"move_id": 138,
+"set": "crystal"
+},
+{
+"species": "Butterfree",
+"hack_id": 12,
+"move": "Psyshock",
+"move_id": 473,
+"set": "xy"
+},
+{
+"species": "Pidgey",
+"hack_id": 16,
+"move": "Headbutt",
+"move_id": 29,
+"set": "crystal"
+},
+{
+"species": "Pidgey",
+"hack_id": 16,
+"move": "Sky Drop",
+"move_id": 507,
+"set": "xy"
+},
+{
+"species": "Pidgeotto",
+"hack_id": 17,
+"move": "Headbutt",
+"move_id": 29,
+"set": "crystal"
+},
+{
+"species": "Pidgeotto",
+"hack_id": 17,
+"move": "Sky Drop",
+"move_id": 507,
+"set": "xy"
+},
+{
+"species": "Pidgeot",
+"hack_id": 18,
+"move": "Bulk Up",
+"move_id": 339,
+"set": "xy"
+},
+{
+"species": "Pidgeot",
+"hack_id": 18,
+"move": "Focus Blast",
+"move_id": 411,
+"set": "xy"
+},
+{
+"species": "Pidgeot",
+"hack_id": 18,
+"move": "Headbutt",
+"move_id": 29,
+"set": "crystal"
+},
+{
+"species": "Pidgeot",
+"hack_id": 18,
+"move": "Sky Drop",
+"move_id": 507,
+"set": "xy"
+},
+{
+"species": "Nidoran\u2640",
+"hack_id": 29,
+"move": "Sludge Bomb",
+"move_id": 188,
+"set": "crystal"
+},
+{
+"species": "Nidorina",
+"hack_id": 30,
+"move": "Dig",
+"move_id": 91,
+"set": "crystal"
+},
+{
+"species": "Nidorina",
+"hack_id": 30,
+"move": "Sludge Bomb",
+"move_id": 188,
+"set": "crystal"
+},
+{
+"species": "Nidoran\u2642",
+"hack_id": 32,
+"move": "Sludge Bomb",
+"move_id": 188,
+"set": "crystal"
+},
+{
+"species": "Nidorino",
+"hack_id": 33,
+"move": "Dig",
+"move_id": 91,
+"set": "crystal"
+},
+{
+"species": "Nidorino",
+"hack_id": 33,
+"move": "Sludge Bomb",
+"move_id": 188,
+"set": "crystal"
+},
+{
+"species": "Diglett",
+"hack_id": 50,
+"move": "Infestation",
+"move_id": 611,
+"set": "xy"
+},
+{
+"species": "Diglett",
+"hack_id": 50,
+"move": "Poison Jab",
+"move_id": 398,
+"set": "xy"
+},
+{
+"species": "Diglett",
+"hack_id": 50,
+"move": "Sandstorm",
+"move_id": 201,
+"set": "crystal"
+},
+{
+"species": "Tentacool",
+"hack_id": 72,
+"move": "Flash",
+"move_id": 148,
+"set": "emerald"
+},
+{
+"species": "Tentacool",
+"hack_id": 72,
+"move": "Waterfall",
+"move_id": 127,
+"set": "crystal"
+},
+{
+"species": "Tentacruel",
+"hack_id": 73,
+"move": "Flash",
+"move_id": 148,
+"set": "emerald"
+},
+{
+"species": "Tentacruel",
+"hack_id": 73,
+"move": "Waterfall",
+"move_id": 127,
+"set": "crystal"
+},
+{
+"species": "Slowpoke",
+"hack_id": 79,
+"move": "Waterfall",
+"move_id": 127,
+"set": "crystal"
+},
+{
+"species": "Slowpoke",
+"hack_id": 79,
+"move": "Whirlpool",
+"move_id": 250,
+"set": "crystal"
+},
+{
+"species": "Farfetch'd",
+"hack_id": 83,
+"move": "Brick Break",
+"move_id": 280,
+"set": "xy"
+},
+{
+"species": "Farfetch'd",
+"hack_id": 83,
+"move": "Fury Cutter",
+"move_id": 210,
+"set": "crystal"
+},
+{
+"species": "Farfetch'd",
+"hack_id": 83,
+"move": "Rock Smash",
+"move_id": 249,
+"set": "xy"
+},
+{
+"species": "Seel",
+"hack_id": 86,
+"move": "Payback",
+"move_id": 371,
+"set": "xy"
+},
+{
+"species": "Seel",
+"hack_id": 86,
+"move": "Strength",
+"move_id": 70,
+"set": "crystal"
+},
+{
+"species": "Dewgong",
+"hack_id": 87,
+"move": "Payback",
+"move_id": 371,
+"set": "xy"
+},
+{
+"species": "Dewgong",
+"hack_id": 87,
+"move": "Strength",
+"move_id": 70,
+"set": "crystal"
+},
+{
+"species": "Dewgong",
+"hack_id": 87,
+"move": "U-turn",
+"move_id": 369,
+"set": "xy"
+},
+{
+"species": "Shellder",
+"hack_id": 90,
+"move": "Waterfall",
+"move_id": 127,
+"set": "crystal"
+},
+{
+"species": "Cloyster",
+"hack_id": 91,
+"move": "Waterfall",
+"move_id": 127,
+"set": "crystal"
+},
+{
+"species": "Haunter",
+"hack_id": 93,
+"move": "Thunderpunch",
+"move_id": 9,
+"set": "crystal"
+},
+{
+"species": "Krabby",
+"hack_id": 98,
+"move": "Aerial Ace",
+"move_id": 332,
+"set": "xy"
+},
+{
+"species": "Krabby",
+"hack_id": 98,
+"move": "Dig",
+"move_id": 91,
+"set": "crystal"
+},
+{
+"species": "Krabby",
+"hack_id": 98,
+"move": "Shadow Claw",
+"move_id": 421,
+"set": "xy"
+},
+{
+"species": "Krabby",
+"hack_id": 98,
+"move": "Waterfall",
+"move_id": 127,
+"set": "crystal"
+},
+{
+"species": "Kingler",
+"hack_id": 99,
+"move": "Aerial Ace",
+"move_id": 332,
+"set": "xy"
+},
+{
+"species": "Kingler",
+"hack_id": 99,
+"move": "Dig",
+"move_id": 91,
+"set": "crystal"
+},
+{
+"species": "Kingler",
+"hack_id": 99,
+"move": "Shadow Claw",
+"move_id": 421,
+"set": "xy"
+},
+{
+"species": "Kingler",
+"hack_id": 99,
+"move": "Waterfall",
+"move_id": 127,
+"set": "crystal"
+},
+{
+"species": "Lapras",
+"hack_id": 131,
+"move": "Earthquake",
+"move_id": 89,
+"set": "xy"
+},
+{
+"species": "Lapras",
+"hack_id": 131,
+"move": "Light Screen",
+"move_id": 113,
+"set": "xy"
+},
+{
+"species": "Lapras",
+"hack_id": 131,
+"move": "Reflect",
+"move_id": 115,
+"set": "xy"
+},
+{
+"species": "Lapras",
+"hack_id": 131,
+"move": "Solarbeam",
+"move_id": 76,
+"set": "crystal"
+},
+{
+"species": "Lapras",
+"hack_id": 131,
+"move": "Waterfall",
+"move_id": 127,
+"set": "crystal"
+},
+{
+"species": "Vaporeon",
+"hack_id": 134,
+"move": "Calm Mind",
+"move_id": 347,
+"set": "xy"
+},
+{
+"species": "Vaporeon",
+"hack_id": 134,
+"move": "Dig",
+"move_id": 91,
+"set": "crystal"
+},
+{
+"species": "Vaporeon",
+"hack_id": 134,
+"move": "Frost Breath",
+"move_id": 524,
+"set": "xy"
+},
+{
+"species": "Vaporeon",
+"hack_id": 134,
+"move": "Reflect",
+"move_id": 115,
+"set": "xy"
+},
+{
+"species": "Jolteon",
+"hack_id": 135,
+"move": "Calm Mind",
+"move_id": 347,
+"set": "xy"
+},
+{
+"species": "Jolteon",
+"hack_id": 135,
+"move": "Dig",
+"move_id": 91,
+"set": "crystal"
+},
+{
+"species": "Jolteon",
+"hack_id": 135,
+"move": "Reflect",
+"move_id": 115,
+"set": "xy"
+},
+{
+"species": "Totodile",
+"hack_id": 158,
+"move": "Frost Breath",
+"move_id": 524,
+"set": "xy"
+},
+{
+"species": "Totodile",
+"hack_id": 158,
+"move": "Waterfall",
+"move_id": 127,
+"set": "crystal"
+},
+{
+"species": "Croconaw",
+"hack_id": 159,
+"move": "Bulk Up",
+"move_id": 339,
+"set": "xy"
+},
+{
+"species": "Croconaw",
+"hack_id": 159,
+"move": "Frost Breath",
+"move_id": 524,
+"set": "xy"
+},
+{
+"species": "Croconaw",
+"hack_id": 159,
+"move": "Waterfall",
+"move_id": 127,
+"set": "crystal"
+},
+{
+"species": "Feraligatr",
+"hack_id": 160,
+"move": "Bulk Up",
+"move_id": 339,
+"set": "xy"
+},
+{
+"species": "Feraligatr",
+"hack_id": 160,
+"move": "Frost Breath",
+"move_id": 524,
+"set": "xy"
+},
+{
+"species": "Feraligatr",
+"hack_id": 160,
+"move": "Waterfall",
+"move_id": 127,
+"set": "crystal"
+},
+{
+"species": "Hoothoot",
+"hack_id": 163,
+"move": "Calm Mind",
+"move_id": 347,
+"set": "xy"
+},
+{
+"species": "Hoothoot",
+"hack_id": 163,
+"move": "Light Screen",
+"move_id": 113,
+"set": "emerald"
+},
+{
+"species": "Hoothoot",
+"hack_id": 163,
+"move": "Psychic",
+"move_id": 94,
+"set": "crystal"
+},
+{
+"species": "Hoothoot",
+"hack_id": 163,
+"move": "Shadow Ball",
+"move_id": 247,
+"set": "crystal"
+},
+{
+"species": "Hoothoot",
+"hack_id": 163,
+"move": "Trick Room",
+"move_id": 433,
+"set": "xy"
+},
+{
+"species": "Noctowl",
+"hack_id": 164,
+"move": "Calm Mind",
+"move_id": 347,
+"set": "xy"
+},
+{
+"species": "Noctowl",
+"hack_id": 164,
+"move": "Light Screen",
+"move_id": 113,
+"set": "emerald"
+},
+{
+"species": "Noctowl",
+"hack_id": 164,
+"move": "Psychic",
+"move_id": 94,
+"set": "crystal"
+},
+{
+"species": "Noctowl",
+"hack_id": 164,
+"move": "Psyshock",
+"move_id": 473,
+"set": "xy"
+},
+{
+"species": "Noctowl",
+"hack_id": 164,
+"move": "Shadow Ball",
+"move_id": 247,
+"set": "crystal"
+},
+{
+"species": "Noctowl",
+"hack_id": 164,
+"move": "Sky Drop",
+"move_id": 507,
+"set": "xy"
+},
+{
+"species": "Noctowl",
+"hack_id": 164,
+"move": "Trick Room",
+"move_id": 433,
+"set": "xy"
+},
+{
+"species": "Ledyba",
+"hack_id": 165,
+"move": "Grass Knot",
+"move_id": 447,
+"set": "xy"
+},
+{
+"species": "Ledyba",
+"hack_id": 165,
+"move": "Psychic",
+"move_id": 94,
+"set": "crystal"
+},
+{
+"species": "Ledian",
+"hack_id": 166,
+"move": "Bulk Up",
+"move_id": 339,
+"set": "xy"
+},
+{
+"species": "Ledian",
+"hack_id": 166,
+"move": "Grass Knot",
+"move_id": 447,
+"set": "xy"
+},
+{
+"species": "Ledian",
+"hack_id": 166,
+"move": "Psychic",
+"move_id": 94,
+"set": "crystal"
+},
+{
+"species": "Spinarak",
+"hack_id": 167,
+"move": "Cut",
+"move_id": 15,
+"set": "crystal"
+},
+{
+"species": "Spinarak",
+"hack_id": 167,
+"move": "Fury Cutter",
+"move_id": 210,
+"set": "crystal"
+},
+{
+"species": "Ariados",
+"hack_id": 168,
+"move": "Cut",
+"move_id": 15,
+"set": "crystal"
+},
+{
+"species": "Ariados",
+"hack_id": 168,
+"move": "Fury Cutter",
+"move_id": 210,
+"set": "crystal"
+},
+{
+"species": "Crobat",
+"hack_id": 169,
+"move": "Sludge Bomb",
+"move_id": 188,
+"set": "crystal"
+},
+{
+"species": "Natu",
+"hack_id": 177,
+"move": "Energy Ball",
+"move_id": 412,
+"set": "xy"
+},
+{
+"species": "Natu",
+"hack_id": 177,
+"move": "Fly",
+"move_id": 19,
+"set": "emerald"
+},
+{
+"species": "Natu",
+"hack_id": 177,
+"move": "Steel Wing",
+"move_id": 211,
+"set": "crystal"
+},
+{
+"species": "Xatu",
+"hack_id": 178,
+"move": "Energy Ball",
+"move_id": 412,
+"set": "xy"
+},
+{
+"species": "Xatu",
+"hack_id": 178,
+"move": "Sky Drop",
+"move_id": 507,
+"set": "xy"
+},
+{
+"species": "Xatu",
+"hack_id": 178,
+"move": "Steel Wing",
+"move_id": 211,
+"set": "crystal"
+},
+{
+"species": "Politoed",
+"hack_id": 186,
+"move": "Dazzling Gleam",
+"move_id": 605,
+"set": "xy"
+},
+{
+"species": "Politoed",
+"hack_id": 186,
+"move": "Dream Eater",
+"move_id": 138,
+"set": "crystal"
+},
+{
+"species": "Politoed",
+"hack_id": 186,
+"move": "Light Screen",
+"move_id": 113,
+"set": "emerald"
+},
+{
+"species": "Politoed",
+"hack_id": 186,
+"move": "Smack Down",
+"move_id": 479,
+"set": "xy"
+},
+{
+"species": "Aipom",
+"hack_id": 190,
+"move": "Dig",
+"move_id": 91,
+"set": "crystal"
+},
+{
+"species": "Aipom",
+"hack_id": 190,
+"move": "Smack Down",
+"move_id": 479,
+"set": "xy"
+},
+{
+"species": "Yanma",
+"hack_id": 193,
+"move": "Acrobatics",
+"move_id": 512,
+"set": "xy"
+},
+{
+"species": "Yanma",
+"hack_id": 193,
+"move": "Fury Cutter",
+"move_id": 210,
+"set": "crystal"
+},
+{
+"species": "Yanma",
+"hack_id": 193,
+"move": "Grass Knot",
+"move_id": 447,
+"set": "xy"
+},
+{
+"species": "Yanma",
+"hack_id": 193,
+"move": "Steel Wing",
+"move_id": 211,
+"set": "crystal"
+},
+{
+"species": "Wooper",
+"hack_id": 194,
+"move": "Poison Jab",
+"move_id": 398,
+"set": "xy"
+},
+{
+"species": "Wooper",
+"hack_id": 194,
+"move": "Waterfall",
+"move_id": 127,
+"set": "crystal"
+},
+{
+"species": "Quagsire",
+"hack_id": 195,
+"move": "Poison Jab",
+"move_id": 398,
+"set": "xy"
+},
+{
+"species": "Quagsire",
+"hack_id": 195,
+"move": "Waterfall",
+"move_id": 127,
+"set": "crystal"
+},
+{
+"species": "Espeon",
+"hack_id": 196,
+"move": "Dig",
+"move_id": 91,
+"set": "crystal"
+},
+{
+"species": "Umbreon",
+"hack_id": 197,
+"move": "Calm Mind",
+"move_id": 347,
+"set": "xy"
+},
+{
+"species": "Umbreon",
+"hack_id": 197,
+"move": "Dig",
+"move_id": 91,
+"set": "crystal"
+},
+{
+"species": "Umbreon",
+"hack_id": 197,
+"move": "Reflect",
+"move_id": 115,
+"set": "xy"
+},
+{
+"species": "Umbreon",
+"hack_id": 197,
+"move": "Thief",
+"move_id": 168,
+"set": "crystal"
+},
+{
+"species": "Slowking",
+"hack_id": 199,
+"move": "Waterfall",
+"move_id": 127,
+"set": "crystal"
+},
+{
+"species": "Misdreavus",
+"hack_id": 200,
+"move": "Ice Beam",
+"move_id": 58,
+"set": "xy"
+},
+{
+"species": "Misdreavus",
+"hack_id": 200,
+"move": "Icy Wind",
+"move_id": 196,
+"set": "crystal"
+},
+{
+"species": "Misdreavus",
+"hack_id": 200,
+"move": "Psyshock",
+"move_id": 473,
+"set": "xy"
+},
+{
+"species": "Gligar",
+"hack_id": 207,
+"move": "Earthquake",
+"move_id": 89,
+"set": "crystal"
+},
+{
+"species": "Gligar",
+"hack_id": 207,
+"move": "Mud-Slap",
+"move_id": 189,
+"set": "crystal"
+},
+{
+"species": "Gligar",
+"hack_id": 207,
+"move": "Steel Wing",
+"move_id": 211,
+"set": "crystal"
+},
+{
+"species": "Shuckle",
+"hack_id": 213,
+"move": "Fling",
+"move_id": 374,
+"set": "xy"
+},
+{
+"species": "Shuckle",
+"hack_id": 213,
+"move": "Sweet Scent",
+"move_id": 230,
+"set": "crystal"
+},
+{
+"species": "Shuckle",
+"hack_id": 213,
+"move": "Taunt",
+"move_id": 269,
+"set": "xy"
+},
+{
+"species": "Teddiursa",
+"hack_id": 216,
+"move": "Sweet Scent",
+"move_id": 230,
+"set": "crystal"
+},
+{
+"species": "Slugma",
+"hack_id": 218,
+"move": "Earthquake",
+"move_id": 89,
+"set": "crystal"
+},
+{
+"species": "Slugma",
+"hack_id": 218,
+"move": "Rock Tomb",
+"move_id": 317,
+"set": "emerald"
+},
+{
+"species": "Slugma",
+"hack_id": 218,
+"move": "Sandstorm",
+"move_id": 201,
+"set": "crystal"
+},
+{
+"species": "Slugma",
+"hack_id": 218,
+"move": "Sludge Bomb",
+"move_id": 188,
+"set": "xy"
+},
+{
+"species": "Slugma",
+"hack_id": 218,
+"move": "Sludge Wave",
+"move_id": 482,
+"set": "xy"
+},
+{
+"species": "Magcargo",
+"hack_id": 219,
+"move": "Sandstorm",
+"move_id": 201,
+"set": "crystal"
+},
+{
+"species": "Magcargo",
+"hack_id": 219,
+"move": "Sludge Bomb",
+"move_id": 188,
+"set": "xy"
+},
+{
+"species": "Magcargo",
+"hack_id": 219,
+"move": "Sludge Wave",
+"move_id": 482,
+"set": "xy"
+},
+{
+"species": "Swinub",
+"hack_id": 220,
+"move": "Dig",
+"move_id": 91,
+"set": "crystal"
+},
+{
+"species": "Swinub",
+"hack_id": 220,
+"move": "Frost Breath",
+"move_id": 524,
+"set": "xy"
+},
+{
+"species": "Swinub",
+"hack_id": 220,
+"move": "Sandstorm",
+"move_id": 201,
+"set": "crystal"
+},
+{
+"species": "Piloswine",
+"hack_id": 221,
+"move": "Dig",
+"move_id": 91,
+"set": "crystal"
+},
+{
+"species": "Piloswine",
+"hack_id": 221,
+"move": "Frost Breath",
+"move_id": 524,
+"set": "xy"
+},
+{
+"species": "Piloswine",
+"hack_id": 221,
+"move": "Sandstorm",
+"move_id": 201,
+"set": "crystal"
+},
+{
+"species": "Corsola",
+"hack_id": 222,
+"move": "Dive",
+"move_id": 291,
+"set": "emerald"
+},
+{
+"species": "Corsola",
+"hack_id": 222,
+"move": "Waterfall",
+"move_id": 127,
+"set": "crystal"
+},
+{
+"species": "Remoraid",
+"hack_id": 223,
+"move": "Waterfall",
+"move_id": 127,
+"set": "crystal"
+},
+{
+"species": "Octillery",
+"hack_id": 224,
+"move": "Swords Dance",
+"move_id": 14,
+"set": "xy"
+},
+{
+"species": "Octillery",
+"hack_id": 224,
+"move": "Waterfall",
+"move_id": 127,
+"set": "crystal"
+},
+{
+"species": "Hitmontop",
+"hack_id": 237,
+"move": "Iron Tail",
+"move_id": 231,
+"set": "crystal"
+},
+{
+"species": "Hitmontop",
+"hack_id": 237,
+"move": "Poison Jab",
+"move_id": 398,
+"set": "xy"
+},
+{
+"species": "Hitmontop",
+"hack_id": 237,
+"move": "Rock Tomb",
+"move_id": 317,
+"set": "xy"
+},
+{
+"species": "Magnemite",
+"hack_id": 81,
+"move": "Light Screen",
+"move_id": 113,
+"set": "emerald"
+},
+{
+"species": "Seadra",
+"hack_id": 117,
+"move": "Body Slam",
+"move_id": 34,
+"set": "emerald"
+},
+{
+"species": "Chinchou",
+"hack_id": 170,
+"move": "Icy Wind",
+"move_id": 196,
+"set": "emerald"
+},
+{
+"species": "Raikou",
+"hack_id": 243,
+"move": "Light Screen",
+"move_id": 113,
+"set": "emerald"
+},
+{
+"species": "Raikou",
+"hack_id": 243,
+"move": "Shadow Ball",
+"move_id": 247,
+"set": "emerald"
+},
+{
+"species": "Entei",
+"hack_id": 244,
+"move": "Light Screen",
+"move_id": 113,
+"set": "emerald"
+},
+{
+"species": "Entei",
+"hack_id": 244,
+"move": "Overheat",
+"move_id": 315,
+"set": "emerald"
+},
+{
+"species": "Entei",
+"hack_id": 244,
+"move": "Shadow Ball",
+"move_id": 247,
+"set": "emerald"
+},
+{
+"species": "Suicune",
+"hack_id": 245,
+"move": "Light Screen",
+"move_id": 113,
+"set": "emerald"
+},
+{
+"species": "Torchic",
+"hack_id": 255,
+"move": "Flash",
+"move_id": 148,
+"set": "emerald"
+},
+{
+"species": "Combusken",
+"hack_id": 256,
+"move": "Flash",
+"move_id": 148,
+"set": "emerald"
+},
+{
+"species": "Blaziken",
+"hack_id": 257,
+"move": "Flash",
+"move_id": 148,
+"set": "emerald"
+},
+{
+"species": "Zigzagoon",
+"hack_id": 263,
+"move": "Strength",
+"move_id": 70,
+"set": "emerald"
+},
+{
+"species": "Zigzagoon",
+"hack_id": 263,
+"move": "Wild Charge",
+"move_id": 528,
+"set": "xy"
+},
+{
+"species": "Linoone",
+"hack_id": 264,
+"move": "Waterfall",
+"move_id": 127,
+"set": "emerald"
+},
+{
+"species": "Linoone",
+"hack_id": 264,
+"move": "Wild Charge",
+"move_id": 528,
+"set": "xy"
+},
+{
+"species": "Beautifly",
+"hack_id": 267,
+"move": "Calm Mind",
+"move_id": 347,
+"set": "xy"
+},
+{
+"species": "Beautifly",
+"hack_id": 267,
+"move": "Fly",
+"move_id": 19,
+"set": "emerald"
+},
+{
+"species": "Beautifly",
+"hack_id": 267,
+"move": "Steel Wing",
+"move_id": 211,
+"set": "xy"
+},
+{
+"species": "Lotad",
+"hack_id": 270,
+"move": "Dive",
+"move_id": 291,
+"set": "emerald"
+},
+{
+"species": "Lotad",
+"hack_id": 270,
+"move": "Rock Smash",
+"move_id": 249,
+"set": "emerald"
+},
+{
+"species": "Lotad",
+"hack_id": 270,
+"move": "Strength",
+"move_id": 70,
+"set": "emerald"
+},
+{
+"species": "Lotad",
+"hack_id": 270,
+"move": "Waterfall",
+"move_id": 127,
+"set": "emerald"
+},
+{
+"species": "Seedot",
+"hack_id": 273,
+"move": "Cut",
+"move_id": 15,
+"set": "emerald"
+},
+{
+"species": "Seedot",
+"hack_id": 273,
+"move": "Strength",
+"move_id": 70,
+"set": "emerald"
+},
+{
+"species": "Wingull",
+"hack_id": 278,
+"move": "Sky Drop",
+"move_id": 507,
+"set": "xy"
+},
+{
+"species": "Wingull",
+"hack_id": 278,
+"move": "Surf",
+"move_id": 57,
+"set": "emerald"
+},
+{
+"species": "Masquerain",
+"hack_id": 284,
+"move": "Fly",
+"move_id": 19,
+"set": "emerald"
+},
+{
+"species": "Masquerain",
+"hack_id": 284,
+"move": "Surf",
+"move_id": 57,
+"set": "xy"
+},
+{
+"species": "Whismur",
+"hack_id": 293,
+"move": "Strength",
+"move_id": 70,
+"set": "emerald"
+},
+{
+"species": "Loudred",
+"hack_id": 294,
+"move": "Hyper Beam",
+"move_id": 63,
+"set": "emerald"
+},
+{
+"species": "Loudred",
+"hack_id": 294,
+"move": "Snarl",
+"move_id": 555,
+"set": "xy"
+},
+{
+"species": "Nosepass",
+"hack_id": 299,
+"move": "Brick Break",
+"move_id": 280,
+"set": "xy"
+},
+{
+"species": "Nosepass",
+"hack_id": 299,
+"move": "Calm Mind",
+"move_id": 347,
+"set": "xy"
+},
+{
+"species": "Nosepass",
+"hack_id": 299,
+"move": "Charge Beam",
+"move_id": 451,
+"set": "xy"
+},
+{
+"species": "Nosepass",
+"hack_id": 299,
+"move": "Flash",
+"move_id": 148,
+"set": "emerald"
+},
+{
+"species": "Sableye",
+"hack_id": 302,
+"move": "Strength",
+"move_id": 70,
+"set": "emerald"
+},
+{
+"species": "Sableye",
+"hack_id": 302,
+"move": "Thunder Wave",
+"move_id": 86,
+"set": "xy"
+},
+{
+"species": "Mawile",
+"hack_id": 303,
+"move": "Dazzling Gleam",
+"move_id": 605,
+"set": "xy"
+},
+{
+"species": "Mawile",
+"hack_id": 303,
+"move": "Flash",
+"move_id": 148,
+"set": "emerald"
+},
+{
+"species": "Mawile",
+"hack_id": 303,
+"move": "Frost Breath",
+"move_id": 524,
+"set": "xy"
+},
+{
+"species": "Mawile",
+"hack_id": 303,
+"move": "Hone Claws",
+"move_id": 468,
+"set": "xy"
+},
+{
+"species": "Mawile",
+"hack_id": 303,
+"move": "Shadow Claw",
+"move_id": 421,
+"set": "xy"
+},
+{
+"species": "Aron",
+"hack_id": 304,
+"move": "Bulk Up",
+"move_id": 339,
+"set": "emerald"
+},
+{
+"species": "Aron",
+"hack_id": 304,
+"move": "Flash",
+"move_id": 148,
+"set": "emerald"
+},
+{
+"species": "Aron",
+"hack_id": 304,
+"move": "Wild Charge",
+"move_id": 528,
+"set": "xy"
+},
+{
+"species": "Lairon",
+"hack_id": 305,
+"move": "Bulk Up",
+"move_id": 339,
+"set": "emerald"
+},
+{
+"species": "Lairon",
+"hack_id": 305,
+"move": "Flash",
+"move_id": 148,
+"set": "emerald"
+},
+{
+"species": "Lairon",
+"hack_id": 305,
+"move": "Wild Charge",
+"move_id": 528,
+"set": "xy"
+},
+{
+"species": "Aggron",
+"hack_id": 306,
+"move": "Bulk Up",
+"move_id": 339,
+"set": "emerald"
+},
+{
+"species": "Aggron",
+"hack_id": 306,
+"move": "Flash",
+"move_id": 148,
+"set": "emerald"
+},
+{
+"species": "Aggron",
+"hack_id": 306,
+"move": "Wild Charge",
+"move_id": 528,
+"set": "xy"
+},
+{
+"species": "Electrike",
+"hack_id": 309,
+"move": "Incinerate",
+"move_id": 510,
+"set": "xy"
+},
+{
+"species": "Electrike",
+"hack_id": 309,
+"move": "Shadow Ball",
+"move_id": 247,
+"set": "xy"
+},
+{
+"species": "Electrike",
+"hack_id": 309,
+"move": "Sunny Day",
+"move_id": 241,
+"set": "emerald"
+},
+{
+"species": "Manectric",
+"hack_id": 310,
+"move": "Incinerate",
+"move_id": 510,
+"set": "xy"
+},
+{
+"species": "Manectric",
+"hack_id": 310,
+"move": "Shadow Ball",
+"move_id": 247,
+"set": "emerald"
+},
+{
+"species": "Manectric",
+"hack_id": 310,
+"move": "Sunny Day",
+"move_id": 241,
+"set": "emerald"
+},
+{
+"species": "Manectric",
+"hack_id": 310,
+"move": "U-turn",
+"move_id": 369,
+"set": "xy"
+},
+{
+"species": "Volbeat",
+"hack_id": 313,
+"move": "Calm Mind",
+"move_id": 347,
+"set": "xy"
+},
+{
+"species": "Volbeat",
+"hack_id": 313,
+"move": "Cut",
+"move_id": 15,
+"set": "emerald"
+},
+{
+"species": "Volbeat",
+"hack_id": 313,
+"move": "Wild Charge",
+"move_id": 528,
+"set": "xy"
+},
+{
+"species": "Illumise",
+"hack_id": 314,
+"move": "Calm Mind",
+"move_id": 347,
+"set": "xy"
+},
+{
+"species": "Illumise",
+"hack_id": 314,
+"move": "Cut",
+"move_id": 15,
+"set": "emerald"
+},
+{
+"species": "Illumise",
+"hack_id": 314,
+"move": "Reflect",
+"move_id": 115,
+"set": "emerald"
+},
+{
+"species": "Illumise",
+"hack_id": 314,
+"move": "Wild Charge",
+"move_id": 528,
+"set": "xy"
+},
+{
+"species": "Roselia",
+"hack_id": 315,
+"move": "Rock Smash",
+"move_id": 249,
+"set": "emerald"
+},
+{
+"species": "Torkoal",
+"hack_id": 324,
+"move": "Flash",
+"move_id": 148,
+"set": "emerald"
+},
+{
+"species": "Torkoal",
+"hack_id": 324,
+"move": "Solar Beam",
+"move_id": 76,
+"set": "emerald"
+},
+{
+"species": "Grumpig",
+"hack_id": 326,
+"move": "Dark Pulse",
+"move_id": 399,
+"set": "xy"
+},
+{
+"species": "Grumpig",
+"hack_id": 326,
+"move": "Solar Beam",
+"move_id": 76,
+"set": "emerald"
+},
+{
+"species": "Grumpig",
+"hack_id": 326,
+"move": "Strength",
+"move_id": 70,
+"set": "emerald"
+},
+{
+"species": "Trapinch",
+"hack_id": 328,
+"move": "Flash",
+"move_id": 148,
+"set": "emerald"
+},
+{
+"species": "Vibrava",
+"hack_id": 329,
+"move": "Flash",
+"move_id": 148,
+"set": "emerald"
+},
+{
+"species": "Flygon",
+"hack_id": 330,
+"move": "Flash",
+"move_id": 148,
+"set": "emerald"
+},
+{
+"species": "Cacnea",
+"hack_id": 331,
+"move": "Sludge Bomb",
+"move_id": 188,
+"set": "xy"
+},
+{
+"species": "Cacnea",
+"hack_id": 331,
+"move": "Thief",
+"move_id": 168,
+"set": "emerald"
+},
+{
+"species": "Cacturne",
+"hack_id": 332,
+"move": "Shadow Ball",
+"move_id": 247,
+"set": "xy"
+},
+{
+"species": "Cacturne",
+"hack_id": 332,
+"move": "Sludge Bomb",
+"move_id": 188,
+"set": "xy"
+},
+{
+"species": "Cacturne",
+"hack_id": 332,
+"move": "Thief",
+"move_id": 168,
+"set": "emerald"
+},
+{
+"species": "Altaria",
+"hack_id": 334,
+"move": "Sky Drop",
+"move_id": 507,
+"set": "xy"
+},
+{
+"species": "Altaria",
+"hack_id": 334,
+"move": "Strength",
+"move_id": 70,
+"set": "emerald"
+},
+{
+"species": "Zangoose",
+"hack_id": 335,
+"move": "Cut",
+"move_id": 15,
+"set": "emerald"
+},
+{
+"species": "Lunatone",
+"hack_id": 337,
+"move": "Strength",
+"move_id": 70,
+"set": "emerald"
+},
+{
+"species": "Solrock",
+"hack_id": 338,
+"move": "Brick Break",
+"move_id": 280,
+"set": "emerald"
+},
+{
+"species": "Solrock",
+"hack_id": 338,
+"move": "Strength",
+"move_id": 70,
+"set": "emerald"
+},
+{
+"species": "Baltoy",
+"hack_id": 343,
+"move": "Hyper Beam",
+"move_id": 63,
+"set": "emerald"
+},
+{
+"species": "Baltoy",
+"hack_id": 343,
+"move": "Thunder Wave",
+"move_id": 86,
+"set": "xy"
+},
+{
+"species": "Lileep",
+"hack_id": 345,
+"move": "Cut",
+"move_id": 15,
+"set": "emerald"
+},
+{
+"species": "Lileep",
+"hack_id": 345,
+"move": "Rock Tomb",
+"move_id": 317,
+"set": "emerald"
+},
+{
+"species": "Cradily",
+"hack_id": 346,
+"move": "Cut",
+"move_id": 15,
+"set": "emerald"
+},
+{
+"species": "Anorith",
+"hack_id": 347,
+"move": "Shadow Claw",
+"move_id": 421,
+"set": "xy"
+},
+{
+"species": "Anorith",
+"hack_id": 347,
+"move": "Strength",
+"move_id": 70,
+"set": "emerald"
+},
+{
+"species": "Milotic",
+"hack_id": 350,
+"move": "Dazzling Gleam",
+"move_id": 605,
+"set": "xy"
+},
+{
+"species": "Milotic",
+"hack_id": 350,
+"move": "Frost Breath",
+"move_id": 524,
+"set": "xy"
+},
+{
+"species": "Milotic",
+"hack_id": 350,
+"move": "Light Screen",
+"move_id": 113,
+"set": "emerald"
+},
+{
+"species": "Milotic",
+"hack_id": 350,
+"move": "Reflect",
+"move_id": 115,
+"set": "emerald"
+},
+{
+"species": "Kecleon",
+"hack_id": 352,
+"move": "Psychic",
+"move_id": 94,
+"set": "emerald"
+},
+{
+"species": "Banette",
+"hack_id": 354,
+"move": "Brick Break",
+"move_id": 280,
+"set": "xy"
+},
+{
+"species": "Banette",
+"hack_id": 354,
+"move": "Hone Claws",
+"move_id": 468,
+"set": "xy"
+},
+{
+"species": "Banette",
+"hack_id": 354,
+"move": "Low Sweep",
+"move_id": 490,
+"set": "xy"
+},
+{
+"species": "Banette",
+"hack_id": 354,
+"move": "Rock Smash",
+"move_id": 249,
+"set": "emerald"
+},
+{
+"species": "Banette",
+"hack_id": 354,
+"move": "Wild Charge",
+"move_id": 528,
+"set": "xy"
+},
+{
+"species": "Chimecho",
+"hack_id": 358,
+"move": "Blizzard",
+"move_id": 59,
+"set": "xy"
+},
+{
+"species": "Chimecho",
+"hack_id": 358,
+"move": "Ice Beam",
+"move_id": 58,
+"set": "emerald"
+},
+{
+"species": "Chimecho",
+"hack_id": 358,
+"move": "Thunder",
+"move_id": 87,
+"set": "xy"
+},
+{
+"species": "Chimecho",
+"hack_id": 358,
+"move": "Thunderbolt",
+"move_id": 85,
+"set": "emerald"
+},
+{
+"species": "Relicanth",
+"hack_id": 369,
+"move": "Strength",
+"move_id": 70,
+"set": "emerald"
+},
+{
+"species": "Metang",
+"hack_id": 375,
+"move": "Fire Punch",
+"move_id": 7,
+"set": "emerald"
+},
+{
+"species": "Metang",
+"hack_id": 375,
+"move": "Poison Jab",
+"move_id": 398,
+"set": "xy"
+},
+{
+"species": "Metagross",
+"hack_id": 376,
+"move": "Fire Punch",
+"move_id": 7,
+"set": "emerald"
+},
+{
+"species": "Metagross",
+"hack_id": 376,
+"move": "Fly",
+"move_id": 19,
+"set": "xy"
+},
+{
+"species": "Metagross",
+"hack_id": 376,
+"move": "Poison Jab",
+"move_id": 398,
+"set": "xy"
+},
+{
+"species": "Spearow",
+"hack_id": 21,
+"move": "Sky Drop",
+"move_id": 507,
+"set": "xy"
+},
+{
+"species": "Spearow",
+"hack_id": 21,
+"move": "Swords Dance",
+"move_id": 14,
+"set": "xy"
+},
+{
+"species": "Fearow",
+"hack_id": 22,
+"move": "Sky Drop",
+"move_id": 507,
+"set": "xy"
+},
+{
+"species": "Fearow",
+"hack_id": 22,
+"move": "Swords Dance",
+"move_id": 14,
+"set": "xy"
+},
+{
+"species": "Raichu",
+"hack_id": 26,
+"move": "Cut",
+"move_id": 15,
+"set": "xy"
+},
+{
+"species": "Raichu",
+"hack_id": 26,
+"move": "Fly",
+"move_id": 19,
+"set": "xy"
+},
+{
+"species": "Raichu",
+"hack_id": 26,
+"move": "Surf",
+"move_id": 57,
+"set": "xy"
+},
+{
+"species": "Vileplume",
+"hack_id": 45,
+"move": "Dark Pulse",
+"move_id": 399,
+"set": "xy"
+},
+{
+"species": "Vileplume",
+"hack_id": 45,
+"move": "Sludge Wave",
+"move_id": 482,
+"set": "xy"
+},
+{
+"species": "Paras",
+"hack_id": 46,
+"move": "Infestation",
+"move_id": 611,
+"set": "xy"
+},
+{
+"species": "Paras",
+"hack_id": 46,
+"move": "Poison Jab",
+"move_id": 398,
+"set": "xy"
+},
+{
+"species": "Paras",
+"hack_id": 46,
+"move": "Shadow Claw",
+"move_id": 421,
+"set": "xy"
+},
+{
+"species": "Parasect",
+"hack_id": 47,
+"move": "Infestation",
+"move_id": 611,
+"set": "xy"
+},
+{
+"species": "Parasect",
+"hack_id": 47,
+"move": "Poison Jab",
+"move_id": 398,
+"set": "xy"
+},
+{
+"species": "Parasect",
+"hack_id": 47,
+"move": "Shadow Claw",
+"move_id": 421,
+"set": "xy"
+},
+{
+"species": "Venonat",
+"hack_id": 48,
+"move": "Psyshock",
+"move_id": 473,
+"set": "xy"
+},
+{
+"species": "Venomoth",
+"hack_id": 49,
+"move": "Psyshock",
+"move_id": 473,
+"set": "xy"
+},
+{
+"species": "Mankey",
+"hack_id": 56,
+"move": "Wild Charge",
+"move_id": 528,
+"set": "xy"
+},
+{
+"species": "Primeape",
+"hack_id": 57,
+"move": "Torment",
+"move_id": 259,
+"set": "xy"
+},
+{
+"species": "Primeape",
+"hack_id": 57,
+"move": "Wild Charge",
+"move_id": 528,
+"set": "xy"
+},
+{
+"species": "Bellsprout",
+"hack_id": 69,
+"move": "Payback",
+"move_id": 371,
+"set": "xy"
+},
+{
+"species": "Bellsprout",
+"hack_id": 69,
+"move": "Poison Jab",
+"move_id": 398,
+"set": "xy"
+},
+{
+"species": "Bellsprout",
+"hack_id": 69,
+"move": "Sludge Wave",
+"move_id": 482,
+"set": "xy"
+},
+{
+"species": "Weepinbell",
+"hack_id": 70,
+"move": "Payback",
+"move_id": 371,
+"set": "xy"
+},
+{
+"species": "Weepinbell",
+"hack_id": 70,
+"move": "Poison Jab",
+"move_id": 398,
+"set": "xy"
+},
+{
+"species": "Weepinbell",
+"hack_id": 70,
+"move": "Sludge Wave",
+"move_id": 482,
+"set": "xy"
+},
+{
+"species": "Victreebel",
+"hack_id": 71,
+"move": "Payback",
+"move_id": 371,
+"set": "xy"
+},
+{
+"species": "Victreebel",
+"hack_id": 71,
+"move": "Poison Jab",
+"move_id": 398,
+"set": "xy"
+},
+{
+"species": "Victreebel",
+"hack_id": 71,
+"move": "Sludge Wave",
+"move_id": 482,
+"set": "xy"
+},
+{
+"species": "Drowzee",
+"hack_id": 96,
+"move": "Dark Pulse",
+"move_id": 399,
+"set": "xy"
+},
+{
+"species": "Drowzee",
+"hack_id": 96,
+"move": "Payback",
+"move_id": 371,
+"set": "xy"
+},
+{
+"species": "Drowzee",
+"hack_id": 96,
+"move": "Poison Jab",
+"move_id": 398,
+"set": "xy"
+},
+{
+"species": "Drowzee",
+"hack_id": 96,
+"move": "Rock Slide",
+"move_id": 157,
+"set": "xy"
+},
+{
+"species": "Drowzee",
+"hack_id": 96,
+"move": "Rock Tomb",
+"move_id": 317,
+"set": "xy"
+},
+{
+"species": "Hypno",
+"hack_id": 97,
+"move": "Dark Pulse",
+"move_id": 399,
+"set": "xy"
+},
+{
+"species": "Hypno",
+"hack_id": 97,
+"move": "Payback",
+"move_id": 371,
+"set": "xy"
+},
+{
+"species": "Hypno",
+"hack_id": 97,
+"move": "Poison Jab",
+"move_id": 398,
+"set": "xy"
+},
+{
+"species": "Hypno",
+"hack_id": 97,
+"move": "Rock Slide",
+"move_id": 157,
+"set": "xy"
+},
+{
+"species": "Hypno",
+"hack_id": 97,
+"move": "Rock Tomb",
+"move_id": 317,
+"set": "xy"
+},
+{
+"species": "Hypno",
+"hack_id": 97,
+"move": "Sludge Bomb",
+"move_id": 188,
+"set": "xy"
+},
+{
+"species": "Voltorb",
+"hack_id": 100,
+"move": "Reflect",
+"move_id": 115,
+"set": "xy"
+},
+{
+"species": "Electrode",
+"hack_id": 101,
+"move": "Reflect",
+"move_id": 115,
+"set": "xy"
+},
+{
+"species": "Scyther",
+"hack_id": 123,
+"move": "Acrobatics",
+"move_id": 512,
+"set": "xy"
+},
+{
+"species": "Scyther",
+"hack_id": 123,
+"move": "Fly",
+"move_id": 19,
+"set": "xy"
+},
+{
+"species": "Electabuzz",
+"hack_id": 125,
+"move": "Grass Knot",
+"move_id": 447,
+"set": "xy"
+},
+{
+"species": "Pinsir",
+"hack_id": 127,
+"move": "Poison Jab",
+"move_id": 398,
+"set": "xy"
+},
+{
+"species": "Pinsir",
+"hack_id": 127,
+"move": "Retaliate",
+"move_id": 514,
+"set": "xy"
+},
+{
+"species": "Porygon",
+"hack_id": 137,
+"move": "Volt Switch",
+"move_id": 521,
+"set": "xy"
+},
+{
+"species": "Chikorita",
+"hack_id": 152,
+"move": "Rock Slide",
+"move_id": 157,
+"set": "xy"
+},
+{
+"species": "Chikorita",
+"hack_id": 152,
+"move": "Rock Tomb",
+"move_id": 317,
+"set": "xy"
+},
+{
+"species": "Bayleef",
+"hack_id": 153,
+"move": "Rock Slide",
+"move_id": 157,
+"set": "xy"
+},
+{
+"species": "Bayleef",
+"hack_id": 153,
+"move": "Rock Tomb",
+"move_id": 317,
+"set": "xy"
+},
+{
+"species": "Meganium",
+"hack_id": 154,
+"move": "Calm Mind",
+"move_id": 347,
+"set": "xy"
+},
+{
+"species": "Meganium",
+"hack_id": 154,
+"move": "Dazzling Gleam",
+"move_id": 605,
+"set": "xy"
+},
+{
+"species": "Meganium",
+"hack_id": 154,
+"move": "Rock Slide",
+"move_id": 157,
+"set": "xy"
+},
+{
+"species": "Meganium",
+"hack_id": 154,
+"move": "Rock Tomb",
+"move_id": 317,
+"set": "xy"
+},
+{
+"species": "Typhlosion",
+"hack_id": 157,
+"move": "Explosion",
+"move_id": 153,
+"set": "xy"
+},
+{
+"species": "Ampharos",
+"hack_id": 181,
+"move": "Dragon Tail",
+"move_id": 525,
+"set": "xy"
+},
+{
+"species": "Bellossom",
+"hack_id": 182,
+"move": "Calm Mind",
+"move_id": 347,
+"set": "xy"
+},
+{
+"species": "Bellossom",
+"hack_id": 182,
+"move": "Psychic",
+"move_id": 94,
+"set": "xy"
+},
+{
+"species": "Sudowoodo",
+"hack_id": 185,
+"move": "Low Sweep",
+"move_id": 490,
+"set": "xy"
+},
+{
+"species": "Sudowoodo",
+"hack_id": 185,
+"move": "Swords Dance",
+"move_id": 14,
+"set": "xy"
+},
+{
+"species": "Murkrow",
+"hack_id": 198,
+"move": "Sky Drop",
+"move_id": 507,
+"set": "xy"
+},
+{
+"species": "Murkrow",
+"hack_id": 198,
+"move": "Swords Dance",
+"move_id": 14,
+"set": "xy"
+},
+{
+"species": "Pineco",
+"hack_id": 204,
+"move": "Infestation",
+"move_id": 611,
+"set": "xy"
+},
+{
+"species": "Forretress",
+"hack_id": 205,
+"move": "Infestation",
+"move_id": 611,
+"set": "xy"
+},
+{
+"species": "Forretress",
+"hack_id": 205,
+"move": "Thunder Wave",
+"move_id": 86,
+"set": "xy"
+},
+{
+"species": "Forretress",
+"hack_id": 205,
+"move": "Wild Charge",
+"move_id": 528,
+"set": "xy"
+},
+{
+"species": "Dunsparce",
+"hack_id": 206,
+"move": "Dragon Tail",
+"move_id": 525,
+"set": "xy"
+},
+{
+"species": "Qwilfish",
+"hack_id": 211,
+"move": "Swords Dance",
+"move_id": 14,
+"set": "xy"
+},
+{
+"species": "Scizor",
+"hack_id": 212,
+"move": "Fly",
+"move_id": 19,
+"set": "xy"
+},
+{
+"species": "Delibird",
+"hack_id": 225,
+"move": "Grass Knot",
+"move_id": 447,
+"set": "xy"
+},
+{
+"species": "Delibird",
+"hack_id": 225,
+"move": "Rock Smash",
+"move_id": 249,
+"set": "xy"
+},
+{
+"species": "Delibird",
+"hack_id": 225,
+"move": "Smack Down",
+"move_id": 479,
+"set": "xy"
+},
+{
+"species": "Delibird",
+"hack_id": 225,
+"move": "Steel Wing",
+"move_id": 211,
+"set": "xy"
+},
+{
+"species": "Delibird",
+"hack_id": 225,
+"move": "U-turn",
+"move_id": 369,
+"set": "xy"
+},
+{
+"species": "Mantine",
+"hack_id": 226,
+"move": "Roost",
+"move_id": 355,
+"set": "xy"
+},
+{
+"species": "Kingdra",
+"hack_id": 230,
+"move": "Focus Blast",
+"move_id": 411,
+"set": "xy"
+},
+{
+"species": "Donphan",
+"hack_id": 232,
+"move": "Payback",
+"move_id": 371,
+"set": "xy"
+},
+{
+"species": "Porygon2",
+"hack_id": 233,
+"move": "Volt Switch",
+"move_id": 521,
+"set": "xy"
+},
+{
+"species": "Tyrogue",
+"hack_id": 236,
+"move": "Rock Tomb",
+"move_id": 317,
+"set": "xy"
+},
+{
+"species": "Elekid",
+"hack_id": 239,
+"move": "Grass Knot",
+"move_id": 447,
+"set": "xy"
+},
+{
+"species": "Magby",
+"hack_id": 240,
+"move": "Dark Pulse",
+"move_id": 399,
+"set": "xy"
+},
+{
+"species": "Treecko",
+"hack_id": 252,
+"move": "Dark Pulse",
+"move_id": 399,
+"set": "xy"
+},
+{
+"species": "Treecko",
+"hack_id": 252,
+"move": "Taunt",
+"move_id": 269,
+"set": "xy"
+},
+{
+"species": "Grovyle",
+"hack_id": 253,
+"move": "Dark Pulse",
+"move_id": 399,
+"set": "xy"
+},
+{
+"species": "Grovyle",
+"hack_id": 253,
+"move": "Taunt",
+"move_id": 269,
+"set": "xy"
+},
+{
+"species": "Sceptile",
+"hack_id": 254,
+"move": "Dark Pulse",
+"move_id": 399,
+"set": "xy"
+},
+{
+"species": "Sceptile",
+"hack_id": 254,
+"move": "Dragon Tail",
+"move_id": 525,
+"set": "xy"
+},
+{
+"species": "Sceptile",
+"hack_id": 254,
+"move": "Taunt",
+"move_id": 269,
+"set": "xy"
+},
+{
+"species": "Poochyena",
+"hack_id": 261,
+"move": "Flame Charge",
+"move_id": 488,
+"set": "xy"
+},
+{
+"species": "Poochyena",
+"hack_id": 261,
+"move": "Wild Charge",
+"move_id": 528,
+"set": "xy"
+},
+{
+"species": "Mightyena",
+"hack_id": 262,
+"move": "Aerial Ace",
+"move_id": 332,
+"set": "xy"
+},
+{
+"species": "Mightyena",
+"hack_id": 262,
+"move": "Flame Charge",
+"move_id": 488,
+"set": "xy"
+},
+{
+"species": "Mightyena",
+"hack_id": 262,
+"move": "Wild Charge",
+"move_id": 528,
+"set": "xy"
+},
+{
+"species": "Dustox",
+"hack_id": 269,
+"move": "Calm Mind",
+"move_id": 347,
+"set": "xy"
+},
+{
+"species": "Dustox",
+"hack_id": 269,
+"move": "Fly",
+"move_id": 19,
+"set": "xy"
+},
+{
+"species": "Dustox",
+"hack_id": 269,
+"move": "Steel Wing",
+"move_id": 211,
+"set": "xy"
+},
+{
+"species": "Nuzleaf",
+"hack_id": 274,
+"move": "Taunt",
+"move_id": 269,
+"set": "xy"
+},
+{
+"species": "Shiftry",
+"hack_id": 275,
+"move": "Acrobatics",
+"move_id": 512,
+"set": "xy"
+},
+{
+"species": "Shiftry",
+"hack_id": 275,
+"move": "Taunt",
+"move_id": 269,
+"set": "xy"
+},
+{
+"species": "Taillow",
+"hack_id": 276,
+"move": "Acrobatics",
+"move_id": 512,
+"set": "xy"
+},
+{
+"species": "Taillow",
+"hack_id": 276,
+"move": "Flame Charge",
+"move_id": 488,
+"set": "xy"
+},
+{
+"species": "Taillow",
+"hack_id": 276,
+"move": "Sky Drop",
+"move_id": 507,
+"set": "xy"
+},
+{
+"species": "Swellow",
+"hack_id": 277,
+"move": "Acrobatics",
+"move_id": 512,
+"set": "xy"
+},
+{
+"species": "Swellow",
+"hack_id": 277,
+"move": "Flame Charge",
+"move_id": 488,
+"set": "xy"
+},
+{
+"species": "Swellow",
+"hack_id": 277,
+"move": "Sky Drop",
+"move_id": 507,
+"set": "xy"
+},
+{
+"species": "Surskit",
+"hack_id": 283,
+"move": "Surf",
+"move_id": 57,
+"set": "xy"
+},
+{
+"species": "Breloom",
+"hack_id": 286,
+"move": "Poison Jab",
+"move_id": 398,
+"set": "xy"
+},
+{
+"species": "Slakoth",
+"hack_id": 287,
+"move": "Frost Breath",
+"move_id": 524,
+"set": "xy"
+},
+{
+"species": "Slakoth",
+"hack_id": 287,
+"move": "Payback",
+"move_id": 371,
+"set": "xy"
+},
+{
+"species": "Vigoroth",
+"hack_id": 288,
+"move": "Frost Breath",
+"move_id": 524,
+"set": "xy"
+},
+{
+"species": "Vigoroth",
+"hack_id": 288,
+"move": "Payback",
+"move_id": 371,
+"set": "xy"
+},
+{
+"species": "Vigoroth",
+"hack_id": 288,
+"move": "Poison Jab",
+"move_id": 398,
+"set": "xy"
+},
+{
+"species": "Vigoroth",
+"hack_id": 288,
+"move": "Wild Charge",
+"move_id": 528,
+"set": "xy"
+},
+{
+"species": "Slaking",
+"hack_id": 289,
+"move": "Frost Breath",
+"move_id": 524,
+"set": "xy"
+},
+{
+"species": "Slaking",
+"hack_id": 289,
+"move": "Payback",
+"move_id": 371,
+"set": "xy"
+},
+{
+"species": "Slaking",
+"hack_id": 289,
+"move": "Poison Jab",
+"move_id": 398,
+"set": "xy"
+},
+{
+"species": "Slaking",
+"hack_id": 289,
+"move": "Stone Edge",
+"move_id": 444,
+"set": "xy"
+},
+{
+"species": "Slaking",
+"hack_id": 289,
+"move": "Wild Charge",
+"move_id": 528,
+"set": "xy"
+},
+{
+"species": "Nincada",
+"hack_id": 290,
+"move": "Swords Dance",
+"move_id": 14,
+"set": "xy"
+},
+{
+"species": "Nincada",
+"hack_id": 290,
+"move": "Thief",
+"move_id": 168,
+"set": "xy"
+},
+{
+"species": "Ninjask",
+"hack_id": 291,
+"move": "Acrobatics",
+"move_id": 512,
+"set": "xy"
+},
+{
+"species": "Shedinja",
+"hack_id": 292,
+"move": "Swords Dance",
+"move_id": 14,
+"set": "xy"
+},
+{
+"species": "Exploud",
+"hack_id": 295,
+"move": "Snarl",
+"move_id": 555,
+"set": "xy"
+},
+{
+"species": "Skitty",
+"hack_id": 300,
+"move": "Dazzling Gleam",
+"move_id": 605,
+"set": "xy"
+},
+{
+"species": "Delcatty",
+"hack_id": 301,
+"move": "Dazzling Gleam",
+"move_id": 605,
+"set": "xy"
+},
+{
+"species": "Plusle",
+"hack_id": 311,
+"move": "Aerial Ace",
+"move_id": 332,
+"set": "xy"
+},
+{
+"species": "Plusle",
+"hack_id": 311,
+"move": "Energy Ball",
+"move_id": 412,
+"set": "xy"
+},
+{
+"species": "Minun",
+"hack_id": 312,
+"move": "Aerial Ace",
+"move_id": 332,
+"set": "xy"
+},
+{
+"species": "Minun",
+"hack_id": 312,
+"move": "Energy Ball",
+"move_id": 412,
+"set": "xy"
+},
+{
+"species": "Gulpin",
+"hack_id": 316,
+"move": "Flamethrower",
+"move_id": 53,
+"set": "xy"
+},
+{
+"species": "Gulpin",
+"hack_id": 316,
+"move": "Frost Breath",
+"move_id": 524,
+"set": "xy"
+},
+{
+"species": "Gulpin",
+"hack_id": 316,
+"move": "Poison Jab",
+"move_id": 398,
+"set": "xy"
+},
+{
+"species": "Gulpin",
+"hack_id": 316,
+"move": "Thunderbolt",
+"move_id": 85,
+"set": "xy"
+},
+{
+"species": "Swalot",
+"hack_id": 317,
+"move": "Flamethrower",
+"move_id": 53,
+"set": "xy"
+},
+{
+"species": "Swalot",
+"hack_id": 317,
+"move": "Frost Breath",
+"move_id": 524,
+"set": "xy"
+},
+{
+"species": "Swalot",
+"hack_id": 317,
+"move": "Poison Jab",
+"move_id": 398,
+"set": "xy"
+},
+{
+"species": "Swalot",
+"hack_id": 317,
+"move": "Thunderbolt",
+"move_id": 85,
+"set": "xy"
+},
+{
+"species": "Carvanha",
+"hack_id": 318,
+"move": "Aerial Ace",
+"move_id": 332,
+"set": "xy"
+},
+{
+"species": "Sharpedo",
+"hack_id": 319,
+"move": "Aerial Ace",
+"move_id": 332,
+"set": "xy"
+},
+{
+"species": "Wailmer",
+"hack_id": 320,
+"move": "Explosion",
+"move_id": 153,
+"set": "xy"
+},
+{
+"species": "Wailmer",
+"hack_id": 320,
+"move": "Frost Breath",
+"move_id": 524,
+"set": "xy"
+},
+{
+"species": "Wailmer",
+"hack_id": 320,
+"move": "Gyro Ball",
+"move_id": 360,
+"set": "xy"
+},
+{
+"species": "Wailmer",
+"hack_id": 320,
+"move": "Payback",
+"move_id": 371,
+"set": "xy"
+},
+{
+"species": "Wailord",
+"hack_id": 321,
+"move": "Explosion",
+"move_id": 153,
+"set": "xy"
+},
+{
+"species": "Wailord",
+"hack_id": 321,
+"move": "Frost Breath",
+"move_id": 524,
+"set": "xy"
+},
+{
+"species": "Wailord",
+"hack_id": 321,
+"move": "Gyro Ball",
+"move_id": 360,
+"set": "xy"
+},
+{
+"species": "Wailord",
+"hack_id": 321,
+"move": "Payback",
+"move_id": 371,
+"set": "xy"
+},
+{
+"species": "Wailord",
+"hack_id": 321,
+"move": "Rock Slide",
+"move_id": 157,
+"set": "xy"
+},
+{
+"species": "Swablu",
+"hack_id": 333,
+"move": "Sky Drop",
+"move_id": 507,
+"set": "xy"
+},
+{
+"species": "Seviper",
+"hack_id": 336,
+"move": "Rock Slide",
+"move_id": 157,
+"set": "xy"
+},
+{
+"species": "Seviper",
+"hack_id": 336,
+"move": "Rock Tomb",
+"move_id": 317,
+"set": "xy"
+},
+{
+"species": "Seviper",
+"hack_id": 336,
+"move": "Surf",
+"move_id": 57,
+"set": "xy"
+},
+{
+"species": "Barboach",
+"hack_id": 339,
+"move": "Charge Beam",
+"move_id": 451,
+"set": "xy"
+},
+{
+"species": "Barboach",
+"hack_id": 339,
+"move": "Thunder Wave",
+"move_id": 86,
+"set": "xy"
+},
+{
+"species": "Barboach",
+"hack_id": 339,
+"move": "Wild Charge",
+"move_id": 528,
+"set": "xy"
+},
+{
+"species": "Whiscash",
+"hack_id": 340,
+"move": "Charge Beam",
+"move_id": 451,
+"set": "xy"
+},
+{
+"species": "Whiscash",
+"hack_id": 340,
+"move": "Thunder Wave",
+"move_id": 86,
+"set": "xy"
+},
+{
+"species": "Whiscash",
+"hack_id": 340,
+"move": "Wild Charge",
+"move_id": 528,
+"set": "xy"
+},
+{
+"species": "Corphish",
+"hack_id": 341,
+"move": "Shadow Claw",
+"move_id": 421,
+"set": "xy"
+},
+{
+"species": "Crawdaunt",
+"hack_id": 342,
+"move": "Shadow Claw",
+"move_id": 421,
+"set": "xy"
+},
+{
+"species": "Claydol",
+"hack_id": 344,
+"move": "Thunder Wave",
+"move_id": 86,
+"set": "xy"
+},
+{
+"species": "Armaldo",
+"hack_id": 348,
+"move": "Shadow Claw",
+"move_id": 421,
+"set": "xy"
+},
+{
+"species": "Feebas",
+"hack_id": 349,
+"move": "Frost Breath",
+"move_id": 524,
+"set": "xy"
+},
+{
+"species": "Castform",
+"hack_id": 351,
+"move": "Calm Mind",
+"move_id": 347,
+"set": "xy"
+},
+{
+"species": "Castform",
+"hack_id": 351,
+"move": "Charge Beam",
+"move_id": 451,
+"set": "xy"
+},
+{
+"species": "Castform",
+"hack_id": 351,
+"move": "Frost Breath",
+"move_id": 524,
+"set": "xy"
+},
+{
+"species": "Castform",
+"hack_id": 351,
+"move": "Will-O-Wisp",
+"move_id": 261,
+"set": "xy"
+},
+{
+"species": "Shuppet",
+"hack_id": 353,
+"move": "Wild Charge",
+"move_id": 528,
+"set": "xy"
+},
+{
+"species": "Dusclops",
+"hack_id": 356,
+"move": "Smack Down",
+"move_id": 479,
+"set": "xy"
+},
+{
+"species": "Absol",
+"hack_id": 359,
+"move": "Brick Break",
+"move_id": 280,
+"set": "xy"
+},
+{
+"species": "Absol",
+"hack_id": 359,
+"move": "Dig",
+"move_id": 91,
+"set": "xy"
+},
+{
+"species": "Absol",
+"hack_id": 359,
+"move": "Frost Breath",
+"move_id": 524,
+"set": "xy"
+},
+{
+"species": "Absol",
+"hack_id": 359,
+"move": "Poison Jab",
+"move_id": 398,
+"set": "xy"
+},
+{
+"species": "Glalie",
+"hack_id": 362,
+"move": "Rock Slide",
+"move_id": 157,
+"set": "xy"
+},
+{
+"species": "Glalie",
+"hack_id": 362,
+"move": "Rock Tomb",
+"move_id": 317,
+"set": "xy"
+},
+{
+"species": "Walrein",
+"hack_id": 365,
+"move": "Payback",
+"move_id": 371,
+"set": "xy"
+},
+{
+"species": "Gorebyss",
+"hack_id": 368,
+"move": "Dazzling Gleam",
+"move_id": 605,
+"set": "xy"
+},
+{
+"species": "Luvdisc",
+"hack_id": 370,
+"move": "Calm Mind",
+"move_id": 347,
+"set": "xy"
+},
+{
+"species": "Luvdisc",
+"hack_id": 370,
+"move": "Dazzling Gleam",
+"move_id": 605,
+"set": "xy"
+},
+{
+"species": "Luvdisc",
+"hack_id": 370,
+"move": "Grass Knot",
+"move_id": 447,
+"set": "xy"
+},
+{
+"species": "Luvdisc",
+"hack_id": 370,
+"move": "Light Screen",
+"move_id": 113,
+"set": "xy"
+},
+{
+"species": "Luvdisc",
+"hack_id": 370,
+"move": "Reflect",
+"move_id": 115,
+"set": "xy"
+},
+{
+"species": "Regirock",
+"hack_id": 377,
+"move": "Bulk Up",
+"move_id": 339,
+"set": "xy"
+},
+{
+"species": "Regice",
+"hack_id": 378,
+"move": "Calm Mind",
+"move_id": 347,
+"set": "xy"
+},
+{
+"species": "Regice",
+"hack_id": 378,
+"move": "Smack Down",
+"move_id": 479,
+"set": "xy"
+},
+{
+"species": "Registeel",
+"hack_id": 379,
+"move": "Smack Down",
+"move_id": 479,
+"set": "xy"
+},
+{
+"species": "Kyogre",
+"hack_id": 382,
+"move": "Frost Breath",
+"move_id": 524,
+"set": "xy"
+},
+{
+"species": "Groudon",
+"hack_id": 383,
+"move": "Flame Charge",
+"move_id": 488,
+"set": "xy"
+},
+{
+"species": "Groudon",
+"hack_id": 383,
+"move": "Wild Charge",
+"move_id": 528,
+"set": "xy"
+},
+{
+"species": "Groudon",
+"hack_id": 383,
+"move": "X-Scissor",
+"move_id": 404,
+"set": "xy"
+},
+{
+"species": "Rayquaza",
+"hack_id": 384,
+"move": "Acrobatics",
+"move_id": 512,
+"set": "xy"
+},
+{
+"species": "Rayquaza",
+"hack_id": 384,
+"move": "Charge Beam",
+"move_id": 451,
+"set": "xy"
+},
+{
+"species": "Rayquaza",
+"hack_id": 384,
+"move": "U-turn",
+"move_id": 369,
+"set": "xy"
+},
+{
+"species": "Deoxys",
+"hack_id": 386,
+"move": "Acrobatics",
+"move_id": 512,
+"set": "xy"
+},
+{
+"species": "Deoxys",
+"hack_id": 386,
+"move": "Smack Down",
+"move_id": 479,
+"set": "xy"
+},
+{
+"species": "Deoxys",
+"hack_id": 386,
+"move": "Wild Charge",
+"move_id": 528,
+"set": "xy"
+},
+{
+"species": "Ambipom",
+"hack_id": 424,
+"move": "Smack Down",
+"move_id": 479,
+"set": "xy"
+},
+{
+"species": "Mismagius",
+"hack_id": 429,
+"move": "Ice Beam",
+"move_id": 58,
+"set": "xy"
+},
+{
+"species": "Honchkrow",
+"hack_id": 430,
+"move": "Flame Charge",
+"move_id": 488,
+"set": "xy"
+},
+{
+"species": "Honchkrow",
+"hack_id": 430,
+"move": "Focus Blast",
+"move_id": 411,
+"set": "xy"
+},
+{
+"species": "Honchkrow",
+"hack_id": 430,
+"move": "Sky Drop",
+"move_id": 507,
+"set": "xy"
+},
+{
+"species": "Honchkrow",
+"hack_id": 430,
+"move": "Swords Dance",
+"move_id": 14,
+"set": "xy"
+},
+{
+"species": "Bonsly",
+"hack_id": 438,
+"move": "Low Sweep",
+"move_id": 490,
+"set": "xy"
+},
+{
+"species": "Bonsly",
+"hack_id": 438,
+"move": "Stone Edge",
+"move_id": 444,
+"set": "xy"
+},
+{
+"species": "Mantyke",
+"hack_id": 458,
+"move": "Roost",
+"move_id": 355,
+"set": "xy"
+},
+{
+"species": "Tangrowth",
+"hack_id": 465,
+"move": "Smack Down",
+"move_id": 479,
+"set": "xy"
+},
+{
+"species": "Electivire",
+"hack_id": 466,
+"move": "Bulk Up",
+"move_id": 339,
+"set": "xy"
+},
+{
+"species": "Electivire",
+"hack_id": 466,
+"move": "Grass Knot",
+"move_id": 447,
+"set": "xy"
+},
+{
+"species": "Magmortar",
+"hack_id": 467,
+"move": "Calm Mind",
+"move_id": 347,
+"set": "xy"
+},
+{
+"species": "Magmortar",
+"hack_id": 467,
+"move": "Dark Pulse",
+"move_id": 399,
+"set": "xy"
+},
+{
+"species": "Yanmega",
+"hack_id": 469,
+"move": "Acrobatics",
+"move_id": 512,
+"set": "xy"
+},
+{
+"species": "Yanmega",
+"hack_id": 469,
+"move": "Dark Pulse",
+"move_id": 399,
+"set": "xy"
+},
+{
+"species": "Yanmega",
+"hack_id": 469,
+"move": "Fly",
+"move_id": 19,
+"set": "xy"
+},
+{
+"species": "Yanmega",
+"hack_id": 469,
+"move": "Grass Knot",
+"move_id": 447,
+"set": "xy"
+},
+{
+"species": "Yanmega",
+"hack_id": 469,
+"move": "Shadow Claw",
+"move_id": 421,
+"set": "xy"
+},
+{
+"species": "Leafeon",
+"hack_id": 470,
+"move": "Bulk Up",
+"move_id": 339,
+"set": "xy"
+},
+{
+"species": "Leafeon",
+"hack_id": 470,
+"move": "Cut",
+"move_id": 15,
+"set": "xy"
+},
+{
+"species": "Leafeon",
+"hack_id": 470,
+"move": "Reflect",
+"move_id": 115,
+"set": "xy"
+},
+{
+"species": "Glaceon",
+"hack_id": 471,
+"move": "Calm Mind",
+"move_id": 347,
+"set": "xy"
+},
+{
+"species": "Glaceon",
+"hack_id": 471,
+"move": "Dazzling Gleam",
+"move_id": 605,
+"set": "xy"
+},
+{
+"species": "Glaceon",
+"hack_id": 471,
+"move": "Reflect",
+"move_id": 115,
+"set": "xy"
+},
+{
+"species": "Mamoswine",
+"hack_id": 473,
+"move": "Frost Breath",
+"move_id": 524,
+"set": "xy"
+},
+{
+"species": "Porygon-Z",
+"hack_id": 474,
+"move": "Overheat",
+"move_id": 315,
+"set": "xy"
+},
+{
+"species": "Porygon-Z",
+"hack_id": 474,
+"move": "Volt Switch",
+"move_id": 521,
+"set": "xy"
+},
+{
+"species": "Probopass",
+"hack_id": 476,
+"move": "Brick Break",
+"move_id": 280,
+"set": "xy"
+},
+{
+"species": "Probopass",
+"hack_id": 476,
+"move": "Calm Mind",
+"move_id": 347,
+"set": "xy"
+},
+{
+"species": "Probopass",
+"hack_id": 476,
+"move": "Charge Beam",
+"move_id": 451,
+"set": "xy"
+},
+{
+"species": "Probopass",
+"hack_id": 476,
+"move": "Gyro Ball",
+"move_id": 360,
+"set": "xy"
+},
+{
+"species": "Dusknoir",
+"hack_id": 477,
+"move": "Bulk Up",
+"move_id": 339,
+"set": "xy"
+},
+{
+"species": "Dusknoir",
+"hack_id": 477,
+"move": "Smack Down",
+"move_id": 479,
+"set": "xy"
+}
+],
+"egg": [
+{
+"species": "Bulbasaur",
+"hack_id": 1,
+"move": "Ancient Power",
+"move_id": 246,
+"set": "emerald"
+},
+{
+"species": "Bulbasaur",
+"hack_id": 1,
+"move": "Bind",
+"move_id": 20,
+"set": "xy"
+},
+{
+"species": "Bulbasaur",
+"hack_id": 1,
+"move": "Knock Off",
+"move_id": 282,
+"set": "xy"
+},
+{
+"species": "Charmander",
+"hack_id": 4,
+"move": "Dynamic Punch",
+"move_id": 223,
+"set": "xy"
+},
+{
+"species": "Charmander",
+"hack_id": 4,
+"move": "Heat Wave",
+"move_id": 257,
+"set": "emerald"
+},
+{
+"species": "Charmander",
+"hack_id": 4,
+"move": "Iron Tail",
+"move_id": 231,
+"set": "xy"
+},
+{
+"species": "Charmander",
+"hack_id": 4,
+"move": "Thunder Punch",
+"move_id": 9,
+"set": "xy"
+},
+{
+"species": "Pidgey",
+"hack_id": 16,
+"move": "Curse",
+"move_id": 174,
+"set": "xy"
+},
+{
+"species": "Pidgey",
+"hack_id": 16,
+"move": "Double-Edge",
+"move_id": 38,
+"set": "xy"
+},
+{
+"species": "Pidgey",
+"hack_id": 16,
+"move": "Heat Wave",
+"move_id": 257,
+"set": "xy"
+},
+{
+"species": "Pidgey",
+"hack_id": 16,
+"move": "Ominous Wind",
+"move_id": 466,
+"set": "xy"
+},
+{
+"species": "Pidgey",
+"hack_id": 16,
+"move": "Pluck",
+"move_id": 365,
+"set": "xy"
+},
+{
+"species": "Pidgey",
+"hack_id": 16,
+"move": "Refresh",
+"move_id": 287,
+"set": "emerald"
+},
+{
+"species": "Pidgey",
+"hack_id": 16,
+"move": "Work Up",
+"move_id": 526,
+"set": "xy"
+},
+{
+"species": "Rattata",
+"hack_id": 19,
+"move": "Body Slam",
+"move_id": 34,
+"set": "xy"
+},
+{
+"species": "Rattata",
+"hack_id": 19,
+"move": "Covet",
+"move_id": 343,
+"set": "xy"
+},
+{
+"species": "Rattata",
+"hack_id": 19,
+"move": "Icy Wind",
+"move_id": 196,
+"set": "xy"
+},
+{
+"species": "Rattata",
+"hack_id": 19,
+"move": "Iron Tail",
+"move_id": 231,
+"set": "xy"
+},
+{
+"species": "Rattata",
+"hack_id": 19,
+"move": "Refresh",
+"move_id": 287,
+"set": "emerald"
+},
+{
+"species": "Rattata",
+"hack_id": 19,
+"move": "Zen Headbutt",
+"move_id": 428,
+"set": "xy"
+},
+{
+"species": "Ekans",
+"hack_id": 23,
+"move": "Aqua Tail",
+"move_id": 401,
+"set": "xy"
+},
+{
+"species": "Ekans",
+"hack_id": 23,
+"move": "Crunch",
+"move_id": 242,
+"set": "emerald"
+},
+{
+"species": "Ekans",
+"hack_id": 23,
+"move": "Fire Fang",
+"move_id": 424,
+"set": "xy"
+},
+{
+"species": "Ekans",
+"hack_id": 23,
+"move": "Ice Fang",
+"move_id": 423,
+"set": "xy"
+},
+{
+"species": "Ekans",
+"hack_id": 23,
+"move": "Refresh",
+"move_id": 287,
+"set": "emerald"
+},
+{
+"species": "Ekans",
+"hack_id": 23,
+"move": "Seed Bomb",
+"move_id": 402,
+"set": "xy"
+},
+{
+"species": "Ekans",
+"hack_id": 23,
+"move": "Thunder Fang",
+"move_id": 422,
+"set": "xy"
+},
+{
+"species": "Paras",
+"hack_id": 46,
+"move": "Bullet Seed",
+"move_id": 331,
+"set": "xy"
+},
+{
+"species": "Paras",
+"hack_id": 46,
+"move": "Knock Off",
+"move_id": 282,
+"set": "xy"
+},
+{
+"species": "Paras",
+"hack_id": 46,
+"move": "Pain Split",
+"move_id": 220,
+"set": "xy"
+},
+{
+"species": "Paras",
+"hack_id": 46,
+"move": "Rapid Spin",
+"move_id": 229,
+"set": "xy"
+},
+{
+"species": "Paras",
+"hack_id": 46,
+"move": "Refresh",
+"move_id": 287,
+"set": "emerald"
+},
+{
+"species": "Venonat",
+"hack_id": 48,
+"move": "Natural Gift",
+"move_id": 363,
+"set": "xy"
+},
+{
+"species": "Venonat",
+"hack_id": 48,
+"move": "Refresh",
+"move_id": 287,
+"set": "emerald"
+},
+{
+"species": "Meowth",
+"hack_id": 52,
+"move": "Bounce",
+"move_id": 340,
+"set": "xy"
+},
+{
+"species": "Meowth",
+"hack_id": 52,
+"move": "Covet",
+"move_id": 343,
+"set": "xy"
+},
+{
+"species": "Meowth",
+"hack_id": 52,
+"move": "Follow Me",
+"move_id": 266,
+"set": "emerald"
+},
+{
+"species": "Meowth",
+"hack_id": 52,
+"move": "Gunk Shot",
+"move_id": 441,
+"set": "xy"
+},
+{
+"species": "Meowth",
+"hack_id": 52,
+"move": "Icy Wind",
+"move_id": 196,
+"set": "xy"
+},
+{
+"species": "Meowth",
+"hack_id": 52,
+"move": "Sing",
+"move_id": 47,
+"set": "xy"
+},
+{
+"species": "Mankey",
+"hack_id": 56,
+"move": "Dual Chop",
+"move_id": 530,
+"set": "xy"
+},
+{
+"species": "Mankey",
+"hack_id": 56,
+"move": "Endeavor",
+"move_id": 283,
+"set": "xy"
+},
+{
+"species": "Mankey",
+"hack_id": 56,
+"move": "Faint Attack",
+"move_id": 185,
+"set": "emerald"
+},
+{
+"species": "Mankey",
+"hack_id": 56,
+"move": "Fire Punch",
+"move_id": 7,
+"set": "xy"
+},
+{
+"species": "Mankey",
+"hack_id": 56,
+"move": "Gunk Shot",
+"move_id": 441,
+"set": "xy"
+},
+{
+"species": "Mankey",
+"hack_id": 56,
+"move": "Helping Hand",
+"move_id": 270,
+"set": "xy"
+},
+{
+"species": "Mankey",
+"hack_id": 56,
+"move": "Ice Punch",
+"move_id": 8,
+"set": "xy"
+},
+{
+"species": "Mankey",
+"hack_id": 56,
+"move": "Iron Tail",
+"move_id": 231,
+"set": "xy"
+},
+{
+"species": "Mankey",
+"hack_id": 56,
+"move": "Thunder Punch",
+"move_id": 9,
+"set": "xy"
+},
+{
+"species": "Growlithe",
+"hack_id": 58,
+"move": "Curse",
+"move_id": 174,
+"set": "emerald"
+},
+{
+"species": "Growlithe",
+"hack_id": 58,
+"move": "Dragon Pulse",
+"move_id": 406,
+"set": "xy"
+},
+{
+"species": "Growlithe",
+"hack_id": 58,
+"move": "Iron Head",
+"move_id": 442,
+"set": "xy"
+},
+{
+"species": "Growlithe",
+"hack_id": 58,
+"move": "Morning Sun",
+"move_id": 234,
+"set": "emerald"
+},
+{
+"species": "Poliwag",
+"hack_id": 60,
+"move": "Aqua Jet",
+"move_id": 453,
+"set": "xy"
+},
+{
+"species": "Poliwag",
+"hack_id": 60,
+"move": "Counter",
+"move_id": 68,
+"set": "xy"
+},
+{
+"species": "Poliwag",
+"hack_id": 60,
+"move": "Icy Wind",
+"move_id": 196,
+"set": "xy"
+},
+{
+"species": "Poliwag",
+"hack_id": 60,
+"move": "Sweet Kiss",
+"move_id": 186,
+"set": "xy"
+},
+{
+"species": "Poliwag",
+"hack_id": 60,
+"move": "Whirlpool",
+"move_id": 250,
+"set": "emerald"
+},
+{
+"species": "Poliwag",
+"hack_id": 60,
+"move": "Work Up",
+"move_id": 526,
+"set": "xy"
+},
+{
+"species": "Abra",
+"hack_id": 63,
+"move": "Foul Play",
+"move_id": 492,
+"set": "xy"
+},
+{
+"species": "Abra",
+"hack_id": 63,
+"move": "Gravity",
+"move_id": 356,
+"set": "xy"
+},
+{
+"species": "Abra",
+"hack_id": 63,
+"move": "Magic Coat",
+"move_id": 277,
+"set": "xy"
+},
+{
+"species": "Abra",
+"hack_id": 63,
+"move": "Recycle",
+"move_id": 278,
+"set": "emerald"
+},
+{
+"species": "Abra",
+"hack_id": 63,
+"move": "Signal Beam",
+"move_id": 324,
+"set": "xy"
+},
+{
+"species": "Machop",
+"hack_id": 66,
+"move": "Helping Hand",
+"move_id": 270,
+"set": "xy"
+},
+{
+"species": "Ponyta",
+"hack_id": 77,
+"move": "Baton Pass",
+"move_id": 226,
+"set": "emerald"
+},
+{
+"species": "Ponyta",
+"hack_id": 77,
+"move": "Body Slam",
+"move_id": 34,
+"set": "xy"
+},
+{
+"species": "Ponyta",
+"hack_id": 77,
+"move": "Drill Run",
+"move_id": 529,
+"set": "xy"
+},
+{
+"species": "Ponyta",
+"hack_id": 77,
+"move": "Iron Tail",
+"move_id": 231,
+"set": "xy"
+},
+{
+"species": "Ponyta",
+"hack_id": 77,
+"move": "Quick Attack",
+"move_id": 98,
+"set": "xy"
+},
+{
+"species": "Slowpoke",
+"hack_id": 79,
+"move": "After You",
+"move_id": 495,
+"set": "xy"
+},
+{
+"species": "Slowpoke",
+"hack_id": 79,
+"move": "Foul Play",
+"move_id": 492,
+"set": "xy"
+},
+{
+"species": "Slowpoke",
+"hack_id": 79,
+"move": "Heal Block",
+"move_id": 377,
+"set": "xy"
+},
+{
+"species": "Slowpoke",
+"hack_id": 79,
+"move": "Icy Wind",
+"move_id": 196,
+"set": "xy"
+},
+{
+"species": "Slowpoke",
+"hack_id": 79,
+"move": "Imprison",
+"move_id": 286,
+"set": "emerald"
+},
+{
+"species": "Slowpoke",
+"hack_id": 79,
+"move": "Signal Beam",
+"move_id": 324,
+"set": "xy"
+},
+{
+"species": "Slowpoke",
+"hack_id": 79,
+"move": "Skill Swap",
+"move_id": 285,
+"set": "xy"
+},
+{
+"species": "Slowpoke",
+"hack_id": 79,
+"move": "Trick",
+"move_id": 271,
+"set": "xy"
+},
+{
+"species": "Farfetch'd",
+"hack_id": 83,
+"move": "Baton Pass",
+"move_id": 226,
+"set": "emerald"
+},
+{
+"species": "Farfetch'd",
+"hack_id": 83,
+"move": "Defog",
+"move_id": 432,
+"set": "xy"
+},
+{
+"species": "Farfetch'd",
+"hack_id": 83,
+"move": "Detect",
+"move_id": 197,
+"set": "xy"
+},
+{
+"species": "Farfetch'd",
+"hack_id": 83,
+"move": "Helping Hand",
+"move_id": 270,
+"set": "xy"
+},
+{
+"species": "Farfetch'd",
+"hack_id": 83,
+"move": "Iron Tail",
+"move_id": 231,
+"set": "xy"
+},
+{
+"species": "Farfetch'd",
+"hack_id": 83,
+"move": "Tailwind",
+"move_id": 366,
+"set": "xy"
+},
+{
+"species": "Farfetch'd",
+"hack_id": 83,
+"move": "Wish",
+"move_id": 273,
+"set": "emerald"
+},
+{
+"species": "Doduo",
+"hack_id": 84,
+"move": "Baton Pass",
+"move_id": 226,
+"set": "emerald"
+},
+{
+"species": "Doduo",
+"hack_id": 84,
+"move": "Body Slam",
+"move_id": 34,
+"set": "xy"
+},
+{
+"species": "Doduo",
+"hack_id": 84,
+"move": "Knock Off",
+"move_id": 282,
+"set": "xy"
+},
+{
+"species": "Shellder",
+"hack_id": 90,
+"move": "Icy Wind",
+"move_id": 196,
+"set": "xy"
+},
+{
+"species": "Shellder",
+"hack_id": 90,
+"move": "Refresh",
+"move_id": 287,
+"set": "emerald"
+},
+{
+"species": "Shellder",
+"hack_id": 90,
+"move": "Signal Beam",
+"move_id": 324,
+"set": "xy"
+},
+{
+"species": "Drowzee",
+"hack_id": 96,
+"move": "Baton Pass",
+"move_id": 226,
+"set": "emerald"
+},
+{
+"species": "Drowzee",
+"hack_id": 96,
+"move": "Belly Drum",
+"move_id": 187,
+"set": "xy"
+},
+{
+"species": "Drowzee",
+"hack_id": 96,
+"move": "Drain Punch",
+"move_id": 409,
+"set": "xy"
+},
+{
+"species": "Drowzee",
+"hack_id": 96,
+"move": "Low Kick",
+"move_id": 67,
+"set": "xy"
+},
+{
+"species": "Drowzee",
+"hack_id": 96,
+"move": "Recycle",
+"move_id": 278,
+"set": "emerald"
+},
+{
+"species": "Drowzee",
+"hack_id": 96,
+"move": "Signal Beam",
+"move_id": 324,
+"set": "xy"
+},
+{
+"species": "Drowzee",
+"hack_id": 96,
+"move": "Trick",
+"move_id": 271,
+"set": "xy"
+},
+{
+"species": "Drowzee",
+"hack_id": 96,
+"move": "Wish",
+"move_id": 273,
+"set": "emerald"
+},
+{
+"species": "Exeggcute",
+"hack_id": 102,
+"move": "Egg Bomb",
+"move_id": 121,
+"set": "xy"
+},
+{
+"species": "Exeggcute",
+"hack_id": 102,
+"move": "Gravity",
+"move_id": 356,
+"set": "xy"
+},
+{
+"species": "Exeggcute",
+"hack_id": 102,
+"move": "Refresh",
+"move_id": 287,
+"set": "emerald"
+},
+{
+"species": "Exeggcute",
+"hack_id": 102,
+"move": "Rollout",
+"move_id": 205,
+"set": "xy"
+},
+{
+"species": "Exeggcute",
+"hack_id": 102,
+"move": "Wish",
+"move_id": 273,
+"set": "emerald"
+},
+{
+"species": "Lickitung",
+"hack_id": 108,
+"move": "Aqua Tail",
+"move_id": 401,
+"set": "xy"
+},
+{
+"species": "Lickitung",
+"hack_id": 108,
+"move": "Fire Punch",
+"move_id": 7,
+"set": "xy"
+},
+{
+"species": "Lickitung",
+"hack_id": 108,
+"move": "Heal Bell",
+"move_id": 215,
+"set": "xy"
+},
+{
+"species": "Lickitung",
+"hack_id": 108,
+"move": "Helping Hand",
+"move_id": 270,
+"set": "emerald"
+},
+{
+"species": "Lickitung",
+"hack_id": 108,
+"move": "Ice Punch",
+"move_id": 8,
+"set": "xy"
+},
+{
+"species": "Lickitung",
+"hack_id": 108,
+"move": "Icy Wind",
+"move_id": 196,
+"set": "xy"
+},
+{
+"species": "Lickitung",
+"hack_id": 108,
+"move": "Iron Tail",
+"move_id": 231,
+"set": "xy"
+},
+{
+"species": "Lickitung",
+"hack_id": 108,
+"move": "Thunder Punch",
+"move_id": 9,
+"set": "xy"
+},
+{
+"species": "Lickitung",
+"hack_id": 108,
+"move": "Wish",
+"move_id": 273,
+"set": "emerald"
+},
+{
+"species": "Chansey",
+"hack_id": 113,
+"move": "Icy Wind",
+"move_id": 196,
+"set": "xy"
+},
+{
+"species": "Chansey",
+"hack_id": 113,
+"move": "Recycle",
+"move_id": 278,
+"set": "emerald"
+},
+{
+"species": "Chansey",
+"hack_id": 113,
+"move": "Skill Swap",
+"move_id": 285,
+"set": "xy"
+},
+{
+"species": "Chansey",
+"hack_id": 113,
+"move": "Stealth Rock",
+"move_id": 446,
+"set": "xy"
+},
+{
+"species": "Chansey",
+"hack_id": 113,
+"move": "Wish",
+"move_id": 273,
+"set": "emerald"
+},
+{
+"species": "Kangaskhan",
+"hack_id": 115,
+"move": "Aqua Tail",
+"move_id": 401,
+"set": "xy"
+},
+{
+"species": "Kangaskhan",
+"hack_id": 115,
+"move": "Covet",
+"move_id": 343,
+"set": "xy"
+},
+{
+"species": "Kangaskhan",
+"hack_id": 115,
+"move": "Drain Punch",
+"move_id": 409,
+"set": "xy"
+},
+{
+"species": "Kangaskhan",
+"hack_id": 115,
+"move": "Fire Punch",
+"move_id": 7,
+"set": "xy"
+},
+{
+"species": "Kangaskhan",
+"hack_id": 115,
+"move": "Helping Hand",
+"move_id": 270,
+"set": "xy"
+},
+{
+"species": "Kangaskhan",
+"hack_id": 115,
+"move": "Ice Punch",
+"move_id": 8,
+"set": "xy"
+},
+{
+"species": "Kangaskhan",
+"hack_id": 115,
+"move": "Iron Tail",
+"move_id": 231,
+"set": "xy"
+},
+{
+"species": "Kangaskhan",
+"hack_id": 115,
+"move": "Power-Up Punch",
+"move_id": 612,
+"set": "xy"
+},
+{
+"species": "Kangaskhan",
+"hack_id": 115,
+"move": "Thunder Punch",
+"move_id": 9,
+"set": "xy"
+},
+{
+"species": "Kangaskhan",
+"hack_id": 115,
+"move": "Wish",
+"move_id": 273,
+"set": "emerald"
+},
+{
+"species": "Pinsir",
+"hack_id": 127,
+"move": "Body Slam",
+"move_id": 34,
+"set": "xy"
+},
+{
+"species": "Pinsir",
+"hack_id": 127,
+"move": "Double-Edge",
+"move_id": 38,
+"set": "xy"
+},
+{
+"species": "Pinsir",
+"hack_id": 127,
+"move": "Helping Hand",
+"move_id": 270,
+"set": "emerald"
+},
+{
+"species": "Pinsir",
+"hack_id": 127,
+"move": "Knock Off",
+"move_id": 282,
+"set": "xy"
+},
+{
+"species": "Pinsir",
+"hack_id": 127,
+"move": "Stealth Rock",
+"move_id": 446,
+"set": "xy"
+},
+{
+"species": "Eevee",
+"hack_id": 133,
+"move": "Body Slam",
+"move_id": 34,
+"set": "xy"
+},
+{
+"species": "Eevee",
+"hack_id": 133,
+"move": "Heal Bell",
+"move_id": 215,
+"set": "xy"
+},
+{
+"species": "Eevee",
+"hack_id": 133,
+"move": "Heal Block",
+"move_id": 377,
+"set": "xy"
+},
+{
+"species": "Eevee",
+"hack_id": 133,
+"move": "Hyper Voice",
+"move_id": 304,
+"set": "xy"
+},
+{
+"species": "Eevee",
+"hack_id": 133,
+"move": "Iron Tail",
+"move_id": 231,
+"set": "xy"
+},
+{
+"species": "Eevee",
+"hack_id": 133,
+"move": "Jump Kick",
+"move_id": 26,
+"set": "emerald"
+},
+{
+"species": "Eevee",
+"hack_id": 133,
+"move": "Work Up",
+"move_id": 526,
+"set": "xy"
+},
+{
+"species": "Kabuto",
+"hack_id": 140,
+"move": "Aqua Tail",
+"move_id": 401,
+"set": "xy"
+},
+{
+"species": "Kabuto",
+"hack_id": 140,
+"move": "Baton Pass",
+"move_id": 226,
+"set": "emerald"
+},
+{
+"species": "Kabuto",
+"hack_id": 140,
+"move": "Iron Defense",
+"move_id": 334,
+"set": "xy"
+},
+{
+"species": "Kabuto",
+"hack_id": 140,
+"move": "Stealth Rock",
+"move_id": 446,
+"set": "xy"
+},
+{
+"species": "Kabuto",
+"hack_id": 140,
+"move": "Superpower",
+"move_id": 276,
+"set": "xy"
+},
+{
+"species": "Aerodactyl",
+"hack_id": 142,
+"move": "Aqua Tail",
+"move_id": 401,
+"set": "xy"
+},
+{
+"species": "Aerodactyl",
+"hack_id": 142,
+"move": "Defog",
+"move_id": 432,
+"set": "xy"
+},
+{
+"species": "Aerodactyl",
+"hack_id": 142,
+"move": "Dragon Pulse",
+"move_id": 406,
+"set": "xy"
+},
+{
+"species": "Aerodactyl",
+"hack_id": 142,
+"move": "Heat Wave",
+"move_id": 257,
+"set": "xy"
+},
+{
+"species": "Aerodactyl",
+"hack_id": 142,
+"move": "Iron Tail",
+"move_id": 231,
+"set": "xy"
+},
+{
+"species": "Aerodactyl",
+"hack_id": 142,
+"move": "Sky Attack",
+"move_id": 143,
+"set": "emerald"
+},
+{
+"species": "Aerodactyl",
+"hack_id": 142,
+"move": "Stealth Rock",
+"move_id": 446,
+"set": "xy"
+},
+{
+"species": "Snorlax",
+"hack_id": 143,
+"move": "Covet",
+"move_id": 343,
+"set": "xy"
+},
+{
+"species": "Snorlax",
+"hack_id": 143,
+"move": "Fire Punch",
+"move_id": 7,
+"set": "xy"
+},
+{
+"species": "Snorlax",
+"hack_id": 143,
+"move": "Hyper Voice",
+"move_id": 304,
+"set": "xy"
+},
+{
+"species": "Snorlax",
+"hack_id": 143,
+"move": "Ice Punch",
+"move_id": 8,
+"set": "xy"
+},
+{
+"species": "Snorlax",
+"hack_id": 143,
+"move": "Recycle",
+"move_id": 278,
+"set": "emerald"
+},
+{
+"species": "Snorlax",
+"hack_id": 143,
+"move": "Refresh",
+"move_id": 287,
+"set": "emerald"
+},
+{
+"species": "Snorlax",
+"hack_id": 143,
+"move": "Slack Off",
+"move_id": 303,
+"set": "xy"
+},
+{
+"species": "Snorlax",
+"hack_id": 143,
+"move": "Superpower",
+"move_id": 276,
+"set": "xy"
+},
+{
+"species": "Snorlax",
+"hack_id": 143,
+"move": "Thunder Punch",
+"move_id": 9,
+"set": "xy"
+},
+{
+"species": "Ledyba",
+"hack_id": 165,
+"move": "Air Cutter",
+"move_id": 314,
+"set": "xy"
+},
+{
+"species": "Ledyba",
+"hack_id": 165,
+"move": "Defog",
+"move_id": 432,
+"set": "xy"
+},
+{
+"species": "Ledyba",
+"hack_id": 165,
+"move": "Feint",
+"move_id": 364,
+"set": "xy"
+},
+{
+"species": "Ledyba",
+"hack_id": 165,
+"move": "Follow Me",
+"move_id": 266,
+"set": "emerald"
+},
+{
+"species": "Ledyba",
+"hack_id": 165,
+"move": "Growth",
+"move_id": 74,
+"set": "xy"
+},
+{
+"species": "Ledyba",
+"hack_id": 165,
+"move": "Helping Hand",
+"move_id": 270,
+"set": "emerald"
+},
+{
+"species": "Ledyba",
+"hack_id": 165,
+"move": "Ice Punch",
+"move_id": 8,
+"set": "xy"
+},
+{
+"species": "Ledyba",
+"hack_id": 165,
+"move": "Refresh",
+"move_id": 287,
+"set": "emerald"
+},
+{
+"species": "Ledyba",
+"hack_id": 165,
+"move": "Thunder Punch",
+"move_id": 9,
+"set": "xy"
+},
+{
+"species": "Spinarak",
+"hack_id": 167,
+"move": "Bounce",
+"move_id": 340,
+"set": "xy"
+},
+{
+"species": "Spinarak",
+"hack_id": 167,
+"move": "Foul Play",
+"move_id": 492,
+"set": "xy"
+},
+{
+"species": "Spinarak",
+"hack_id": 167,
+"move": "Refresh",
+"move_id": 287,
+"set": "emerald"
+},
+{
+"species": "Spinarak",
+"hack_id": 167,
+"move": "Spikes",
+"move_id": 191,
+"set": "xy"
+},
+{
+"species": "Pichu",
+"hack_id": 172,
+"move": "Electroweb",
+"move_id": 527,
+"set": "xy"
+},
+{
+"species": "Pichu",
+"hack_id": 172,
+"move": "Endeavor",
+"move_id": 283,
+"set": "xy"
+},
+{
+"species": "Pichu",
+"hack_id": 172,
+"move": "Follow Me",
+"move_id": 266,
+"set": "xy"
+},
+{
+"species": "Pichu",
+"hack_id": 172,
+"move": "Helping Hand",
+"move_id": 270,
+"set": "xy"
+},
+{
+"species": "Pichu",
+"hack_id": 172,
+"move": "Knock Off",
+"move_id": 282,
+"set": "xy"
+},
+{
+"species": "Pichu",
+"hack_id": 172,
+"move": "Signal Beam",
+"move_id": 324,
+"set": "xy"
+},
+{
+"species": "Pichu",
+"hack_id": 172,
+"move": "Surf",
+"move_id": 57,
+"set": "emerald"
+},
+{
+"species": "Pichu",
+"hack_id": 172,
+"move": "Teeter Dance",
+"move_id": 298,
+"set": "xy"
+},
+{
+"species": "Togepi",
+"hack_id": 175,
+"move": "Covet",
+"move_id": 343,
+"set": "xy"
+},
+{
+"species": "Togepi",
+"hack_id": 175,
+"move": "Drain Punch",
+"move_id": 409,
+"set": "xy"
+},
+{
+"species": "Togepi",
+"hack_id": 175,
+"move": "Heal Bell",
+"move_id": 215,
+"set": "emerald"
+},
+{
+"species": "Togepi",
+"hack_id": 175,
+"move": "Heat Wave",
+"move_id": 257,
+"set": "xy"
+},
+{
+"species": "Togepi",
+"hack_id": 175,
+"move": "Helping Hand",
+"move_id": 270,
+"set": "emerald"
+},
+{
+"species": "Togepi",
+"hack_id": 175,
+"move": "Signal Beam",
+"move_id": 324,
+"set": "xy"
+},
+{
+"species": "Togepi",
+"hack_id": 175,
+"move": "Sky Attack",
+"move_id": 143,
+"set": "emerald"
+},
+{
+"species": "Togepi",
+"hack_id": 175,
+"move": "Tri Attack",
+"move_id": 161,
+"set": "emerald"
+},
+{
+"species": "Togepi",
+"hack_id": 175,
+"move": "Trick",
+"move_id": 271,
+"set": "xy"
+},
+{
+"species": "Togepi",
+"hack_id": 175,
+"move": "Water Pulse",
+"move_id": 352,
+"set": "xy"
+},
+{
+"species": "Natu",
+"hack_id": 177,
+"move": "Baton Pass",
+"move_id": 226,
+"set": "xy"
+},
+{
+"species": "Natu",
+"hack_id": 177,
+"move": "Defog",
+"move_id": 432,
+"set": "xy"
+},
+{
+"species": "Natu",
+"hack_id": 177,
+"move": "Foul Play",
+"move_id": 492,
+"set": "xy"
+},
+{
+"species": "Natu",
+"hack_id": 177,
+"move": "Giga Drain",
+"move_id": 202,
+"set": "xy"
+},
+{
+"species": "Natu",
+"hack_id": 177,
+"move": "Heat Wave",
+"move_id": 257,
+"set": "xy"
+},
+{
+"species": "Natu",
+"hack_id": 177,
+"move": "Hex",
+"move_id": 506,
+"set": "xy"
+},
+{
+"species": "Natu",
+"hack_id": 177,
+"move": "Imprison",
+"move_id": 286,
+"set": "xy"
+},
+{
+"species": "Natu",
+"hack_id": 177,
+"move": "Sky Attack",
+"move_id": 143,
+"set": "emerald"
+},
+{
+"species": "Natu",
+"hack_id": 177,
+"move": "Trick",
+"move_id": 271,
+"set": "xy"
+},
+{
+"species": "Mareep",
+"hack_id": 179,
+"move": "Captivate",
+"move_id": 445,
+"set": "xy"
+},
+{
+"species": "Mareep",
+"hack_id": 179,
+"move": "Heal Bell",
+"move_id": 215,
+"set": "emerald"
+},
+{
+"species": "Mareep",
+"hack_id": 179,
+"move": "Magnet Rise",
+"move_id": 393,
+"set": "xy"
+},
+{
+"species": "Mareep",
+"hack_id": 179,
+"move": "Mind Reader",
+"move_id": 170,
+"set": "xy"
+},
+{
+"species": "Yanma",
+"hack_id": 193,
+"move": "Defog",
+"move_id": 432,
+"set": "xy"
+},
+{
+"species": "Yanma",
+"hack_id": 193,
+"move": "Dragon Breath",
+"move_id": 225,
+"set": "xy"
+},
+{
+"species": "Yanma",
+"hack_id": 193,
+"move": "Giga Drain",
+"move_id": 202,
+"set": "xy"
+},
+{
+"species": "Yanma",
+"hack_id": 193,
+"move": "Growth",
+"move_id": 74,
+"set": "xy"
+},
+{
+"species": "Yanma",
+"hack_id": 193,
+"move": "Hypnosis",
+"move_id": 95,
+"set": "emerald"
+},
+{
+"species": "Yanma",
+"hack_id": 193,
+"move": "Sky Attack",
+"move_id": 143,
+"set": "xy"
+},
+{
+"species": "Yanma",
+"hack_id": 193,
+"move": "Tailwind",
+"move_id": 366,
+"set": "xy"
+},
+{
+"species": "Misdreavus",
+"hack_id": 200,
+"move": "Foul Play",
+"move_id": 492,
+"set": "xy"
+},
+{
+"species": "Misdreavus",
+"hack_id": 200,
+"move": "Heal Bell",
+"move_id": 215,
+"set": "xy"
+},
+{
+"species": "Misdreavus",
+"hack_id": 200,
+"move": "Hyper Voice",
+"move_id": 304,
+"set": "xy"
+},
+{
+"species": "Misdreavus",
+"hack_id": 200,
+"move": "Magic Coat",
+"move_id": 277,
+"set": "xy"
+},
+{
+"species": "Misdreavus",
+"hack_id": 200,
+"move": "Night Shade",
+"move_id": 101,
+"set": "xy"
+},
+{
+"species": "Misdreavus",
+"hack_id": 200,
+"move": "Will-O-Wisp",
+"move_id": 261,
+"set": "emerald"
+},
+{
+"species": "Girafarig",
+"hack_id": 203,
+"move": "Foul Play",
+"move_id": 492,
+"set": "xy"
+},
+{
+"species": "Girafarig",
+"hack_id": 203,
+"move": "Gravity",
+"move_id": 356,
+"set": "xy"
+},
+{
+"species": "Girafarig",
+"hack_id": 203,
+"move": "Hyper Voice",
+"move_id": 304,
+"set": "xy"
+},
+{
+"species": "Girafarig",
+"hack_id": 203,
+"move": "Iron Tail",
+"move_id": 231,
+"set": "xy"
+},
+{
+"species": "Girafarig",
+"hack_id": 203,
+"move": "Recycle",
+"move_id": 278,
+"set": "emerald"
+},
+{
+"species": "Girafarig",
+"hack_id": 203,
+"move": "Signal Beam",
+"move_id": 324,
+"set": "xy"
+},
+{
+"species": "Girafarig",
+"hack_id": 203,
+"move": "Sucker Punch",
+"move_id": 389,
+"set": "xy"
+},
+{
+"species": "Girafarig",
+"hack_id": 203,
+"move": "Trick",
+"move_id": 271,
+"set": "xy"
+},
+{
+"species": "Pineco",
+"hack_id": 204,
+"move": "Drill Run",
+"move_id": 529,
+"set": "xy"
+},
+{
+"species": "Pineco",
+"hack_id": 204,
+"move": "Giga Drain",
+"move_id": 202,
+"set": "xy"
+},
+{
+"species": "Pineco",
+"hack_id": 204,
+"move": "Magnet Rise",
+"move_id": 393,
+"set": "xy"
+},
+{
+"species": "Pineco",
+"hack_id": 204,
+"move": "Pain Split",
+"move_id": 220,
+"set": "xy"
+},
+{
+"species": "Pineco",
+"hack_id": 204,
+"move": "Refresh",
+"move_id": 287,
+"set": "emerald"
+},
+{
+"species": "Pineco",
+"hack_id": 204,
+"move": "Rollout",
+"move_id": 205,
+"set": "xy"
+},
+{
+"species": "Snubbull",
+"hack_id": 209,
+"move": "Fire Punch",
+"move_id": 7,
+"set": "xy"
+},
+{
+"species": "Snubbull",
+"hack_id": 209,
+"move": "Howl",
+"move_id": 336,
+"set": "xy"
+},
+{
+"species": "Snubbull",
+"hack_id": 209,
+"move": "Ice Punch",
+"move_id": 8,
+"set": "xy"
+},
+{
+"species": "Snubbull",
+"hack_id": 209,
+"move": "Iron Tail",
+"move_id": 231,
+"set": "xy"
+},
+{
+"species": "Snubbull",
+"hack_id": 209,
+"move": "Low Kick",
+"move_id": 67,
+"set": "xy"
+},
+{
+"species": "Snubbull",
+"hack_id": 209,
+"move": "Outrage",
+"move_id": 200,
+"set": "xy"
+},
+{
+"species": "Snubbull",
+"hack_id": 209,
+"move": "Super Fang",
+"move_id": 162,
+"set": "emerald"
+},
+{
+"species": "Snubbull",
+"hack_id": 209,
+"move": "Superpower",
+"move_id": 276,
+"set": "xy"
+},
+{
+"species": "Snubbull",
+"hack_id": 209,
+"move": "Thunder Punch",
+"move_id": 9,
+"set": "xy"
+},
+{
+"species": "Teddiursa",
+"hack_id": 216,
+"move": "Body Slam",
+"move_id": 34,
+"set": "xy"
+},
+{
+"species": "Teddiursa",
+"hack_id": 216,
+"move": "Fire Punch",
+"move_id": 7,
+"set": "xy"
+},
+{
+"species": "Teddiursa",
+"hack_id": 216,
+"move": "Gunk Shot",
+"move_id": 441,
+"set": "xy"
+},
+{
+"species": "Teddiursa",
+"hack_id": 216,
+"move": "Ice Punch",
+"move_id": 8,
+"set": "xy"
+},
+{
+"species": "Teddiursa",
+"hack_id": 216,
+"move": "Refresh",
+"move_id": 287,
+"set": "emerald"
+},
+{
+"species": "Teddiursa",
+"hack_id": 216,
+"move": "Seed Bomb",
+"move_id": 402,
+"set": "xy"
+},
+{
+"species": "Teddiursa",
+"hack_id": 216,
+"move": "Thunder Punch",
+"move_id": 9,
+"set": "xy"
+},
+{
+"species": "Slugma",
+"hack_id": 218,
+"move": "Iron Defense",
+"move_id": 334,
+"set": "xy"
+},
+{
+"species": "Slugma",
+"hack_id": 218,
+"move": "Mud-Slap",
+"move_id": 189,
+"set": "xy"
+},
+{
+"species": "Slugma",
+"hack_id": 218,
+"move": "Pain Split",
+"move_id": 220,
+"set": "xy"
+},
+{
+"species": "Slugma",
+"hack_id": 218,
+"move": "Refresh",
+"move_id": 287,
+"set": "emerald"
+},
+{
+"species": "Slugma",
+"hack_id": 218,
+"move": "Stealth Rock",
+"move_id": 446,
+"set": "xy"
+},
+{
+"species": "Delibird",
+"hack_id": 225,
+"move": "Bounce",
+"move_id": 340,
+"set": "xy"
+},
+{
+"species": "Delibird",
+"hack_id": 225,
+"move": "Defog",
+"move_id": 432,
+"set": "xy"
+},
+{
+"species": "Delibird",
+"hack_id": 225,
+"move": "Gunk Shot",
+"move_id": 441,
+"set": "xy"
+},
+{
+"species": "Delibird",
+"hack_id": 225,
+"move": "Seed Bomb",
+"move_id": 402,
+"set": "xy"
+},
+{
+"species": "Delibird",
+"hack_id": 225,
+"move": "Sky Attack",
+"move_id": 143,
+"set": "emerald"
+},
+{
+"species": "Delibird",
+"hack_id": 225,
+"move": "Toxic Spikes",
+"move_id": 390,
+"set": "xy"
+},
+{
+"species": "Houndour",
+"hack_id": 228,
+"move": "Heat Wave",
+"move_id": 257,
+"set": "emerald"
+},
+{
+"species": "Houndour",
+"hack_id": 228,
+"move": "Hyper Voice",
+"move_id": 304,
+"set": "xy"
+},
+{
+"species": "Houndour",
+"hack_id": 228,
+"move": "Perish Song",
+"move_id": 195,
+"set": "xy"
+},
+{
+"species": "Houndour",
+"hack_id": 228,
+"move": "Snatch",
+"move_id": 289,
+"set": "xy"
+},
+{
+"species": "Houndour",
+"hack_id": 228,
+"move": "Super Fang",
+"move_id": 162,
+"set": "xy"
+},
+{
+"species": "Tyrogue",
+"hack_id": 236,
+"move": "Refresh",
+"move_id": 287,
+"set": "emerald"
+},
+{
+"species": "Tyrogue",
+"hack_id": 236,
+"move": "Sucker Punch",
+"move_id": 389,
+"set": "xy"
+},
+{
+"species": "Smoochum",
+"hack_id": 238,
+"move": "Ally Switch",
+"move_id": 502,
+"set": "xy"
+},
+{
+"species": "Smoochum",
+"hack_id": 238,
+"move": "Covet",
+"move_id": 343,
+"set": "xy"
+},
+{
+"species": "Smoochum",
+"hack_id": 238,
+"move": "Endure",
+"move_id": 203,
+"set": "xy"
+},
+{
+"species": "Smoochum",
+"hack_id": 238,
+"move": "Flatter",
+"move_id": 260,
+"set": "emerald"
+},
+{
+"species": "Smoochum",
+"hack_id": 238,
+"move": "Helping Hand",
+"move_id": 270,
+"set": "xy"
+},
+{
+"species": "Smoochum",
+"hack_id": 238,
+"move": "Lovely Kiss",
+"move_id": 142,
+"set": "xy"
+},
+{
+"species": "Smoochum",
+"hack_id": 238,
+"move": "Metronome",
+"move_id": 118,
+"set": "xy"
+},
+{
+"species": "Smoochum",
+"hack_id": 238,
+"move": "Signal Beam",
+"move_id": 324,
+"set": "xy"
+},
+{
+"species": "Smoochum",
+"hack_id": 238,
+"move": "Skill Swap",
+"move_id": 285,
+"set": "xy"
+},
+{
+"species": "Smoochum",
+"hack_id": 238,
+"move": "Trick",
+"move_id": 271,
+"set": "xy"
+},
+{
+"species": "Smoochum",
+"hack_id": 238,
+"move": "Water Pulse",
+"move_id": 352,
+"set": "xy"
+},
+{
+"species": "Elekid",
+"hack_id": 239,
+"move": "Belly Drum",
+"move_id": 187,
+"set": "xy"
+},
+{
+"species": "Elekid",
+"hack_id": 239,
+"move": "Dual Chop",
+"move_id": 530,
+"set": "xy"
+},
+{
+"species": "Elekid",
+"hack_id": 239,
+"move": "Electroweb",
+"move_id": 527,
+"set": "xy"
+},
+{
+"species": "Elekid",
+"hack_id": 239,
+"move": "Follow Me",
+"move_id": 266,
+"set": "emerald"
+},
+{
+"species": "Elekid",
+"hack_id": 239,
+"move": "Helping Hand",
+"move_id": 270,
+"set": "xy"
+},
+{
+"species": "Elekid",
+"hack_id": 239,
+"move": "Iron Tail",
+"move_id": 231,
+"set": "xy"
+},
+{
+"species": "Elekid",
+"hack_id": 239,
+"move": "Magnet Rise",
+"move_id": 393,
+"set": "xy"
+},
+{
+"species": "Elekid",
+"hack_id": 239,
+"move": "Metronome",
+"move_id": 118,
+"set": "xy"
+},
+{
+"species": "Elekid",
+"hack_id": 239,
+"move": "Signal Beam",
+"move_id": 324,
+"set": "xy"
+},
+{
+"species": "Magby",
+"hack_id": 240,
+"move": "Dual Chop",
+"move_id": 530,
+"set": "xy"
+},
+{
+"species": "Magby",
+"hack_id": 240,
+"move": "Follow Me",
+"move_id": 266,
+"set": "emerald"
+},
+{
+"species": "Magby",
+"hack_id": 240,
+"move": "Heat Wave",
+"move_id": 257,
+"set": "xy"
+},
+{
+"species": "Magby",
+"hack_id": 240,
+"move": "Helping Hand",
+"move_id": 270,
+"set": "xy"
+},
+{
+"species": "Magby",
+"hack_id": 240,
+"move": "Low Kick",
+"move_id": 67,
+"set": "xy"
+},
+{
+"species": "Magby",
+"hack_id": 240,
+"move": "Metronome",
+"move_id": 118,
+"set": "xy"
+},
+{
+"species": "Treecko",
+"hack_id": 252,
+"move": "Drain Punch",
+"move_id": 409,
+"set": "xy"
+},
+{
+"species": "Treecko",
+"hack_id": 252,
+"move": "Fake Out",
+"move_id": 252,
+"set": "xy"
+},
+{
+"species": "Treecko",
+"hack_id": 252,
+"move": "Low Kick",
+"move_id": 67,
+"set": "xy"
+},
+{
+"species": "Treecko",
+"hack_id": 252,
+"move": "Outrage",
+"move_id": 200,
+"set": "xy"
+},
+{
+"species": "Treecko",
+"hack_id": 252,
+"move": "Refresh",
+"move_id": 287,
+"set": "emerald"
+},
+{
+"species": "Treecko",
+"hack_id": 252,
+"move": "Thunder Punch",
+"move_id": 9,
+"set": "xy"
+},
+{
+"species": "Poochyena",
+"hack_id": 261,
+"move": "Foul Play",
+"move_id": 492,
+"set": "xy"
+},
+{
+"species": "Poochyena",
+"hack_id": 261,
+"move": "Heal Bell",
+"move_id": 215,
+"set": "emerald"
+},
+{
+"species": "Poochyena",
+"hack_id": 261,
+"move": "Iron Tail",
+"move_id": 231,
+"set": "xy"
+},
+{
+"species": "Poochyena",
+"hack_id": 261,
+"move": "Pursuit",
+"move_id": 228,
+"set": "xy"
+},
+{
+"species": "Zigzagoon",
+"hack_id": 263,
+"move": "Body Slam",
+"move_id": 34,
+"set": "xy"
+},
+{
+"species": "Zigzagoon",
+"hack_id": 263,
+"move": "Extreme Speed",
+"move_id": 245,
+"set": "xy"
+},
+{
+"species": "Zigzagoon",
+"hack_id": 263,
+"move": "Gunk Shot",
+"move_id": 441,
+"set": "xy"
+},
+{
+"species": "Zigzagoon",
+"hack_id": 263,
+"move": "Icy Wind",
+"move_id": 196,
+"set": "xy"
+},
+{
+"species": "Zigzagoon",
+"hack_id": 263,
+"move": "Iron Tail",
+"move_id": 231,
+"set": "xy"
+},
+{
+"species": "Zigzagoon",
+"hack_id": 263,
+"move": "Seed Bomb",
+"move_id": 402,
+"set": "xy"
+},
+{
+"species": "Lotad",
+"hack_id": 270,
+"move": "Hyper Voice",
+"move_id": 304,
+"set": "xy"
+},
+{
+"species": "Lotad",
+"hack_id": 270,
+"move": "Icy Wind",
+"move_id": 196,
+"set": "xy"
+},
+{
+"species": "Lotad",
+"hack_id": 270,
+"move": "Seed Bomb",
+"move_id": 402,
+"set": "xy"
+},
+{
+"species": "Lotad",
+"hack_id": 270,
+"move": "Uproar",
+"move_id": 253,
+"set": "emerald"
+},
+{
+"species": "Taillow",
+"hack_id": 276,
+"move": "Baton Pass",
+"move_id": 226,
+"set": "emerald"
+},
+{
+"species": "Taillow",
+"hack_id": 276,
+"move": "Detect",
+"move_id": 197,
+"set": "xy"
+},
+{
+"species": "Taillow",
+"hack_id": 276,
+"move": "Double-Edge",
+"move_id": 38,
+"set": "xy"
+},
+{
+"species": "Taillow",
+"hack_id": 276,
+"move": "Feather Dance",
+"move_id": 297,
+"set": "xy"
+},
+{
+"species": "Taillow",
+"hack_id": 276,
+"move": "Heat Wave",
+"move_id": 257,
+"set": "xy"
+},
+{
+"species": "Taillow",
+"hack_id": 276,
+"move": "Take Down",
+"move_id": 36,
+"set": "emerald"
+},
+{
+"species": "Wingull",
+"hack_id": 278,
+"move": "Defog",
+"move_id": 432,
+"set": "xy"
+},
+{
+"species": "Wingull",
+"hack_id": 278,
+"move": "Gunk Shot",
+"move_id": 441,
+"set": "xy"
+},
+{
+"species": "Wingull",
+"hack_id": 278,
+"move": "Icy Wind",
+"move_id": 196,
+"set": "xy"
+},
+{
+"species": "Wingull",
+"hack_id": 278,
+"move": "Seed Bomb",
+"move_id": 402,
+"set": "xy"
+},
+{
+"species": "Wingull",
+"hack_id": 278,
+"move": "Sky Attack",
+"move_id": 143,
+"set": "emerald"
+},
+{
+"species": "Ralts",
+"hack_id": 280,
+"move": "Feint",
+"move_id": 364,
+"set": "xy"
+},
+{
+"species": "Ralts",
+"hack_id": 280,
+"move": "Heal Bell",
+"move_id": 215,
+"set": "xy"
+},
+{
+"species": "Ralts",
+"hack_id": 280,
+"move": "Helping Hand",
+"move_id": 270,
+"set": "xy"
+},
+{
+"species": "Ralts",
+"hack_id": 280,
+"move": "Hyper Voice",
+"move_id": 304,
+"set": "xy"
+},
+{
+"species": "Ralts",
+"hack_id": 280,
+"move": "Icy Wind",
+"move_id": 196,
+"set": "xy"
+},
+{
+"species": "Ralts",
+"hack_id": 280,
+"move": "Recycle",
+"move_id": 278,
+"set": "emerald"
+},
+{
+"species": "Shroomish",
+"hack_id": 285,
+"move": "Refresh",
+"move_id": 287,
+"set": "emerald"
+},
+{
+"species": "Shroomish",
+"hack_id": 285,
+"move": "Superpower",
+"move_id": 276,
+"set": "xy"
+},
+{
+"species": "Shroomish",
+"hack_id": 285,
+"move": "Synthesis",
+"move_id": 235,
+"set": "xy"
+},
+{
+"species": "Shroomish",
+"hack_id": 285,
+"move": "Thunder Punch",
+"move_id": 9,
+"set": "xy"
+},
+{
+"species": "Whismur",
+"hack_id": 293,
+"move": "Body Slam",
+"move_id": 34,
+"set": "xy"
+},
+{
+"species": "Whismur",
+"hack_id": 293,
+"move": "Drain Punch",
+"move_id": 409,
+"set": "xy"
+},
+{
+"species": "Whismur",
+"hack_id": 293,
+"move": "Fire Punch",
+"move_id": 7,
+"set": "xy"
+},
+{
+"species": "Whismur",
+"hack_id": 293,
+"move": "Ice Punch",
+"move_id": 8,
+"set": "xy"
+},
+{
+"species": "Whismur",
+"hack_id": 293,
+"move": "Low Kick",
+"move_id": 67,
+"set": "xy"
+},
+{
+"species": "Whismur",
+"hack_id": 293,
+"move": "Seismic Toss",
+"move_id": 69,
+"set": "xy"
+},
+{
+"species": "Whismur",
+"hack_id": 293,
+"move": "Teeter Dance",
+"move_id": 298,
+"set": "emerald"
+},
+{
+"species": "Whismur",
+"hack_id": 293,
+"move": "Thunder Punch",
+"move_id": 9,
+"set": "xy"
+},
+{
+"species": "Whismur",
+"hack_id": 293,
+"move": "Zen Headbutt",
+"move_id": 428,
+"set": "xy"
+},
+{
+"species": "Makuhita",
+"hack_id": 296,
+"move": "Fire Punch",
+"move_id": 7,
+"set": "xy"
+},
+{
+"species": "Makuhita",
+"hack_id": 296,
+"move": "Ice Punch",
+"move_id": 8,
+"set": "xy"
+},
+{
+"species": "Makuhita",
+"hack_id": 296,
+"move": "Iron Head",
+"move_id": 442,
+"set": "xy"
+},
+{
+"species": "Makuhita",
+"hack_id": 296,
+"move": "Low Kick",
+"move_id": 67,
+"set": "xy"
+},
+{
+"species": "Makuhita",
+"hack_id": 296,
+"move": "Mega Punch",
+"move_id": 5,
+"set": "xy"
+},
+{
+"species": "Makuhita",
+"hack_id": 296,
+"move": "Refresh",
+"move_id": 287,
+"set": "emerald"
+},
+{
+"species": "Makuhita",
+"hack_id": 296,
+"move": "Thunder Punch",
+"move_id": 9,
+"set": "xy"
+},
+{
+"species": "Skitty",
+"hack_id": 300,
+"move": "Body Slam",
+"move_id": 34,
+"set": "xy"
+},
+{
+"species": "Skitty",
+"hack_id": 300,
+"move": "Entrainment",
+"move_id": 494,
+"set": "xy"
+},
+{
+"species": "Skitty",
+"hack_id": 300,
+"move": "Follow Me",
+"move_id": 266,
+"set": "emerald"
+},
+{
+"species": "Skitty",
+"hack_id": 300,
+"move": "Icy Wind",
+"move_id": 196,
+"set": "xy"
+},
+{
+"species": "Skitty",
+"hack_id": 300,
+"move": "Iron Tail",
+"move_id": 231,
+"set": "xy"
+},
+{
+"species": "Skitty",
+"hack_id": 300,
+"move": "Sweet Kiss",
+"move_id": 186,
+"set": "xy"
+},
+{
+"species": "Sableye",
+"hack_id": 302,
+"move": "Fire Punch",
+"move_id": 7,
+"set": "xy"
+},
+{
+"species": "Sableye",
+"hack_id": 302,
+"move": "Gravity",
+"move_id": 356,
+"set": "xy"
+},
+{
+"species": "Sableye",
+"hack_id": 302,
+"move": "Helping Hand",
+"move_id": 270,
+"set": "emerald"
+},
+{
+"species": "Sableye",
+"hack_id": 302,
+"move": "Ice Punch",
+"move_id": 8,
+"set": "xy"
+},
+{
+"species": "Sableye",
+"hack_id": 302,
+"move": "Icy Wind",
+"move_id": 196,
+"set": "xy"
+},
+{
+"species": "Sableye",
+"hack_id": 302,
+"move": "Pain Split",
+"move_id": 220,
+"set": "xy"
+},
+{
+"species": "Sableye",
+"hack_id": 302,
+"move": "Seismic Toss",
+"move_id": 69,
+"set": "xy"
+},
+{
+"species": "Sableye",
+"hack_id": 302,
+"move": "Thunder Punch",
+"move_id": 9,
+"set": "xy"
+},
+{
+"species": "Sableye",
+"hack_id": 302,
+"move": "Will-O-Wisp",
+"move_id": 261,
+"set": "emerald"
+},
+{
+"species": "Aron",
+"hack_id": 304,
+"move": "Ancient Power",
+"move_id": 246,
+"set": "emerald"
+},
+{
+"species": "Aron",
+"hack_id": 304,
+"move": "Aqua Tail",
+"move_id": 401,
+"set": "xy"
+},
+{
+"species": "Aron",
+"hack_id": 304,
+"move": "Avalanche",
+"move_id": 419,
+"set": "xy"
+},
+{
+"species": "Aron",
+"hack_id": 304,
+"move": "Icy Wind",
+"move_id": 196,
+"set": "xy"
+},
+{
+"species": "Aron",
+"hack_id": 304,
+"move": "Magnet Rise",
+"move_id": 393,
+"set": "xy"
+},
+{
+"species": "Aron",
+"hack_id": 304,
+"move": "Outrage",
+"move_id": 200,
+"set": "xy"
+},
+{
+"species": "Electrike",
+"hack_id": 309,
+"move": "Body Slam",
+"move_id": 34,
+"set": "xy"
+},
+{
+"species": "Electrike",
+"hack_id": 309,
+"move": "Iron Tail",
+"move_id": 231,
+"set": "xy"
+},
+{
+"species": "Electrike",
+"hack_id": 309,
+"move": "Magnet Rise",
+"move_id": 393,
+"set": "xy"
+},
+{
+"species": "Electrike",
+"hack_id": 309,
+"move": "Overheat",
+"move_id": 315,
+"set": "emerald"
+},
+{
+"species": "Electrike",
+"hack_id": 309,
+"move": "Refresh",
+"move_id": 287,
+"set": "emerald"
+},
+{
+"species": "Electrike",
+"hack_id": 309,
+"move": "Signal Beam",
+"move_id": 324,
+"set": "xy"
+},
+{
+"species": "Plusle",
+"hack_id": 311,
+"move": "Captivate",
+"move_id": 445,
+"set": "xy"
+},
+{
+"species": "Plusle",
+"hack_id": 311,
+"move": "Disarming Voice",
+"move_id": 574,
+"set": "xy"
+},
+{
+"species": "Plusle",
+"hack_id": 311,
+"move": "Electroweb",
+"move_id": 527,
+"set": "xy"
+},
+{
+"species": "Plusle",
+"hack_id": 311,
+"move": "Iron Tail",
+"move_id": 231,
+"set": "xy"
+},
+{
+"species": "Plusle",
+"hack_id": 311,
+"move": "Magical Leaf",
+"move_id": 345,
+"set": "emerald"
+},
+{
+"species": "Plusle",
+"hack_id": 311,
+"move": "Magnet Rise",
+"move_id": 393,
+"set": "xy"
+},
+{
+"species": "Plusle",
+"hack_id": 311,
+"move": "Metronome",
+"move_id": 118,
+"set": "xy"
+},
+{
+"species": "Plusle",
+"hack_id": 311,
+"move": "Shock Wave",
+"move_id": 351,
+"set": "xy"
+},
+{
+"species": "Plusle",
+"hack_id": 311,
+"move": "Signal Beam",
+"move_id": 324,
+"set": "xy"
+},
+{
+"species": "Plusle",
+"hack_id": 311,
+"move": "Thunder Punch",
+"move_id": 9,
+"set": "xy"
+},
+{
+"species": "Minun",
+"hack_id": 312,
+"move": "Captivate",
+"move_id": 445,
+"set": "xy"
+},
+{
+"species": "Minun",
+"hack_id": 312,
+"move": "Charm",
+"move_id": 204,
+"set": "emerald"
+},
+{
+"species": "Minun",
+"hack_id": 312,
+"move": "Disarming Voice",
+"move_id": 574,
+"set": "xy"
+},
+{
+"species": "Minun",
+"hack_id": 312,
+"move": "Electroweb",
+"move_id": 527,
+"set": "xy"
+},
+{
+"species": "Minun",
+"hack_id": 312,
+"move": "Iron Tail",
+"move_id": 231,
+"set": "xy"
+},
+{
+"species": "Minun",
+"hack_id": 312,
+"move": "Magical Leaf",
+"move_id": 345,
+"set": "emerald"
+},
+{
+"species": "Minun",
+"hack_id": 312,
+"move": "Magnet Rise",
+"move_id": 393,
+"set": "xy"
+},
+{
+"species": "Minun",
+"hack_id": 312,
+"move": "Metronome",
+"move_id": 118,
+"set": "xy"
+},
+{
+"species": "Minun",
+"hack_id": 312,
+"move": "Shock Wave",
+"move_id": 351,
+"set": "xy"
+},
+{
+"species": "Minun",
+"hack_id": 312,
+"move": "Signal Beam",
+"move_id": 324,
+"set": "xy"
+},
+{
+"species": "Minun",
+"hack_id": 312,
+"move": "Thunder Punch",
+"move_id": 9,
+"set": "xy"
+},
+{
+"species": "Minun",
+"hack_id": 312,
+"move": "Yawn",
+"move_id": 281,
+"set": "xy"
+},
+{
+"species": "Carvanha",
+"hack_id": 318,
+"move": "Bounce",
+"move_id": 340,
+"set": "xy"
+},
+{
+"species": "Carvanha",
+"hack_id": 318,
+"move": "Feint",
+"move_id": 364,
+"set": "xy"
+},
+{
+"species": "Carvanha",
+"hack_id": 318,
+"move": "Icy Wind",
+"move_id": 196,
+"set": "xy"
+},
+{
+"species": "Carvanha",
+"hack_id": 318,
+"move": "Refresh",
+"move_id": 287,
+"set": "emerald"
+},
+{
+"species": "Carvanha",
+"hack_id": 318,
+"move": "Spite",
+"move_id": 180,
+"set": "xy"
+},
+{
+"species": "Carvanha",
+"hack_id": 318,
+"move": "Super Fang",
+"move_id": 162,
+"set": "xy"
+},
+{
+"species": "Carvanha",
+"hack_id": 318,
+"move": "Whirlpool",
+"move_id": 250,
+"set": "xy"
+},
+{
+"species": "Carvanha",
+"hack_id": 318,
+"move": "Zen Headbutt",
+"move_id": 428,
+"set": "xy"
+},
+{
+"species": "Wailmer",
+"hack_id": 320,
+"move": "Avalanche",
+"move_id": 419,
+"set": "xy"
+},
+{
+"species": "Wailmer",
+"hack_id": 320,
+"move": "Hyper Voice",
+"move_id": 304,
+"set": "xy"
+},
+{
+"species": "Wailmer",
+"hack_id": 320,
+"move": "Icy Wind",
+"move_id": 196,
+"set": "xy"
+},
+{
+"species": "Wailmer",
+"hack_id": 320,
+"move": "Iron Head",
+"move_id": 442,
+"set": "xy"
+},
+{
+"species": "Wailmer",
+"hack_id": 320,
+"move": "Mirror Coat",
+"move_id": 243,
+"set": "emerald"
+},
+{
+"species": "Numel",
+"hack_id": 322,
+"move": "After You",
+"move_id": 495,
+"set": "xy"
+},
+{
+"species": "Numel",
+"hack_id": 322,
+"move": "Charm",
+"move_id": 204,
+"set": "xy"
+},
+{
+"species": "Numel",
+"hack_id": 322,
+"move": "Heat Wave",
+"move_id": 257,
+"set": "emerald"
+},
+{
+"species": "Numel",
+"hack_id": 322,
+"move": "Stealth Rock",
+"move_id": 446,
+"set": "xy"
+},
+{
+"species": "Zangoose",
+"hack_id": 335,
+"move": "Fire Punch",
+"move_id": 7,
+"set": "xy"
+},
+{
+"species": "Zangoose",
+"hack_id": 335,
+"move": "Ice Punch",
+"move_id": 8,
+"set": "xy"
+},
+{
+"species": "Zangoose",
+"hack_id": 335,
+"move": "Knock Off",
+"move_id": 282,
+"set": "xy"
+},
+{
+"species": "Zangoose",
+"hack_id": 335,
+"move": "Refresh",
+"move_id": 287,
+"set": "emerald"
+},
+{
+"species": "Zangoose",
+"hack_id": 335,
+"move": "Thunder Punch",
+"move_id": 9,
+"set": "xy"
+},
+{
+"species": "Lileep",
+"hack_id": 345,
+"move": "Bind",
+"move_id": 20,
+"set": "xy"
+},
+{
+"species": "Lileep",
+"hack_id": 345,
+"move": "Block",
+"move_id": 335,
+"set": "xy"
+},
+{
+"species": "Lileep",
+"hack_id": 345,
+"move": "Body Slam",
+"move_id": 34,
+"set": "xy"
+},
+{
+"species": "Lileep",
+"hack_id": 345,
+"move": "Bullet Seed",
+"move_id": 331,
+"set": "xy"
+},
+{
+"species": "Lileep",
+"hack_id": 345,
+"move": "Curse",
+"move_id": 174,
+"set": "emerald"
+},
+{
+"species": "Lileep",
+"hack_id": 345,
+"move": "Earth Power",
+"move_id": 414,
+"set": "xy"
+},
+{
+"species": "Lileep",
+"hack_id": 345,
+"move": "Harden",
+"move_id": 106,
+"set": "emerald"
+},
+{
+"species": "Lileep",
+"hack_id": 345,
+"move": "Leech Seed",
+"move_id": 73,
+"set": "emerald"
+},
+{
+"species": "Lileep",
+"hack_id": 345,
+"move": "Pain Split",
+"move_id": 220,
+"set": "xy"
+},
+{
+"species": "Lileep",
+"hack_id": 345,
+"move": "Seed Bomb",
+"move_id": 402,
+"set": "xy"
+},
+{
+"species": "Lileep",
+"hack_id": 345,
+"move": "Synthesis",
+"move_id": 235,
+"set": "xy"
+},
+{
+"species": "Lileep",
+"hack_id": 345,
+"move": "Worry Seed",
+"move_id": 388,
+"set": "xy"
+},
+{
+"species": "Shuppet",
+"hack_id": 353,
+"move": "Foul Play",
+"move_id": 492,
+"set": "xy"
+},
+{
+"species": "Shuppet",
+"hack_id": 353,
+"move": "Heal Block",
+"move_id": 377,
+"set": "xy"
+},
+{
+"species": "Shuppet",
+"hack_id": 353,
+"move": "Helping Hand",
+"move_id": 270,
+"set": "emerald"
+},
+{
+"species": "Shuppet",
+"hack_id": 353,
+"move": "Icy Wind",
+"move_id": 196,
+"set": "xy"
+},
+{
+"species": "Shuppet",
+"hack_id": 353,
+"move": "Magic Coat",
+"move_id": 277,
+"set": "xy"
+},
+{
+"species": "Shuppet",
+"hack_id": 353,
+"move": "Pain Split",
+"move_id": 220,
+"set": "xy"
+},
+{
+"species": "Shuppet",
+"hack_id": 353,
+"move": "Play Rough",
+"move_id": 583,
+"set": "xy"
+},
+{
+"species": "Shuppet",
+"hack_id": 353,
+"move": "Skill Swap",
+"move_id": 285,
+"set": "xy"
+},
+{
+"species": "Duskull",
+"hack_id": 355,
+"move": "Gravity",
+"move_id": 356,
+"set": "xy"
+},
+{
+"species": "Duskull",
+"hack_id": 355,
+"move": "Helping Hand",
+"move_id": 270,
+"set": "emerald"
+},
+{
+"species": "Duskull",
+"hack_id": 355,
+"move": "Icy Wind",
+"move_id": 196,
+"set": "xy"
+},
+{
+"species": "Duskull",
+"hack_id": 355,
+"move": "Trick",
+"move_id": 271,
+"set": "xy"
+},
+{
+"species": "Duskull",
+"hack_id": 355,
+"move": "Wonder Room",
+"move_id": 472,
+"set": "xy"
+},
+{
+"species": "Tropius",
+"hack_id": 357,
+"move": "Baton Pass",
+"move_id": 226,
+"set": "emerald"
+},
+{
+"species": "Tropius",
+"hack_id": 357,
+"move": "Giga Drain",
+"move_id": 202,
+"set": "xy"
+},
+{
+"species": "Tropius",
+"hack_id": 357,
+"move": "Grass Whistle",
+"move_id": 320,
+"set": "xy"
+},
+{
+"species": "Tropius",
+"hack_id": 357,
+"move": "Ominous Wind",
+"move_id": 466,
+"set": "xy"
+},
+{
+"species": "Tropius",
+"hack_id": 357,
+"move": "Seed Bomb",
+"move_id": 402,
+"set": "xy"
+},
+{
+"species": "Tropius",
+"hack_id": 357,
+"move": "Tailwind",
+"move_id": 366,
+"set": "xy"
+},
+{
+"species": "Tropius",
+"hack_id": 357,
+"move": "Worry Seed",
+"move_id": 388,
+"set": "xy"
+},
+{
+"species": "Absol",
+"hack_id": 359,
+"move": "Icy Wind",
+"move_id": 196,
+"set": "xy"
+},
+{
+"species": "Absol",
+"hack_id": 359,
+"move": "Iron Tail",
+"move_id": 231,
+"set": "xy"
+},
+{
+"species": "Absol",
+"hack_id": 359,
+"move": "Knock Off",
+"move_id": 282,
+"set": "xy"
+},
+{
+"species": "Absol",
+"hack_id": 359,
+"move": "Superpower",
+"move_id": 276,
+"set": "xy"
+},
+{
+"species": "Absol",
+"hack_id": 359,
+"move": "Wish",
+"move_id": 273,
+"set": "emerald"
+},
+{
+"species": "Snorunt",
+"hack_id": 361,
+"move": "Body Slam",
+"move_id": 34,
+"set": "xy"
+},
+{
+"species": "Snorunt",
+"hack_id": 361,
+"move": "Defense Curl",
+"move_id": 111,
+"set": "xy"
+},
+{
+"species": "Snorunt",
+"hack_id": 361,
+"move": "Double-Edge",
+"move_id": 38,
+"set": "xy"
+},
+{
+"species": "Snorunt",
+"hack_id": 361,
+"move": "Signal Beam",
+"move_id": 324,
+"set": "xy"
+},
+{
+"species": "Snorunt",
+"hack_id": 361,
+"move": "Sing",
+"move_id": 47,
+"set": "emerald"
+},
+{
+"species": "Snorunt",
+"hack_id": 361,
+"move": "Sucker Punch",
+"move_id": 389,
+"set": "xy"
+},
+{
+"species": "Snorunt",
+"hack_id": 361,
+"move": "Water Pulse",
+"move_id": 352,
+"set": "xy"
+},
+{
+"species": "Clamperl",
+"hack_id": 366,
+"move": "Bind",
+"move_id": 20,
+"set": "xy"
+},
+{
+"species": "Clamperl",
+"hack_id": 366,
+"move": "Bounce",
+"move_id": 340,
+"set": "xy"
+},
+{
+"species": "Clamperl",
+"hack_id": 366,
+"move": "Curse",
+"move_id": 174,
+"set": "emerald"
+},
+{
+"species": "Clamperl",
+"hack_id": 366,
+"move": "Dragon Dance",
+"move_id": 349,
+"set": "xy"
+},
+{
+"species": "Clamperl",
+"hack_id": 366,
+"move": "Icy Wind",
+"move_id": 196,
+"set": "xy"
+},
+{
+"species": "Clamperl",
+"hack_id": 366,
+"move": "Signal Beam",
+"move_id": 324,
+"set": "xy"
+},
+{
+"species": "Clamperl",
+"hack_id": 366,
+"move": "Snatch",
+"move_id": 289,
+"set": "xy"
+},
+{
+"species": "Bagon",
+"hack_id": 371,
+"move": "Heat Wave",
+"move_id": 257,
+"set": "xy"
+},
+{
+"species": "Bagon",
+"hack_id": 371,
+"move": "Iron Defense",
+"move_id": 334,
+"set": "xy"
+},
+{
+"species": "Bagon",
+"hack_id": 371,
+"move": "Iron Head",
+"move_id": 442,
+"set": "xy"
+},
+{
+"species": "Bagon",
+"hack_id": 371,
+"move": "Refresh",
+"move_id": 287,
+"set": "emerald"
+},
+{
+"species": "Bagon",
+"hack_id": 371,
+"move": "Wish",
+"move_id": 273,
+"set": "emerald"
+},
+{
+"species": "Squirtle",
+"hack_id": 7,
+"move": "Icy Wind",
+"move_id": 196,
+"set": "xy"
+},
+{
+"species": "Squirtle",
+"hack_id": 7,
+"move": "Signal Beam",
+"move_id": 324,
+"set": "xy"
+},
+{
+"species": "Caterpie",
+"hack_id": 10,
+"move": "Electroweb",
+"move_id": 527,
+"set": "xy"
+},
+{
+"species": "Caterpie",
+"hack_id": 10,
+"move": "Iron Defense",
+"move_id": 334,
+"set": "xy"
+},
+{
+"species": "Caterpie",
+"hack_id": 10,
+"move": "Signal Beam",
+"move_id": 324,
+"set": "xy"
+},
+{
+"species": "Caterpie",
+"hack_id": 10,
+"move": "Skill Swap",
+"move_id": 285,
+"set": "xy"
+},
+{
+"species": "Caterpie",
+"hack_id": 10,
+"move": "Swift",
+"move_id": 129,
+"set": "xy"
+},
+{
+"species": "Weedle",
+"hack_id": 13,
+"move": "Baton Pass",
+"move_id": 226,
+"set": "xy"
+},
+{
+"species": "Weedle",
+"hack_id": 13,
+"move": "Electroweb",
+"move_id": 527,
+"set": "xy"
+},
+{
+"species": "Weedle",
+"hack_id": 13,
+"move": "Iron Defense",
+"move_id": 334,
+"set": "xy"
+},
+{
+"species": "Weedle",
+"hack_id": 13,
+"move": "Knock Off",
+"move_id": 282,
+"set": "xy"
+},
+{
+"species": "Weedle",
+"hack_id": 13,
+"move": "Swift",
+"move_id": 129,
+"set": "xy"
+},
+{
+"species": "Spearow",
+"hack_id": 21,
+"move": "Baton Pass",
+"move_id": 226,
+"set": "xy"
+},
+{
+"species": "Spearow",
+"hack_id": 21,
+"move": "Defog",
+"move_id": 432,
+"set": "xy"
+},
+{
+"species": "Spearow",
+"hack_id": 21,
+"move": "Double-Edge",
+"move_id": 38,
+"set": "xy"
+},
+{
+"species": "Spearow",
+"hack_id": 21,
+"move": "Ominous Wind",
+"move_id": 466,
+"set": "xy"
+},
+{
+"species": "Spearow",
+"hack_id": 21,
+"move": "Switcheroo",
+"move_id": 415,
+"set": "xy"
+},
+{
+"species": "Spearow",
+"hack_id": 21,
+"move": "Tailwind",
+"move_id": 366,
+"set": "xy"
+},
+{
+"species": "Sandshrew",
+"hack_id": 27,
+"move": "Covet",
+"move_id": 343,
+"set": "xy"
+},
+{
+"species": "Sandshrew",
+"hack_id": 27,
+"move": "Dynamic Punch",
+"move_id": 223,
+"set": "xy"
+},
+{
+"species": "Sandshrew",
+"hack_id": 27,
+"move": "Knock Off",
+"move_id": 282,
+"set": "xy"
+},
+{
+"species": "Sandshrew",
+"hack_id": 27,
+"move": "Spikes",
+"move_id": 191,
+"set": "xy"
+},
+{
+"species": "Sandshrew",
+"hack_id": 27,
+"move": "Stealth Rock",
+"move_id": 446,
+"set": "xy"
+},
+{
+"species": "Sandshrew",
+"hack_id": 27,
+"move": "Super Fang",
+"move_id": 162,
+"set": "xy"
+},
+{
+"species": "Nidoran\u2640",
+"hack_id": 29,
+"move": "Drill Run",
+"move_id": 529,
+"set": "xy"
+},
+{
+"species": "Nidoran\u2640",
+"hack_id": 29,
+"move": "Fire Punch",
+"move_id": 7,
+"set": "xy"
+},
+{
+"species": "Nidoran\u2640",
+"hack_id": 29,
+"move": "Ice Punch",
+"move_id": 8,
+"set": "xy"
+},
+{
+"species": "Nidoran\u2640",
+"hack_id": 29,
+"move": "Stealth Rock",
+"move_id": 446,
+"set": "xy"
+},
+{
+"species": "Nidoran\u2640",
+"hack_id": 29,
+"move": "Sucker Punch",
+"move_id": 389,
+"set": "xy"
+},
+{
+"species": "Nidoran\u2640",
+"hack_id": 29,
+"move": "Super Fang",
+"move_id": 162,
+"set": "xy"
+},
+{
+"species": "Nidoran\u2640",
+"hack_id": 29,
+"move": "Thunder Punch",
+"move_id": 9,
+"set": "xy"
+},
+{
+"species": "Nidoran\u2642",
+"hack_id": 32,
+"move": "Aqua Tail",
+"move_id": 401,
+"set": "xy"
+},
+{
+"species": "Nidoran\u2642",
+"hack_id": 32,
+"move": "Drill Run",
+"move_id": 529,
+"set": "xy"
+},
+{
+"species": "Nidoran\u2642",
+"hack_id": 32,
+"move": "Fire Punch",
+"move_id": 7,
+"set": "xy"
+},
+{
+"species": "Nidoran\u2642",
+"hack_id": 32,
+"move": "Ice Punch",
+"move_id": 8,
+"set": "xy"
+},
+{
+"species": "Nidoran\u2642",
+"hack_id": 32,
+"move": "Outrage",
+"move_id": 200,
+"set": "xy"
+},
+{
+"species": "Nidoran\u2642",
+"hack_id": 32,
+"move": "Stealth Rock",
+"move_id": 446,
+"set": "xy"
+},
+{
+"species": "Nidoran\u2642",
+"hack_id": 32,
+"move": "Thunder Punch",
+"move_id": 9,
+"set": "xy"
+},
+{
+"species": "Vulpix",
+"hack_id": 37,
+"move": "Charm",
+"move_id": 204,
+"set": "xy"
+},
+{
+"species": "Vulpix",
+"hack_id": 37,
+"move": "Foul Play",
+"move_id": 492,
+"set": "xy"
+},
+{
+"species": "Vulpix",
+"hack_id": 37,
+"move": "Iron Tail",
+"move_id": 231,
+"set": "xy"
+},
+{
+"species": "Vulpix",
+"hack_id": 37,
+"move": "Night Shade",
+"move_id": 101,
+"set": "xy"
+},
+{
+"species": "Vulpix",
+"hack_id": 37,
+"move": "Ominous Wind",
+"move_id": 466,
+"set": "xy"
+},
+{
+"species": "Vulpix",
+"hack_id": 37,
+"move": "Pain Split",
+"move_id": 220,
+"set": "xy"
+},
+{
+"species": "Vulpix",
+"hack_id": 37,
+"move": "Perish Song",
+"move_id": 195,
+"set": "xy"
+},
+{
+"species": "Vulpix",
+"hack_id": 37,
+"move": "Weather Ball",
+"move_id": 311,
+"set": "xy"
+},
+{
+"species": "Zubat",
+"hack_id": 41,
+"move": "Heat Wave",
+"move_id": 257,
+"set": "xy"
+},
+{
+"species": "Zubat",
+"hack_id": 41,
+"move": "Ominous Wind",
+"move_id": 466,
+"set": "xy"
+},
+{
+"species": "Zubat",
+"hack_id": 41,
+"move": "Pluck",
+"move_id": 365,
+"set": "xy"
+},
+{
+"species": "Zubat",
+"hack_id": 41,
+"move": "Super Fang",
+"move_id": 162,
+"set": "xy"
+},
+{
+"species": "Zubat",
+"hack_id": 41,
+"move": "Tailwind",
+"move_id": 366,
+"set": "xy"
+},
+{
+"species": "Oddish",
+"hack_id": 43,
+"move": "Body Slam",
+"move_id": 34,
+"set": "xy"
+},
+{
+"species": "Oddish",
+"hack_id": 43,
+"move": "Extrasensory",
+"move_id": 326,
+"set": "xy"
+},
+{
+"species": "Oddish",
+"hack_id": 43,
+"move": "Leech Seed",
+"move_id": 73,
+"set": "xy"
+},
+{
+"species": "Oddish",
+"hack_id": 43,
+"move": "Seed Bomb",
+"move_id": 402,
+"set": "xy"
+},
+{
+"species": "Oddish",
+"hack_id": 43,
+"move": "Worry Seed",
+"move_id": 388,
+"set": "xy"
+},
+{
+"species": "Diglett",
+"hack_id": 50,
+"move": "Charm",
+"move_id": 204,
+"set": "xy"
+},
+{
+"species": "Diglett",
+"hack_id": 50,
+"move": "Stealth Rock",
+"move_id": 446,
+"set": "xy"
+},
+{
+"species": "Psyduck",
+"hack_id": 54,
+"move": "Gravity",
+"move_id": 356,
+"set": "xy"
+},
+{
+"species": "Psyduck",
+"hack_id": 54,
+"move": "Icy Wind",
+"move_id": 196,
+"set": "xy"
+},
+{
+"species": "Psyduck",
+"hack_id": 54,
+"move": "Imprison",
+"move_id": 286,
+"set": "xy"
+},
+{
+"species": "Psyduck",
+"hack_id": 54,
+"move": "Iron Tail",
+"move_id": 231,
+"set": "xy"
+},
+{
+"species": "Psyduck",
+"hack_id": 54,
+"move": "Low Kick",
+"move_id": 67,
+"set": "xy"
+},
+{
+"species": "Bellsprout",
+"hack_id": 69,
+"move": "Headbutt",
+"move_id": 29,
+"set": "xy"
+},
+{
+"species": "Bellsprout",
+"hack_id": 69,
+"move": "Sucker Punch",
+"move_id": 389,
+"set": "xy"
+},
+{
+"species": "Bellsprout",
+"hack_id": 69,
+"move": "Teeter Dance",
+"move_id": 298,
+"set": "xy"
+},
+{
+"species": "Tentacool",
+"hack_id": 72,
+"move": "Icy Wind",
+"move_id": 196,
+"set": "xy"
+},
+{
+"species": "Geodude",
+"hack_id": 74,
+"move": "Fire Punch",
+"move_id": 7,
+"set": "xy"
+},
+{
+"species": "Geodude",
+"hack_id": 74,
+"move": "Iron Defense",
+"move_id": 334,
+"set": "xy"
+},
+{
+"species": "Geodude",
+"hack_id": 74,
+"move": "Iron Head",
+"move_id": 442,
+"set": "xy"
+},
+{
+"species": "Geodude",
+"hack_id": 74,
+"move": "Sucker Punch",
+"move_id": 389,
+"set": "xy"
+},
+{
+"species": "Geodude",
+"hack_id": 74,
+"move": "Superpower",
+"move_id": 276,
+"set": "xy"
+},
+{
+"species": "Geodude",
+"hack_id": 74,
+"move": "Thunder Punch",
+"move_id": 9,
+"set": "xy"
+},
+{
+"species": "Seel",
+"hack_id": 86,
+"move": "Drill Run",
+"move_id": 529,
+"set": "xy"
+},
+{
+"species": "Seel",
+"hack_id": 86,
+"move": "Helping Hand",
+"move_id": 270,
+"set": "xy"
+},
+{
+"species": "Grimer",
+"hack_id": 88,
+"move": "Final Gambit",
+"move_id": 515,
+"set": "xy"
+},
+{
+"species": "Grimer",
+"hack_id": 88,
+"move": "Giga Drain",
+"move_id": 202,
+"set": "xy"
+},
+{
+"species": "Grimer",
+"hack_id": 88,
+"move": "Helping Hand",
+"move_id": 270,
+"set": "xy"
+},
+{
+"species": "Grimer",
+"hack_id": 88,
+"move": "Ice Punch",
+"move_id": 8,
+"set": "xy"
+},
+{
+"species": "Grimer",
+"hack_id": 88,
+"move": "Pain Split",
+"move_id": 220,
+"set": "xy"
+},
+{
+"species": "Grimer",
+"hack_id": 88,
+"move": "Thunder Punch",
+"move_id": 9,
+"set": "xy"
+},
+{
+"species": "Gastly",
+"hack_id": 92,
+"move": "Foul Play",
+"move_id": 492,
+"set": "xy"
+},
+{
+"species": "Gastly",
+"hack_id": 92,
+"move": "Giga Drain",
+"move_id": 202,
+"set": "xy"
+},
+{
+"species": "Gastly",
+"hack_id": 92,
+"move": "Knock Off",
+"move_id": 282,
+"set": "xy"
+},
+{
+"species": "Gastly",
+"hack_id": 92,
+"move": "Ominous Wind",
+"move_id": 466,
+"set": "xy"
+},
+{
+"species": "Gastly",
+"hack_id": 92,
+"move": "Pain Split",
+"move_id": 220,
+"set": "xy"
+},
+{
+"species": "Gastly",
+"hack_id": 92,
+"move": "Skill Swap",
+"move_id": 285,
+"set": "xy"
+},
+{
+"species": "Gastly",
+"hack_id": 92,
+"move": "Trick",
+"move_id": 271,
+"set": "xy"
+},
+{
+"species": "Onix",
+"hack_id": 95,
+"move": "Aqua Tail",
+"move_id": 401,
+"set": "xy"
+},
+{
+"species": "Onix",
+"hack_id": 95,
+"move": "Dragon Pulse",
+"move_id": 406,
+"set": "xy"
+},
+{
+"species": "Onix",
+"hack_id": 95,
+"move": "Iron Head",
+"move_id": 442,
+"set": "xy"
+},
+{
+"species": "Onix",
+"hack_id": 95,
+"move": "Magnet Rise",
+"move_id": 393,
+"set": "xy"
+},
+{
+"species": "Krabby",
+"hack_id": 98,
+"move": "Fury Cutter",
+"move_id": 210,
+"set": "xy"
+},
+{
+"species": "Krabby",
+"hack_id": 98,
+"move": "Icy Wind",
+"move_id": 196,
+"set": "xy"
+},
+{
+"species": "Krabby",
+"hack_id": 98,
+"move": "Iron Defense",
+"move_id": 334,
+"set": "xy"
+},
+{
+"species": "Krabby",
+"hack_id": 98,
+"move": "Superpower",
+"move_id": 276,
+"set": "xy"
+},
+{
+"species": "Cubone",
+"hack_id": 104,
+"move": "Fire Punch",
+"move_id": 7,
+"set": "xy"
+},
+{
+"species": "Cubone",
+"hack_id": 104,
+"move": "Ice Punch",
+"move_id": 8,
+"set": "xy"
+},
+{
+"species": "Cubone",
+"hack_id": 104,
+"move": "Icy Wind",
+"move_id": 196,
+"set": "xy"
+},
+{
+"species": "Cubone",
+"hack_id": 104,
+"move": "Iron Tail",
+"move_id": 231,
+"set": "xy"
+},
+{
+"species": "Cubone",
+"hack_id": 104,
+"move": "Knock Off",
+"move_id": 282,
+"set": "xy"
+},
+{
+"species": "Cubone",
+"hack_id": 104,
+"move": "Low Kick",
+"move_id": 67,
+"set": "xy"
+},
+{
+"species": "Cubone",
+"hack_id": 104,
+"move": "Outrage",
+"move_id": 200,
+"set": "xy"
+},
+{
+"species": "Cubone",
+"hack_id": 104,
+"move": "Sing",
+"move_id": 47,
+"set": "xy"
+},
+{
+"species": "Cubone",
+"hack_id": 104,
+"move": "Stealth Rock",
+"move_id": 446,
+"set": "xy"
+},
+{
+"species": "Cubone",
+"hack_id": 104,
+"move": "Thunder Punch",
+"move_id": 9,
+"set": "xy"
+},
+{
+"species": "Koffing",
+"hack_id": 109,
+"move": "Heat Wave",
+"move_id": 257,
+"set": "xy"
+},
+{
+"species": "Koffing",
+"hack_id": 109,
+"move": "Rollout",
+"move_id": 205,
+"set": "xy"
+},
+{
+"species": "Rhyhorn",
+"hack_id": 111,
+"move": "Aqua Tail",
+"move_id": 401,
+"set": "xy"
+},
+{
+"species": "Rhyhorn",
+"hack_id": 111,
+"move": "Helping Hand",
+"move_id": 270,
+"set": "xy"
+},
+{
+"species": "Rhyhorn",
+"hack_id": 111,
+"move": "Outrage",
+"move_id": 200,
+"set": "xy"
+},
+{
+"species": "Rhyhorn",
+"hack_id": 111,
+"move": "Stealth Rock",
+"move_id": 446,
+"set": "xy"
+},
+{
+"species": "Rhyhorn",
+"hack_id": 111,
+"move": "Superpower",
+"move_id": 276,
+"set": "xy"
+},
+{
+"species": "Tangela",
+"hack_id": 114,
+"move": "Bullet Seed",
+"move_id": 331,
+"set": "xy"
+},
+{
+"species": "Tangela",
+"hack_id": 114,
+"move": "Seed Bomb",
+"move_id": 402,
+"set": "xy"
+},
+{
+"species": "Tangela",
+"hack_id": 114,
+"move": "Shock Wave",
+"move_id": 351,
+"set": "xy"
+},
+{
+"species": "Horsea",
+"hack_id": 116,
+"move": "Bounce",
+"move_id": 340,
+"set": "xy"
+},
+{
+"species": "Horsea",
+"hack_id": 116,
+"move": "Icy Wind",
+"move_id": 196,
+"set": "xy"
+},
+{
+"species": "Horsea",
+"hack_id": 116,
+"move": "Whirlpool",
+"move_id": 250,
+"set": "xy"
+},
+{
+"species": "Goldeen",
+"hack_id": 118,
+"move": "Bounce",
+"move_id": 340,
+"set": "xy"
+},
+{
+"species": "Goldeen",
+"hack_id": 118,
+"move": "Captivate",
+"move_id": 445,
+"set": "xy"
+},
+{
+"species": "Goldeen",
+"hack_id": 118,
+"move": "Drill Run",
+"move_id": 529,
+"set": "xy"
+},
+{
+"species": "Goldeen",
+"hack_id": 118,
+"move": "Icy Wind",
+"move_id": 196,
+"set": "xy"
+},
+{
+"species": "Goldeen",
+"hack_id": 118,
+"move": "Knock Off",
+"move_id": 282,
+"set": "xy"
+},
+{
+"species": "Mr. Mime",
+"hack_id": 122,
+"move": "Fire Punch",
+"move_id": 7,
+"set": "xy"
+},
+{
+"species": "Mr. Mime",
+"hack_id": 122,
+"move": "Follow Me",
+"move_id": 266,
+"set": "xy"
+},
+{
+"species": "Mr. Mime",
+"hack_id": 122,
+"move": "Helping Hand",
+"move_id": 270,
+"set": "xy"
+},
+{
+"species": "Mr. Mime",
+"hack_id": 122,
+"move": "Ice Punch",
+"move_id": 8,
+"set": "xy"
+},
+{
+"species": "Mr. Mime",
+"hack_id": 122,
+"move": "Thunder Punch",
+"move_id": 9,
+"set": "xy"
+},
+{
+"species": "Scyther",
+"hack_id": 123,
+"move": "Bug Bite",
+"move_id": 450,
+"set": "xy"
+},
+{
+"species": "Scyther",
+"hack_id": 123,
+"move": "Knock Off",
+"move_id": 282,
+"set": "xy"
+},
+{
+"species": "Scyther",
+"hack_id": 123,
+"move": "Morning Sun",
+"move_id": 234,
+"set": "xy"
+},
+{
+"species": "Scyther",
+"hack_id": 123,
+"move": "Superpower",
+"move_id": 276,
+"set": "xy"
+},
+{
+"species": "Scyther",
+"hack_id": 123,
+"move": "Tailwind",
+"move_id": 366,
+"set": "xy"
+},
+{
+"species": "Magikarp",
+"hack_id": 129,
+"move": "Aqua Tail",
+"move_id": 401,
+"set": "xy"
+},
+{
+"species": "Magikarp",
+"hack_id": 129,
+"move": "Avalanche",
+"move_id": 419,
+"set": "xy"
+},
+{
+"species": "Magikarp",
+"hack_id": 129,
+"move": "Dragon Rage",
+"move_id": 82,
+"set": "xy"
+},
+{
+"species": "Magikarp",
+"hack_id": 129,
+"move": "Headbutt",
+"move_id": 29,
+"set": "xy"
+},
+{
+"species": "Magikarp",
+"hack_id": 129,
+"move": "Icy Wind",
+"move_id": 196,
+"set": "xy"
+},
+{
+"species": "Magikarp",
+"hack_id": 129,
+"move": "Iron Tail",
+"move_id": 231,
+"set": "xy"
+},
+{
+"species": "Magikarp",
+"hack_id": 129,
+"move": "Water Gun",
+"move_id": 55,
+"set": "xy"
+},
+{
+"species": "Lapras",
+"hack_id": 131,
+"move": "Aqua Tail",
+"move_id": 401,
+"set": "xy"
+},
+{
+"species": "Lapras",
+"hack_id": 131,
+"move": "Dragon Rush",
+"move_id": 407,
+"set": "xy"
+},
+{
+"species": "Lapras",
+"hack_id": 131,
+"move": "Drill Run",
+"move_id": 529,
+"set": "xy"
+},
+{
+"species": "Lapras",
+"hack_id": 131,
+"move": "Heal Bell",
+"move_id": 215,
+"set": "xy"
+},
+{
+"species": "Lapras",
+"hack_id": 131,
+"move": "Iron Tail",
+"move_id": 231,
+"set": "xy"
+},
+{
+"species": "Lapras",
+"hack_id": 131,
+"move": "Rapid Spin",
+"move_id": 229,
+"set": "xy"
+},
+{
+"species": "Omanyte",
+"hack_id": 138,
+"move": "Bind",
+"move_id": 20,
+"set": "xy"
+},
+{
+"species": "Omanyte",
+"hack_id": 138,
+"move": "Icy Wind",
+"move_id": 196,
+"set": "xy"
+},
+{
+"species": "Omanyte",
+"hack_id": 138,
+"move": "Seismic Toss",
+"move_id": 69,
+"set": "xy"
+},
+{
+"species": "Omanyte",
+"hack_id": 138,
+"move": "Stealth Rock",
+"move_id": 446,
+"set": "xy"
+},
+{
+"species": "Dratini",
+"hack_id": 147,
+"move": "Defog",
+"move_id": 432,
+"set": "xy"
+},
+{
+"species": "Dratini",
+"hack_id": 147,
+"move": "Heal Bell",
+"move_id": 215,
+"set": "xy"
+},
+{
+"species": "Dratini",
+"hack_id": 147,
+"move": "Heat Wave",
+"move_id": 257,
+"set": "xy"
+},
+{
+"species": "Dratini",
+"hack_id": 147,
+"move": "Icy Wind",
+"move_id": 196,
+"set": "xy"
+},
+{
+"species": "Dratini",
+"hack_id": 147,
+"move": "Iron Head",
+"move_id": 442,
+"set": "xy"
+},
+{
+"species": "Dratini",
+"hack_id": 147,
+"move": "Superpower",
+"move_id": 276,
+"set": "xy"
+},
+{
+"species": "Dratini",
+"hack_id": 147,
+"move": "Whirlpool",
+"move_id": 250,
+"set": "xy"
+},
+{
+"species": "Chikorita",
+"hack_id": 152,
+"move": "Bullet Seed",
+"move_id": 331,
+"set": "xy"
+},
+{
+"species": "Chikorita",
+"hack_id": 152,
+"move": "Iron Tail",
+"move_id": 231,
+"set": "xy"
+},
+{
+"species": "Chikorita",
+"hack_id": 152,
+"move": "Magic Coat",
+"move_id": 277,
+"set": "xy"
+},
+{
+"species": "Chikorita",
+"hack_id": 152,
+"move": "Rage Powder",
+"move_id": 476,
+"set": "xy"
+},
+{
+"species": "Chikorita",
+"hack_id": 152,
+"move": "Seed Bomb",
+"move_id": 402,
+"set": "xy"
+},
+{
+"species": "Chikorita",
+"hack_id": 152,
+"move": "Worry Seed",
+"move_id": 388,
+"set": "xy"
+},
+{
+"species": "Cyndaquil",
+"hack_id": 155,
+"move": "Dynamic Punch",
+"move_id": 223,
+"set": "xy"
+},
+{
+"species": "Cyndaquil",
+"hack_id": 155,
+"move": "Earth Power",
+"move_id": 414,
+"set": "xy"
+},
+{
+"species": "Cyndaquil",
+"hack_id": 155,
+"move": "Fire Punch",
+"move_id": 7,
+"set": "xy"
+},
+{
+"species": "Cyndaquil",
+"hack_id": 155,
+"move": "Low Kick",
+"move_id": 67,
+"set": "xy"
+},
+{
+"species": "Cyndaquil",
+"hack_id": 155,
+"move": "Mud-Slap",
+"move_id": 189,
+"set": "xy"
+},
+{
+"species": "Totodile",
+"hack_id": 158,
+"move": "Avalanche",
+"move_id": 419,
+"set": "xy"
+},
+{
+"species": "Totodile",
+"hack_id": 158,
+"move": "Dragon Pulse",
+"move_id": 406,
+"set": "xy"
+},
+{
+"species": "Totodile",
+"hack_id": 158,
+"move": "Icy Wind",
+"move_id": 196,
+"set": "xy"
+},
+{
+"species": "Totodile",
+"hack_id": 158,
+"move": "Iron Tail",
+"move_id": 231,
+"set": "xy"
+},
+{
+"species": "Totodile",
+"hack_id": 158,
+"move": "Low Kick",
+"move_id": 67,
+"set": "xy"
+},
+{
+"species": "Totodile",
+"hack_id": 158,
+"move": "Outrage",
+"move_id": 200,
+"set": "xy"
+},
+{
+"species": "Sentret",
+"hack_id": 161,
+"move": "Aqua Tail",
+"move_id": 401,
+"set": "xy"
+},
+{
+"species": "Sentret",
+"hack_id": 161,
+"move": "Detect",
+"move_id": 197,
+"set": "xy"
+},
+{
+"species": "Sentret",
+"hack_id": 161,
+"move": "Fire Punch",
+"move_id": 7,
+"set": "xy"
+},
+{
+"species": "Sentret",
+"hack_id": 161,
+"move": "Ice Punch",
+"move_id": 8,
+"set": "xy"
+},
+{
+"species": "Sentret",
+"hack_id": 161,
+"move": "Knock Off",
+"move_id": 282,
+"set": "xy"
+},
+{
+"species": "Sentret",
+"hack_id": 161,
+"move": "Super Fang",
+"move_id": 162,
+"set": "xy"
+},
+{
+"species": "Sentret",
+"hack_id": 161,
+"move": "Thunder Punch",
+"move_id": 9,
+"set": "xy"
+},
+{
+"species": "Hoothoot",
+"hack_id": 163,
+"move": "Detect",
+"move_id": 197,
+"set": "xy"
+},
+{
+"species": "Hoothoot",
+"hack_id": 163,
+"move": "Heat Wave",
+"move_id": 257,
+"set": "xy"
+},
+{
+"species": "Hoothoot",
+"hack_id": 163,
+"move": "Hyper Voice",
+"move_id": 304,
+"set": "xy"
+},
+{
+"species": "Hoothoot",
+"hack_id": 163,
+"move": "Magic Coat",
+"move_id": 277,
+"set": "xy"
+},
+{
+"species": "Hoothoot",
+"hack_id": 163,
+"move": "Ominous Wind",
+"move_id": 466,
+"set": "xy"
+},
+{
+"species": "Hoothoot",
+"hack_id": 163,
+"move": "Recycle",
+"move_id": 278,
+"set": "xy"
+},
+{
+"species": "Hoothoot",
+"hack_id": 163,
+"move": "Tailwind",
+"move_id": 366,
+"set": "xy"
+},
+{
+"species": "Chinchou",
+"hack_id": 170,
+"move": "Aqua Tail",
+"move_id": 401,
+"set": "xy"
+},
+{
+"species": "Chinchou",
+"hack_id": 170,
+"move": "Heal Bell",
+"move_id": 215,
+"set": "xy"
+},
+{
+"species": "Chinchou",
+"hack_id": 170,
+"move": "Icy Wind",
+"move_id": 196,
+"set": "xy"
+},
+{
+"species": "Chinchou",
+"hack_id": 170,
+"move": "Natural Gift",
+"move_id": 363,
+"set": "xy"
+},
+{
+"species": "Chinchou",
+"hack_id": 170,
+"move": "Spit Up",
+"move_id": 255,
+"set": "xy"
+},
+{
+"species": "Chinchou",
+"hack_id": 170,
+"move": "Stockpile",
+"move_id": 254,
+"set": "xy"
+},
+{
+"species": "Chinchou",
+"hack_id": 170,
+"move": "Swallow",
+"move_id": 256,
+"set": "xy"
+},
+{
+"species": "Cleffa",
+"hack_id": 173,
+"move": "Helping Hand",
+"move_id": 270,
+"set": "xy"
+},
+{
+"species": "Cleffa",
+"hack_id": 173,
+"move": "Icy Wind",
+"move_id": 196,
+"set": "xy"
+},
+{
+"species": "Cleffa",
+"hack_id": 173,
+"move": "Knock Off",
+"move_id": 282,
+"set": "xy"
+},
+{
+"species": "Cleffa",
+"hack_id": 173,
+"move": "Soft-Boiled",
+"move_id": 135,
+"set": "xy"
+},
+{
+"species": "Cleffa",
+"hack_id": 173,
+"move": "Stealth Rock",
+"move_id": 446,
+"set": "xy"
+},
+{
+"species": "Igglybuff",
+"hack_id": 174,
+"move": "Bounce",
+"move_id": 340,
+"set": "xy"
+},
+{
+"species": "Igglybuff",
+"hack_id": 174,
+"move": "Heal Bell",
+"move_id": 215,
+"set": "xy"
+},
+{
+"species": "Igglybuff",
+"hack_id": 174,
+"move": "Helping Hand",
+"move_id": 270,
+"set": "xy"
+},
+{
+"species": "Igglybuff",
+"hack_id": 174,
+"move": "Icy Wind",
+"move_id": 196,
+"set": "xy"
+},
+{
+"species": "Igglybuff",
+"hack_id": 174,
+"move": "Knock Off",
+"move_id": 282,
+"set": "xy"
+},
+{
+"species": "Igglybuff",
+"hack_id": 174,
+"move": "Pain Split",
+"move_id": 220,
+"set": "xy"
+},
+{
+"species": "Igglybuff",
+"hack_id": 174,
+"move": "Stealth Rock",
+"move_id": 446,
+"set": "xy"
+},
+{
+"species": "Marill",
+"hack_id": 183,
+"move": "Bounce",
+"move_id": 340,
+"set": "xy"
+},
+{
+"species": "Marill",
+"hack_id": 183,
+"move": "Focus Punch",
+"move_id": 264,
+"set": "xy"
+},
+{
+"species": "Marill",
+"hack_id": 183,
+"move": "Ice Punch",
+"move_id": 8,
+"set": "xy"
+},
+{
+"species": "Marill",
+"hack_id": 183,
+"move": "Icy Wind",
+"move_id": 196,
+"set": "xy"
+},
+{
+"species": "Marill",
+"hack_id": 183,
+"move": "Iron Tail",
+"move_id": 231,
+"set": "xy"
+},
+{
+"species": "Marill",
+"hack_id": 183,
+"move": "Knock Off",
+"move_id": 282,
+"set": "xy"
+},
+{
+"species": "Sudowoodo",
+"hack_id": 185,
+"move": "Covet",
+"move_id": 343,
+"set": "xy"
+},
+{
+"species": "Sudowoodo",
+"hack_id": 185,
+"move": "Earth Power",
+"move_id": 414,
+"set": "xy"
+},
+{
+"species": "Sudowoodo",
+"hack_id": 185,
+"move": "Fire Punch",
+"move_id": 7,
+"set": "xy"
+},
+{
+"species": "Sudowoodo",
+"hack_id": 185,
+"move": "Foul Play",
+"move_id": 492,
+"set": "xy"
+},
+{
+"species": "Sudowoodo",
+"hack_id": 185,
+"move": "Helping Hand",
+"move_id": 270,
+"set": "xy"
+},
+{
+"species": "Sudowoodo",
+"hack_id": 185,
+"move": "Ice Punch",
+"move_id": 8,
+"set": "xy"
+},
+{
+"species": "Sudowoodo",
+"hack_id": 185,
+"move": "Role Play",
+"move_id": 272,
+"set": "xy"
+},
+{
+"species": "Sudowoodo",
+"hack_id": 185,
+"move": "Seismic Toss",
+"move_id": 69,
+"set": "xy"
+},
+{
+"species": "Sudowoodo",
+"hack_id": 185,
+"move": "Thunder Punch",
+"move_id": 9,
+"set": "xy"
+},
+{
+"species": "Hoppip",
+"hack_id": 187,
+"move": "Captivate",
+"move_id": 445,
+"set": "xy"
+},
+{
+"species": "Hoppip",
+"hack_id": 187,
+"move": "Natural Gift",
+"move_id": 363,
+"set": "xy"
+},
+{
+"species": "Hoppip",
+"hack_id": 187,
+"move": "Silver Wind",
+"move_id": 318,
+"set": "xy"
+},
+{
+"species": "Aipom",
+"hack_id": 190,
+"move": "Endeavor",
+"move_id": 283,
+"set": "xy"
+},
+{
+"species": "Aipom",
+"hack_id": 190,
+"move": "Fire Punch",
+"move_id": 7,
+"set": "xy"
+},
+{
+"species": "Aipom",
+"hack_id": 190,
+"move": "Gunk Shot",
+"move_id": 441,
+"set": "xy"
+},
+{
+"species": "Aipom",
+"hack_id": 190,
+"move": "Ice Punch",
+"move_id": 8,
+"set": "xy"
+},
+{
+"species": "Aipom",
+"hack_id": 190,
+"move": "Iron Tail",
+"move_id": 231,
+"set": "xy"
+},
+{
+"species": "Aipom",
+"hack_id": 190,
+"move": "Knock Off",
+"move_id": 282,
+"set": "xy"
+},
+{
+"species": "Aipom",
+"hack_id": 190,
+"move": "Seed Bomb",
+"move_id": 402,
+"set": "xy"
+},
+{
+"species": "Aipom",
+"hack_id": 190,
+"move": "Snatch",
+"move_id": 289,
+"set": "xy"
+},
+{
+"species": "Aipom",
+"hack_id": 190,
+"move": "Thunder Punch",
+"move_id": 9,
+"set": "xy"
+},
+{
+"species": "Sunkern",
+"hack_id": 191,
+"move": "After You",
+"move_id": 495,
+"set": "xy"
+},
+{
+"species": "Sunkern",
+"hack_id": 191,
+"move": "Mud Bomb",
+"move_id": 426,
+"set": "xy"
+},
+{
+"species": "Sunkern",
+"hack_id": 191,
+"move": "Uproar",
+"move_id": 253,
+"set": "xy"
+},
+{
+"species": "Sunkern",
+"hack_id": 191,
+"move": "Weather Ball",
+"move_id": 311,
+"set": "xy"
+},
+{
+"species": "Wooper",
+"hack_id": 194,
+"move": "Belly Drum",
+"move_id": 187,
+"set": "xy"
+},
+{
+"species": "Wooper",
+"hack_id": 194,
+"move": "Earth Power",
+"move_id": 414,
+"set": "xy"
+},
+{
+"species": "Wooper",
+"hack_id": 194,
+"move": "Ice Punch",
+"move_id": 8,
+"set": "xy"
+},
+{
+"species": "Wooper",
+"hack_id": 194,
+"move": "Icy Wind",
+"move_id": 196,
+"set": "xy"
+},
+{
+"species": "Wooper",
+"hack_id": 194,
+"move": "Iron Tail",
+"move_id": 231,
+"set": "xy"
+},
+{
+"species": "Wooper",
+"hack_id": 194,
+"move": "Snore",
+"move_id": 173,
+"set": "xy"
+},
+{
+"species": "Wooper",
+"hack_id": 194,
+"move": "Water Pulse",
+"move_id": 352,
+"set": "xy"
+},
+{
+"species": "Murkrow",
+"hack_id": 198,
+"move": "Air Cutter",
+"move_id": 314,
+"set": "xy"
+},
+{
+"species": "Murkrow",
+"hack_id": 198,
+"move": "Defog",
+"move_id": 432,
+"set": "xy"
+},
+{
+"species": "Murkrow",
+"hack_id": 198,
+"move": "Double-Edge",
+"move_id": 38,
+"set": "xy"
+},
+{
+"species": "Murkrow",
+"hack_id": 198,
+"move": "Heat Wave",
+"move_id": 257,
+"set": "xy"
+},
+{
+"species": "Murkrow",
+"hack_id": 198,
+"move": "Icy Wind",
+"move_id": 196,
+"set": "xy"
+},
+{
+"species": "Murkrow",
+"hack_id": 198,
+"move": "Knock Off",
+"move_id": 282,
+"set": "xy"
+},
+{
+"species": "Murkrow",
+"hack_id": 198,
+"move": "Ominous Wind",
+"move_id": 466,
+"set": "xy"
+},
+{
+"species": "Murkrow",
+"hack_id": 198,
+"move": "Superpower",
+"move_id": 276,
+"set": "xy"
+},
+{
+"species": "Wobbuffet",
+"hack_id": 202,
+"move": "Endure",
+"move_id": 203,
+"set": "xy"
+},
+{
+"species": "Dunsparce",
+"hack_id": 206,
+"move": "Aqua Tail",
+"move_id": 401,
+"set": "xy"
+},
+{
+"species": "Dunsparce",
+"hack_id": 206,
+"move": "Hurricane",
+"move_id": 542,
+"set": "xy"
+},
+{
+"species": "Dunsparce",
+"hack_id": 206,
+"move": "Iron Tail",
+"move_id": 231,
+"set": "xy"
+},
+{
+"species": "Dunsparce",
+"hack_id": 206,
+"move": "Last Resort",
+"move_id": 387,
+"set": "xy"
+},
+{
+"species": "Dunsparce",
+"hack_id": 206,
+"move": "Pain Split",
+"move_id": 220,
+"set": "xy"
+},
+{
+"species": "Dunsparce",
+"hack_id": 206,
+"move": "Stealth Rock",
+"move_id": 446,
+"set": "xy"
+},
+{
+"species": "Dunsparce",
+"hack_id": 206,
+"move": "Water Pulse",
+"move_id": 352,
+"set": "xy"
+},
+{
+"species": "Dunsparce",
+"hack_id": 206,
+"move": "Zen Headbutt",
+"move_id": 428,
+"set": "xy"
+},
+{
+"species": "Gligar",
+"hack_id": 207,
+"move": "Aqua Tail",
+"move_id": 401,
+"set": "xy"
+},
+{
+"species": "Gligar",
+"hack_id": 207,
+"move": "Bug Bite",
+"move_id": 450,
+"set": "xy"
+},
+{
+"species": "Gligar",
+"hack_id": 207,
+"move": "Defog",
+"move_id": 432,
+"set": "xy"
+},
+{
+"species": "Gligar",
+"hack_id": 207,
+"move": "Earth Power",
+"move_id": 414,
+"set": "xy"
+},
+{
+"species": "Gligar",
+"hack_id": 207,
+"move": "Stealth Rock",
+"move_id": 446,
+"set": "xy"
+},
+{
+"species": "Gligar",
+"hack_id": 207,
+"move": "Tailwind",
+"move_id": 366,
+"set": "xy"
+},
+{
+"species": "Qwilfish",
+"hack_id": 211,
+"move": "Bounce",
+"move_id": 340,
+"set": "xy"
+},
+{
+"species": "Qwilfish",
+"hack_id": 211,
+"move": "Endure",
+"move_id": 203,
+"set": "xy"
+},
+{
+"species": "Qwilfish",
+"hack_id": 211,
+"move": "Icy Wind",
+"move_id": 196,
+"set": "xy"
+},
+{
+"species": "Qwilfish",
+"hack_id": 211,
+"move": "Pain Split",
+"move_id": 220,
+"set": "xy"
+},
+{
+"species": "Shuckle",
+"hack_id": 213,
+"move": "After You",
+"move_id": 495,
+"set": "xy"
+},
+{
+"species": "Shuckle",
+"hack_id": 213,
+"move": "Amnesia",
+"move_id": 133,
+"set": "xy"
+},
+{
+"species": "Shuckle",
+"hack_id": 213,
+"move": "Ancient Power",
+"move_id": 246,
+"set": "xy"
+},
+{
+"species": "Shuckle",
+"hack_id": 213,
+"move": "Rapid Spin",
+"move_id": 229,
+"set": "xy"
+},
+{
+"species": "Shuckle",
+"hack_id": 213,
+"move": "String Shot",
+"move_id": 81,
+"set": "xy"
+},
+{
+"species": "Heracross",
+"hack_id": 214,
+"move": "Body Slam",
+"move_id": 34,
+"set": "xy"
+},
+{
+"species": "Heracross",
+"hack_id": 214,
+"move": "Bug Bite",
+"move_id": 450,
+"set": "xy"
+},
+{
+"species": "Heracross",
+"hack_id": 214,
+"move": "Fury Cutter",
+"move_id": 210,
+"set": "xy"
+},
+{
+"species": "Heracross",
+"hack_id": 214,
+"move": "Helping Hand",
+"move_id": 270,
+"set": "xy"
+},
+{
+"species": "Heracross",
+"hack_id": 214,
+"move": "Knock Off",
+"move_id": 282,
+"set": "xy"
+},
+{
+"species": "Heracross",
+"hack_id": 214,
+"move": "Twineedle",
+"move_id": 41,
+"set": "xy"
+},
+{
+"species": "Heracross",
+"hack_id": 214,
+"move": "Vacuum Wave",
+"move_id": 410,
+"set": "xy"
+},
+{
+"species": "Sneasel",
+"hack_id": 215,
+"move": "Dynamic Punch",
+"move_id": 223,
+"set": "xy"
+},
+{
+"species": "Sneasel",
+"hack_id": 215,
+"move": "Focus Punch",
+"move_id": 264,
+"set": "xy"
+},
+{
+"species": "Sneasel",
+"hack_id": 215,
+"move": "Foul Play",
+"move_id": 492,
+"set": "xy"
+},
+{
+"species": "Sneasel",
+"hack_id": 215,
+"move": "Iron Tail",
+"move_id": 231,
+"set": "xy"
+},
+{
+"species": "Sneasel",
+"hack_id": 215,
+"move": "Low Kick",
+"move_id": 67,
+"set": "xy"
+},
+{
+"species": "Swinub",
+"hack_id": 220,
+"move": "Block",
+"move_id": 335,
+"set": "xy"
+},
+{
+"species": "Swinub",
+"hack_id": 220,
+"move": "Charm",
+"move_id": 204,
+"set": "xy"
+},
+{
+"species": "Swinub",
+"hack_id": 220,
+"move": "Earth Power",
+"move_id": 414,
+"set": "xy"
+},
+{
+"species": "Swinub",
+"hack_id": 220,
+"move": "Endeavor",
+"move_id": 283,
+"set": "xy"
+},
+{
+"species": "Swinub",
+"hack_id": 220,
+"move": "Iron Head",
+"move_id": 442,
+"set": "xy"
+},
+{
+"species": "Swinub",
+"hack_id": 220,
+"move": "Knock Off",
+"move_id": 282,
+"set": "xy"
+},
+{
+"species": "Swinub",
+"hack_id": 220,
+"move": "Superpower",
+"move_id": 276,
+"set": "xy"
+},
+{
+"species": "Corsola",
+"hack_id": 222,
+"move": "Growth",
+"move_id": 74,
+"set": "xy"
+},
+{
+"species": "Corsola",
+"hack_id": 222,
+"move": "Helping Hand",
+"move_id": 270,
+"set": "xy"
+},
+{
+"species": "Corsola",
+"hack_id": 222,
+"move": "Icy Wind",
+"move_id": 196,
+"set": "xy"
+},
+{
+"species": "Corsola",
+"hack_id": 222,
+"move": "Magic Coat",
+"move_id": 277,
+"set": "xy"
+},
+{
+"species": "Corsola",
+"hack_id": 222,
+"move": "Stealth Rock",
+"move_id": 446,
+"set": "xy"
+},
+{
+"species": "Remoraid",
+"hack_id": 223,
+"move": "Brine",
+"move_id": 362,
+"set": "xy"
+},
+{
+"species": "Remoraid",
+"hack_id": 223,
+"move": "Gunk Shot",
+"move_id": 441,
+"set": "xy"
+},
+{
+"species": "Remoraid",
+"hack_id": 223,
+"move": "Icy Wind",
+"move_id": 196,
+"set": "xy"
+},
+{
+"species": "Remoraid",
+"hack_id": 223,
+"move": "String Shot",
+"move_id": 81,
+"set": "xy"
+},
+{
+"species": "Mantine",
+"hack_id": 226,
+"move": "Air Cutter",
+"move_id": 314,
+"set": "xy"
+},
+{
+"species": "Mantine",
+"hack_id": 226,
+"move": "Brine",
+"move_id": 362,
+"set": "xy"
+},
+{
+"species": "Mantine",
+"hack_id": 226,
+"move": "Defog",
+"move_id": 432,
+"set": "xy"
+},
+{
+"species": "Mantine",
+"hack_id": 226,
+"move": "Helping Hand",
+"move_id": 270,
+"set": "xy"
+},
+{
+"species": "Mantine",
+"hack_id": 226,
+"move": "Tailwind",
+"move_id": 366,
+"set": "xy"
+},
+{
+"species": "Mantine",
+"hack_id": 226,
+"move": "Whirlwind",
+"move_id": 18,
+"set": "xy"
+},
+{
+"species": "Skarmory",
+"hack_id": 227,
+"move": "Counter",
+"move_id": 68,
+"set": "xy"
+},
+{
+"species": "Skarmory",
+"hack_id": 227,
+"move": "Icy Wind",
+"move_id": 196,
+"set": "xy"
+},
+{
+"species": "Skarmory",
+"hack_id": 227,
+"move": "Pluck",
+"move_id": 365,
+"set": "xy"
+},
+{
+"species": "Skarmory",
+"hack_id": 227,
+"move": "Tailwind",
+"move_id": 366,
+"set": "xy"
+},
+{
+"species": "Phanpy",
+"hack_id": 231,
+"move": "Gunk Shot",
+"move_id": 441,
+"set": "xy"
+},
+{
+"species": "Phanpy",
+"hack_id": 231,
+"move": "Iron Defense",
+"move_id": 334,
+"set": "xy"
+},
+{
+"species": "Phanpy",
+"hack_id": 231,
+"move": "Iron Tail",
+"move_id": 231,
+"set": "xy"
+},
+{
+"species": "Phanpy",
+"hack_id": 231,
+"move": "Seed Bomb",
+"move_id": 402,
+"set": "xy"
+},
+{
+"species": "Phanpy",
+"hack_id": 231,
+"move": "Stealth Rock",
+"move_id": 446,
+"set": "xy"
+},
+{
+"species": "Phanpy",
+"hack_id": 231,
+"move": "Superpower",
+"move_id": 276,
+"set": "xy"
+},
+{
+"species": "Stantler",
+"hack_id": 234,
+"move": "Ally Switch",
+"move_id": 502,
+"set": "xy"
+},
+{
+"species": "Stantler",
+"hack_id": 234,
+"move": "Body Slam",
+"move_id": 34,
+"set": "xy"
+},
+{
+"species": "Stantler",
+"hack_id": 234,
+"move": "Bounce",
+"move_id": 340,
+"set": "xy"
+},
+{
+"species": "Stantler",
+"hack_id": 234,
+"move": "Gravity",
+"move_id": 356,
+"set": "xy"
+},
+{
+"species": "Stantler",
+"hack_id": 234,
+"move": "Iron Tail",
+"move_id": 231,
+"set": "xy"
+},
+{
+"species": "Stantler",
+"hack_id": 234,
+"move": "Signal Beam",
+"move_id": 324,
+"set": "xy"
+},
+{
+"species": "Stantler",
+"hack_id": 234,
+"move": "Skill Swap",
+"move_id": 285,
+"set": "xy"
+},
+{
+"species": "Stantler",
+"hack_id": 234,
+"move": "Sucker Punch",
+"move_id": 389,
+"set": "xy"
+},
+{
+"species": "Miltank",
+"hack_id": 241,
+"move": "Counter",
+"move_id": 68,
+"set": "xy"
+},
+{
+"species": "Miltank",
+"hack_id": 241,
+"move": "Fire Punch",
+"move_id": 7,
+"set": "xy"
+},
+{
+"species": "Miltank",
+"hack_id": 241,
+"move": "Ice Punch",
+"move_id": 8,
+"set": "xy"
+},
+{
+"species": "Miltank",
+"hack_id": 241,
+"move": "Iron Head",
+"move_id": 442,
+"set": "xy"
+},
+{
+"species": "Miltank",
+"hack_id": 241,
+"move": "Stealth Rock",
+"move_id": 446,
+"set": "xy"
+},
+{
+"species": "Miltank",
+"hack_id": 241,
+"move": "Thunder Punch",
+"move_id": 9,
+"set": "xy"
+},
+{
+"species": "Larvitar",
+"hack_id": 246,
+"move": "Aqua Tail",
+"move_id": 401,
+"set": "xy"
+},
+{
+"species": "Larvitar",
+"hack_id": 246,
+"move": "Avalanche",
+"move_id": 419,
+"set": "xy"
+},
+{
+"species": "Larvitar",
+"hack_id": 246,
+"move": "Dragon Pulse",
+"move_id": 406,
+"set": "xy"
+},
+{
+"species": "Larvitar",
+"hack_id": 246,
+"move": "Earth Power",
+"move_id": 414,
+"set": "xy"
+},
+{
+"species": "Larvitar",
+"hack_id": 246,
+"move": "Low Kick",
+"move_id": 67,
+"set": "xy"
+},
+{
+"species": "Larvitar",
+"hack_id": 246,
+"move": "Superpower",
+"move_id": 276,
+"set": "xy"
+},
+{
+"species": "Torchic",
+"hack_id": 255,
+"move": "Heat Wave",
+"move_id": 257,
+"set": "xy"
+},
+{
+"species": "Torchic",
+"hack_id": 255,
+"move": "Helping Hand",
+"move_id": 270,
+"set": "xy"
+},
+{
+"species": "Torchic",
+"hack_id": 255,
+"move": "Knock Off",
+"move_id": 282,
+"set": "xy"
+},
+{
+"species": "Torchic",
+"hack_id": 255,
+"move": "Vacuum Wave",
+"move_id": 410,
+"set": "xy"
+},
+{
+"species": "Mudkip",
+"hack_id": 258,
+"move": "Ice Punch",
+"move_id": 8,
+"set": "xy"
+},
+{
+"species": "Mudkip",
+"hack_id": 258,
+"move": "Icy Wind",
+"move_id": 196,
+"set": "xy"
+},
+{
+"species": "Mudkip",
+"hack_id": 258,
+"move": "Iron Tail",
+"move_id": 231,
+"set": "xy"
+},
+{
+"species": "Mudkip",
+"hack_id": 258,
+"move": "Outrage",
+"move_id": 200,
+"set": "xy"
+},
+{
+"species": "Mudkip",
+"hack_id": 258,
+"move": "Stealth Rock",
+"move_id": 446,
+"set": "xy"
+},
+{
+"species": "Mudkip",
+"hack_id": 258,
+"move": "Superpower",
+"move_id": 276,
+"set": "xy"
+},
+{
+"species": "Wurmple",
+"hack_id": 265,
+"move": "Captivate",
+"move_id": 445,
+"set": "xy"
+},
+{
+"species": "Wurmple",
+"hack_id": 265,
+"move": "Electroweb",
+"move_id": 527,
+"set": "xy"
+},
+{
+"species": "Wurmple",
+"hack_id": 265,
+"move": "Giga Drain",
+"move_id": 202,
+"set": "xy"
+},
+{
+"species": "Wurmple",
+"hack_id": 265,
+"move": "Signal Beam",
+"move_id": 324,
+"set": "xy"
+},
+{
+"species": "Seedot",
+"hack_id": 273,
+"move": "Bounce",
+"move_id": 340,
+"set": "xy"
+},
+{
+"species": "Seedot",
+"hack_id": 273,
+"move": "Low Kick",
+"move_id": 67,
+"set": "xy"
+},
+{
+"species": "Seedot",
+"hack_id": 273,
+"move": "Spite",
+"move_id": 180,
+"set": "xy"
+},
+{
+"species": "Seedot",
+"hack_id": 273,
+"move": "Sucker Punch",
+"move_id": 389,
+"set": "xy"
+},
+{
+"species": "Surskit",
+"hack_id": 283,
+"move": "Defog",
+"move_id": 432,
+"set": "xy"
+},
+{
+"species": "Surskit",
+"hack_id": 283,
+"move": "Giga Drain",
+"move_id": 202,
+"set": "xy"
+},
+{
+"species": "Surskit",
+"hack_id": 283,
+"move": "Icy Wind",
+"move_id": 196,
+"set": "xy"
+},
+{
+"species": "Surskit",
+"hack_id": 283,
+"move": "Tailwind",
+"move_id": 366,
+"set": "xy"
+},
+{
+"species": "Surskit",
+"hack_id": 283,
+"move": "Water Pulse",
+"move_id": 352,
+"set": "xy"
+},
+{
+"species": "Slakoth",
+"hack_id": 287,
+"move": "Fire Punch",
+"move_id": 7,
+"set": "xy"
+},
+{
+"species": "Slakoth",
+"hack_id": 287,
+"move": "Gunk Shot",
+"move_id": 441,
+"set": "xy"
+},
+{
+"species": "Slakoth",
+"hack_id": 287,
+"move": "Ice Punch",
+"move_id": 8,
+"set": "xy"
+},
+{
+"species": "Slakoth",
+"hack_id": 287,
+"move": "Mega Kick",
+"move_id": 25,
+"set": "xy"
+},
+{
+"species": "Slakoth",
+"hack_id": 287,
+"move": "Role Play",
+"move_id": 272,
+"set": "xy"
+},
+{
+"species": "Slakoth",
+"hack_id": 287,
+"move": "Sucker Punch",
+"move_id": 389,
+"set": "xy"
+},
+{
+"species": "Slakoth",
+"hack_id": 287,
+"move": "Thunder Punch",
+"move_id": 9,
+"set": "xy"
+},
+{
+"species": "Nincada",
+"hack_id": 290,
+"move": "Defog",
+"move_id": 432,
+"set": "xy"
+},
+{
+"species": "Nincada",
+"hack_id": 290,
+"move": "Feint",
+"move_id": 364,
+"set": "xy"
+},
+{
+"species": "Nincada",
+"hack_id": 290,
+"move": "Giga Drain",
+"move_id": 202,
+"set": "xy"
+},
+{
+"species": "Nincada",
+"hack_id": 290,
+"move": "Spite",
+"move_id": 180,
+"set": "xy"
+},
+{
+"species": "Nosepass",
+"hack_id": 299,
+"move": "Ancient Power",
+"move_id": 246,
+"set": "xy"
+},
+{
+"species": "Nosepass",
+"hack_id": 299,
+"move": "Fire Punch",
+"move_id": 7,
+"set": "xy"
+},
+{
+"species": "Nosepass",
+"hack_id": 299,
+"move": "Gravity",
+"move_id": 356,
+"set": "xy"
+},
+{
+"species": "Nosepass",
+"hack_id": 299,
+"move": "Helping Hand",
+"move_id": 270,
+"set": "xy"
+},
+{
+"species": "Nosepass",
+"hack_id": 299,
+"move": "Ice Punch",
+"move_id": 8,
+"set": "xy"
+},
+{
+"species": "Nosepass",
+"hack_id": 299,
+"move": "Iron Defense",
+"move_id": 334,
+"set": "xy"
+},
+{
+"species": "Nosepass",
+"hack_id": 299,
+"move": "Iron Head",
+"move_id": 442,
+"set": "xy"
+},
+{
+"species": "Nosepass",
+"hack_id": 299,
+"move": "Magnet Rise",
+"move_id": 393,
+"set": "xy"
+},
+{
+"species": "Nosepass",
+"hack_id": 299,
+"move": "Thunder Punch",
+"move_id": 9,
+"set": "xy"
+},
+{
+"species": "Mawile",
+"hack_id": 303,
+"move": "Foul Play",
+"move_id": 492,
+"set": "xy"
+},
+{
+"species": "Mawile",
+"hack_id": 303,
+"move": "Knock Off",
+"move_id": 282,
+"set": "xy"
+},
+{
+"species": "Mawile",
+"hack_id": 303,
+"move": "Sing",
+"move_id": 47,
+"set": "xy"
+},
+{
+"species": "Mawile",
+"hack_id": 303,
+"move": "Stealth Rock",
+"move_id": 446,
+"set": "xy"
+},
+{
+"species": "Mawile",
+"hack_id": 303,
+"move": "Super Fang",
+"move_id": 162,
+"set": "xy"
+},
+{
+"species": "Meditite",
+"hack_id": 307,
+"move": "Gravity",
+"move_id": 356,
+"set": "xy"
+},
+{
+"species": "Meditite",
+"hack_id": 307,
+"move": "Helping Hand",
+"move_id": 270,
+"set": "xy"
+},
+{
+"species": "Meditite",
+"hack_id": 307,
+"move": "Low Kick",
+"move_id": 67,
+"set": "xy"
+},
+{
+"species": "Meditite",
+"hack_id": 307,
+"move": "Trick",
+"move_id": 271,
+"set": "xy"
+},
+{
+"species": "Volbeat",
+"hack_id": 313,
+"move": "Bug Bite",
+"move_id": 450,
+"set": "xy"
+},
+{
+"species": "Volbeat",
+"hack_id": 313,
+"move": "Electroweb",
+"move_id": 527,
+"set": "xy"
+},
+{
+"species": "Volbeat",
+"hack_id": 313,
+"move": "Giga Drain",
+"move_id": 202,
+"set": "xy"
+},
+{
+"species": "Volbeat",
+"hack_id": 313,
+"move": "Ice Punch",
+"move_id": 8,
+"set": "xy"
+},
+{
+"species": "Volbeat",
+"hack_id": 313,
+"move": "Ominous Wind",
+"move_id": 466,
+"set": "xy"
+},
+{
+"species": "Volbeat",
+"hack_id": 313,
+"move": "Tailwind",
+"move_id": 366,
+"set": "xy"
+},
+{
+"species": "Volbeat",
+"hack_id": 313,
+"move": "Thunder Punch",
+"move_id": 9,
+"set": "xy"
+},
+{
+"species": "Illumise",
+"hack_id": 314,
+"move": "Bug Bite",
+"move_id": 450,
+"set": "xy"
+},
+{
+"species": "Illumise",
+"hack_id": 314,
+"move": "Electroweb",
+"move_id": 527,
+"set": "xy"
+},
+{
+"species": "Illumise",
+"hack_id": 314,
+"move": "Giga Drain",
+"move_id": 202,
+"set": "xy"
+},
+{
+"species": "Illumise",
+"hack_id": 314,
+"move": "Ominous Wind",
+"move_id": 466,
+"set": "xy"
+},
+{
+"species": "Illumise",
+"hack_id": 314,
+"move": "Shock Wave",
+"move_id": 351,
+"set": "xy"
+},
+{
+"species": "Illumise",
+"hack_id": 314,
+"move": "Tailwind",
+"move_id": 366,
+"set": "xy"
+},
+{
+"species": "Illumise",
+"hack_id": 314,
+"move": "Water Pulse",
+"move_id": 352,
+"set": "xy"
+},
+{
+"species": "Roselia",
+"hack_id": 315,
+"move": "Captivate",
+"move_id": 445,
+"set": "xy"
+},
+{
+"species": "Roselia",
+"hack_id": 315,
+"move": "Sweet Kiss",
+"move_id": 186,
+"set": "xy"
+},
+{
+"species": "Roselia",
+"hack_id": 315,
+"move": "Uproar",
+"move_id": 253,
+"set": "xy"
+},
+{
+"species": "Roselia",
+"hack_id": 315,
+"move": "Worry Seed",
+"move_id": 388,
+"set": "xy"
+},
+{
+"species": "Gulpin",
+"hack_id": 316,
+"move": "Block",
+"move_id": 335,
+"set": "xy"
+},
+{
+"species": "Gulpin",
+"hack_id": 316,
+"move": "Bullet Seed",
+"move_id": 331,
+"set": "xy"
+},
+{
+"species": "Gulpin",
+"hack_id": 316,
+"move": "Counter",
+"move_id": 68,
+"set": "xy"
+},
+{
+"species": "Gulpin",
+"hack_id": 316,
+"move": "Fire Punch",
+"move_id": 7,
+"set": "xy"
+},
+{
+"species": "Gulpin",
+"hack_id": 316,
+"move": "Giga Drain",
+"move_id": 202,
+"set": "xy"
+},
+{
+"species": "Gulpin",
+"hack_id": 316,
+"move": "Ice Punch",
+"move_id": 8,
+"set": "xy"
+},
+{
+"species": "Gulpin",
+"hack_id": 316,
+"move": "Seed Bomb",
+"move_id": 402,
+"set": "xy"
+},
+{
+"species": "Gulpin",
+"hack_id": 316,
+"move": "Sing",
+"move_id": 47,
+"set": "xy"
+},
+{
+"species": "Gulpin",
+"hack_id": 316,
+"move": "Thunder Punch",
+"move_id": 9,
+"set": "xy"
+},
+{
+"species": "Torkoal",
+"hack_id": 324,
+"move": "Captivate",
+"move_id": 445,
+"set": "xy"
+},
+{
+"species": "Torkoal",
+"hack_id": 324,
+"move": "Earth Power",
+"move_id": 414,
+"set": "xy"
+},
+{
+"species": "Torkoal",
+"hack_id": 324,
+"move": "Flare Blitz",
+"move_id": 394,
+"set": "xy"
+},
+{
+"species": "Torkoal",
+"hack_id": 324,
+"move": "Iron Tail",
+"move_id": 231,
+"set": "xy"
+},
+{
+"species": "Torkoal",
+"hack_id": 324,
+"move": "Stealth Rock",
+"move_id": 446,
+"set": "xy"
+},
+{
+"species": "Spoink",
+"hack_id": 325,
+"move": "Covet",
+"move_id": 343,
+"set": "xy"
+},
+{
+"species": "Spoink",
+"hack_id": 325,
+"move": "Fire Punch",
+"move_id": 7,
+"set": "xy"
+},
+{
+"species": "Spoink",
+"hack_id": 325,
+"move": "Heal Bell",
+"move_id": 215,
+"set": "xy"
+},
+{
+"species": "Spoink",
+"hack_id": 325,
+"move": "Ice Punch",
+"move_id": 8,
+"set": "xy"
+},
+{
+"species": "Spoink",
+"hack_id": 325,
+"move": "Icy Wind",
+"move_id": 196,
+"set": "xy"
+},
+{
+"species": "Spoink",
+"hack_id": 325,
+"move": "Recycle",
+"move_id": 278,
+"set": "xy"
+},
+{
+"species": "Spoink",
+"hack_id": 325,
+"move": "Signal Beam",
+"move_id": 324,
+"set": "xy"
+},
+{
+"species": "Spoink",
+"hack_id": 325,
+"move": "Thunder Punch",
+"move_id": 9,
+"set": "xy"
+},
+{
+"species": "Spinda",
+"hack_id": 327,
+"move": "Drain Punch",
+"move_id": 409,
+"set": "xy"
+},
+{
+"species": "Spinda",
+"hack_id": 327,
+"move": "Helping Hand",
+"move_id": 270,
+"set": "xy"
+},
+{
+"species": "Spinda",
+"hack_id": 327,
+"move": "Hyper Voice",
+"move_id": 304,
+"set": "xy"
+},
+{
+"species": "Spinda",
+"hack_id": 327,
+"move": "Low Kick",
+"move_id": 67,
+"set": "xy"
+},
+{
+"species": "Trapinch",
+"hack_id": 328,
+"move": "Defog",
+"move_id": 432,
+"set": "xy"
+},
+{
+"species": "Trapinch",
+"hack_id": 328,
+"move": "Double-Edge",
+"move_id": 38,
+"set": "xy"
+},
+{
+"species": "Trapinch",
+"hack_id": 328,
+"move": "Giga Drain",
+"move_id": 202,
+"set": "xy"
+},
+{
+"species": "Trapinch",
+"hack_id": 328,
+"move": "Outrage",
+"move_id": 200,
+"set": "xy"
+},
+{
+"species": "Trapinch",
+"hack_id": 328,
+"move": "Screech",
+"move_id": 103,
+"set": "xy"
+},
+{
+"species": "Trapinch",
+"hack_id": 328,
+"move": "Tailwind",
+"move_id": 366,
+"set": "xy"
+},
+{
+"species": "Cacnea",
+"hack_id": 331,
+"move": "Foul Play",
+"move_id": 492,
+"set": "xy"
+},
+{
+"species": "Cacnea",
+"hack_id": 331,
+"move": "Superpower",
+"move_id": 276,
+"set": "xy"
+},
+{
+"species": "Cacnea",
+"hack_id": 331,
+"move": "Thunder Punch",
+"move_id": 9,
+"set": "xy"
+},
+{
+"species": "Swablu",
+"hack_id": 333,
+"move": "Body Slam",
+"move_id": 34,
+"set": "xy"
+},
+{
+"species": "Swablu",
+"hack_id": 333,
+"move": "Defog",
+"move_id": 432,
+"set": "xy"
+},
+{
+"species": "Swablu",
+"hack_id": 333,
+"move": "Double-Edge",
+"move_id": 38,
+"set": "xy"
+},
+{
+"species": "Swablu",
+"hack_id": 333,
+"move": "Heal Bell",
+"move_id": 215,
+"set": "xy"
+},
+{
+"species": "Swablu",
+"hack_id": 333,
+"move": "Heat Wave",
+"move_id": 257,
+"set": "xy"
+},
+{
+"species": "Swablu",
+"hack_id": 333,
+"move": "Ominous Wind",
+"move_id": 466,
+"set": "xy"
+},
+{
+"species": "Swablu",
+"hack_id": 333,
+"move": "Outrage",
+"move_id": 200,
+"set": "xy"
+},
+{
+"species": "Swablu",
+"hack_id": 333,
+"move": "Tailwind",
+"move_id": 366,
+"set": "xy"
+},
+{
+"species": "Swablu",
+"hack_id": 333,
+"move": "Uproar",
+"move_id": 253,
+"set": "xy"
+},
+{
+"species": "Seviper",
+"hack_id": 336,
+"move": "Aqua Tail",
+"move_id": 401,
+"set": "xy"
+},
+{
+"species": "Seviper",
+"hack_id": 336,
+"move": "Dragon Rush",
+"move_id": 407,
+"set": "xy"
+},
+{
+"species": "Seviper",
+"hack_id": 336,
+"move": "Feint Attack",
+"move_id": 185,
+"set": "xy"
+},
+{
+"species": "Seviper",
+"hack_id": 336,
+"move": "Giga Drain",
+"move_id": 202,
+"set": "xy"
+},
+{
+"species": "Seviper",
+"hack_id": 336,
+"move": "Knock Off",
+"move_id": 282,
+"set": "xy"
+},
+{
+"species": "Seviper",
+"hack_id": 336,
+"move": "Sucker Punch",
+"move_id": 389,
+"set": "xy"
+},
+{
+"species": "Barboach",
+"hack_id": 339,
+"move": "Bounce",
+"move_id": 340,
+"set": "xy"
+},
+{
+"species": "Barboach",
+"hack_id": 339,
+"move": "Discharge",
+"move_id": 435,
+"set": "xy"
+},
+{
+"species": "Barboach",
+"hack_id": 339,
+"move": "Double-Edge",
+"move_id": 38,
+"set": "xy"
+},
+{
+"species": "Barboach",
+"hack_id": 339,
+"move": "Endure",
+"move_id": 203,
+"set": "xy"
+},
+{
+"species": "Barboach",
+"hack_id": 339,
+"move": "Icy Wind",
+"move_id": 196,
+"set": "xy"
+},
+{
+"species": "Barboach",
+"hack_id": 339,
+"move": "Psywave",
+"move_id": 149,
+"set": "xy"
+},
+{
+"species": "Barboach",
+"hack_id": 339,
+"move": "Spikes",
+"move_id": 191,
+"set": "xy"
+},
+{
+"species": "Corphish",
+"hack_id": 341,
+"move": "Avalanche",
+"move_id": 419,
+"set": "xy"
+},
+{
+"species": "Corphish",
+"hack_id": 341,
+"move": "Fury Cutter",
+"move_id": 210,
+"set": "xy"
+},
+{
+"species": "Corphish",
+"hack_id": 341,
+"move": "Icy Wind",
+"move_id": 196,
+"set": "xy"
+},
+{
+"species": "Corphish",
+"hack_id": 341,
+"move": "Iron Defense",
+"move_id": 334,
+"set": "xy"
+},
+{
+"species": "Corphish",
+"hack_id": 341,
+"move": "Swift",
+"move_id": 129,
+"set": "xy"
+},
+{
+"species": "Corphish",
+"hack_id": 341,
+"move": "Water Pulse",
+"move_id": 352,
+"set": "xy"
+},
+{
+"species": "Anorith",
+"hack_id": 347,
+"move": "Body Slam",
+"move_id": 34,
+"set": "xy"
+},
+{
+"species": "Anorith",
+"hack_id": 347,
+"move": "Earth Power",
+"move_id": 414,
+"set": "xy"
+},
+{
+"species": "Anorith",
+"hack_id": 347,
+"move": "Stealth Rock",
+"move_id": 446,
+"set": "xy"
+},
+{
+"species": "Anorith",
+"hack_id": 347,
+"move": "Superpower",
+"move_id": 276,
+"set": "xy"
+},
+{
+"species": "Feebas",
+"hack_id": 349,
+"move": "Aqua Tail",
+"move_id": 401,
+"set": "xy"
+},
+{
+"species": "Feebas",
+"hack_id": 349,
+"move": "Icy Wind",
+"move_id": 196,
+"set": "xy"
+},
+{
+"species": "Castform",
+"hack_id": 351,
+"move": "Discharge",
+"move_id": 435,
+"set": "xy"
+},
+{
+"species": "Castform",
+"hack_id": 351,
+"move": "Endure",
+"move_id": 203,
+"set": "xy"
+},
+{
+"species": "Castform",
+"hack_id": 351,
+"move": "Haze",
+"move_id": 114,
+"set": "xy"
+},
+{
+"species": "Castform",
+"hack_id": 351,
+"move": "Shock Wave",
+"move_id": 351,
+"set": "xy"
+},
+{
+"species": "Castform",
+"hack_id": 351,
+"move": "Tailwind",
+"move_id": 366,
+"set": "xy"
+},
+{
+"species": "Kecleon",
+"hack_id": 352,
+"move": "Aqua Tail",
+"move_id": 401,
+"set": "xy"
+},
+{
+"species": "Kecleon",
+"hack_id": 352,
+"move": "Fire Punch",
+"move_id": 7,
+"set": "xy"
+},
+{
+"species": "Kecleon",
+"hack_id": 352,
+"move": "Ice Punch",
+"move_id": 8,
+"set": "xy"
+},
+{
+"species": "Kecleon",
+"hack_id": 352,
+"move": "Icy Wind",
+"move_id": 196,
+"set": "xy"
+},
+{
+"species": "Kecleon",
+"hack_id": 352,
+"move": "Iron Tail",
+"move_id": 231,
+"set": "xy"
+},
+{
+"species": "Kecleon",
+"hack_id": 352,
+"move": "Knock Off",
+"move_id": 282,
+"set": "xy"
+},
+{
+"species": "Kecleon",
+"hack_id": 352,
+"move": "Low Kick",
+"move_id": 67,
+"set": "xy"
+},
+{
+"species": "Kecleon",
+"hack_id": 352,
+"move": "Power Whip",
+"move_id": 438,
+"set": "xy"
+},
+{
+"species": "Kecleon",
+"hack_id": 352,
+"move": "Stealth Rock",
+"move_id": 446,
+"set": "xy"
+},
+{
+"species": "Kecleon",
+"hack_id": 352,
+"move": "Thunder Punch",
+"move_id": 9,
+"set": "xy"
+},
+{
+"species": "Chimecho",
+"hack_id": 358,
+"move": "Gravity",
+"move_id": 356,
+"set": "xy"
+},
+{
+"species": "Chimecho",
+"hack_id": 358,
+"move": "Icy Wind",
+"move_id": 196,
+"set": "xy"
+},
+{
+"species": "Chimecho",
+"hack_id": 358,
+"move": "Knock Off",
+"move_id": 282,
+"set": "xy"
+},
+{
+"species": "Chimecho",
+"hack_id": 358,
+"move": "Magic Coat",
+"move_id": 277,
+"set": "xy"
+},
+{
+"species": "Chimecho",
+"hack_id": 358,
+"move": "Recycle",
+"move_id": 278,
+"set": "xy"
+},
+{
+"species": "Chimecho",
+"hack_id": 358,
+"move": "Signal Beam",
+"move_id": 324,
+"set": "xy"
+},
+{
+"species": "Chimecho",
+"hack_id": 358,
+"move": "Telekinesis",
+"move_id": 477,
+"set": "xy"
+},
+{
+"species": "Chimecho",
+"hack_id": 358,
+"move": "Trick",
+"move_id": 271,
+"set": "xy"
+},
+{
+"species": "Wynaut",
+"hack_id": 360,
+"move": "Bide",
+"move_id": 117,
+"set": "xy"
+},
+{
+"species": "Spheal",
+"hack_id": 363,
+"move": "Aqua Tail",
+"move_id": 401,
+"set": "xy"
+},
+{
+"species": "Spheal",
+"hack_id": 363,
+"move": "Avalanche",
+"move_id": 419,
+"set": "xy"
+},
+{
+"species": "Spheal",
+"hack_id": 363,
+"move": "Block",
+"move_id": 335,
+"set": "xy"
+},
+{
+"species": "Spheal",
+"hack_id": 363,
+"move": "Charm",
+"move_id": 204,
+"set": "xy"
+},
+{
+"species": "Spheal",
+"hack_id": 363,
+"move": "Icy Wind",
+"move_id": 196,
+"set": "xy"
+},
+{
+"species": "Spheal",
+"hack_id": 363,
+"move": "Iron Head",
+"move_id": 442,
+"set": "xy"
+},
+{
+"species": "Spheal",
+"hack_id": 363,
+"move": "Iron Tail",
+"move_id": 231,
+"set": "xy"
+},
+{
+"species": "Relicanth",
+"hack_id": 369,
+"move": "Bounce",
+"move_id": 340,
+"set": "xy"
+},
+{
+"species": "Relicanth",
+"hack_id": 369,
+"move": "Earth Power",
+"move_id": 414,
+"set": "xy"
+},
+{
+"species": "Relicanth",
+"hack_id": 369,
+"move": "Icy Wind",
+"move_id": 196,
+"set": "xy"
+},
+{
+"species": "Relicanth",
+"hack_id": 369,
+"move": "Stealth Rock",
+"move_id": 446,
+"set": "xy"
+},
+{
+"species": "Luvdisc",
+"hack_id": 370,
+"move": "Bounce",
+"move_id": 340,
+"set": "xy"
+},
+{
+"species": "Luvdisc",
+"hack_id": 370,
+"move": "Helping Hand",
+"move_id": 270,
+"set": "xy"
+},
+{
+"species": "Luvdisc",
+"hack_id": 370,
+"move": "Icy Wind",
+"move_id": 196,
+"set": "xy"
+},
+{
+"species": "Luvdisc",
+"hack_id": 370,
+"move": "Natural Gift",
+"move_id": 363,
+"set": "xy"
+},
+{
+"species": "Luvdisc",
+"hack_id": 370,
+"move": "Whirlpool",
+"move_id": 250,
+"set": "xy"
+},
+{
+"species": "Budew",
+"hack_id": 406,
+"move": "Captivate",
+"move_id": 445,
+"set": "xy"
+},
+{
+"species": "Budew",
+"hack_id": 406,
+"move": "Uproar",
+"move_id": 253,
+"set": "xy"
+},
+{
+"species": "Chingling",
+"hack_id": 433,
+"move": "Follow Me",
+"move_id": 266,
+"set": "xy"
+},
+{
+"species": "Chingling",
+"hack_id": 433,
+"move": "Gravity",
+"move_id": 356,
+"set": "xy"
+},
+{
+"species": "Chingling",
+"hack_id": 433,
+"move": "Heal Bell",
+"move_id": 215,
+"set": "xy"
+},
+{
+"species": "Chingling",
+"hack_id": 433,
+"move": "Helping Hand",
+"move_id": 270,
+"set": "xy"
+},
+{
+"species": "Chingling",
+"hack_id": 433,
+"move": "Icy Wind",
+"move_id": 196,
+"set": "xy"
+},
+{
+"species": "Chingling",
+"hack_id": 433,
+"move": "Knock Off",
+"move_id": 282,
+"set": "xy"
+},
+{
+"species": "Chingling",
+"hack_id": 433,
+"move": "Magic Coat",
+"move_id": 277,
+"set": "xy"
+},
+{
+"species": "Chingling",
+"hack_id": 433,
+"move": "Recycle",
+"move_id": 278,
+"set": "xy"
+},
+{
+"species": "Chingling",
+"hack_id": 433,
+"move": "Signal Beam",
+"move_id": 324,
+"set": "xy"
+},
+{
+"species": "Chingling",
+"hack_id": 433,
+"move": "Trick",
+"move_id": 271,
+"set": "xy"
+},
+{
+"species": "Bonsly",
+"hack_id": 438,
+"move": "Foul Play",
+"move_id": 492,
+"set": "xy"
+},
+{
+"species": "Bonsly",
+"hack_id": 438,
+"move": "Helping Hand",
+"move_id": 270,
+"set": "xy"
+},
+{
+"species": "Mime Jr.",
+"hack_id": 439,
+"move": "Ally Switch",
+"move_id": 502,
+"set": "xy"
+},
+{
+"species": "Mime Jr.",
+"hack_id": 439,
+"move": "Draining Kiss",
+"move_id": 577,
+"set": "xy"
+},
+{
+"species": "Mime Jr.",
+"hack_id": 439,
+"move": "Heal Block",
+"move_id": 377,
+"set": "xy"
+},
+{
+"species": "Mime Jr.",
+"hack_id": 439,
+"move": "Magic Coat",
+"move_id": 277,
+"set": "xy"
+},
+{
+"species": "Mime Jr.",
+"hack_id": 439,
+"move": "Signal Beam",
+"move_id": 324,
+"set": "xy"
+},
+{
+"species": "Mime Jr.",
+"hack_id": 439,
+"move": "Wonder Room",
+"move_id": 472,
+"set": "xy"
+},
+{
+"species": "Happiny",
+"hack_id": 440,
+"move": "Fire Punch",
+"move_id": 7,
+"set": "xy"
+},
+{
+"species": "Happiny",
+"hack_id": 440,
+"move": "Focus Punch",
+"move_id": 264,
+"set": "xy"
+},
+{
+"species": "Happiny",
+"hack_id": 440,
+"move": "Ice Punch",
+"move_id": 8,
+"set": "xy"
+},
+{
+"species": "Happiny",
+"hack_id": 440,
+"move": "Stealth Rock",
+"move_id": 446,
+"set": "xy"
+},
+{
+"species": "Happiny",
+"hack_id": 440,
+"move": "Thunder Punch",
+"move_id": 9,
+"set": "xy"
+},
+{
+"species": "Munchlax",
+"hack_id": 446,
+"move": "Fire Punch",
+"move_id": 7,
+"set": "xy"
+},
+{
+"species": "Munchlax",
+"hack_id": 446,
+"move": "Gunk Shot",
+"move_id": 441,
+"set": "xy"
+},
+{
+"species": "Munchlax",
+"hack_id": 446,
+"move": "Ice Punch",
+"move_id": 8,
+"set": "xy"
+},
+{
+"species": "Munchlax",
+"hack_id": 446,
+"move": "Iron Head",
+"move_id": 442,
+"set": "xy"
+},
+{
+"species": "Munchlax",
+"hack_id": 446,
+"move": "Outrage",
+"move_id": 200,
+"set": "xy"
+},
+{
+"species": "Munchlax",
+"hack_id": 446,
+"move": "Seed Bomb",
+"move_id": 402,
+"set": "xy"
+},
+{
+"species": "Munchlax",
+"hack_id": 446,
+"move": "Thunder Punch",
+"move_id": 9,
+"set": "xy"
+},
+{
+"species": "Mantyke",
+"hack_id": 458,
+"move": "Air Cutter",
+"move_id": 314,
+"set": "xy"
+},
+{
+"species": "Mantyke",
+"hack_id": 458,
+"move": "Brine",
+"move_id": 362,
+"set": "xy"
+},
+{
+"species": "Mantyke",
+"hack_id": 458,
+"move": "Defog",
+"move_id": 432,
+"set": "xy"
+},
+{
+"species": "Mantyke",
+"hack_id": 458,
+"move": "Helping Hand",
+"move_id": 270,
+"set": "xy"
+},
+{
+"species": "Mantyke",
+"hack_id": 458,
+"move": "Whirlwind",
+"move_id": 18,
+"set": "xy"
+}
+],
+"skipped_moves": {},
+"egg_already_levelup": 52
+}

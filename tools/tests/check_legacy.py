@@ -70,7 +70,10 @@ def check(ctl, built, rep):
 
 def main():
     out = ROOT / "build"
-    built = bytearray((out / "seaglass_cm.gba").read_bytes())
+    # the compat tier (2026-11-29, tools/tests/check_compat.py) stacks on Legacy: its bytes are put back to the
+    # CM_NO_COMPAT control's values so this check sees the Legacy release's species records
+    built = legacy.compat_off_view(bytearray((out / "seaglass_cm.gba").read_bytes())) if legacy.CONTROL_COMPAT.exists() \
+        else bytearray((out / "seaglass_cm.gba").read_bytes())
     ctl = bytes(legacy.CONTROL.read_bytes())
     rep = json.loads((out / "legacy_report.json").read_text())
     bad = check(ctl, built, rep)

@@ -1592,6 +1592,15 @@ def main():
         import movepatch, legacy
         _lg = legacy.apply(data, movepatch, MOVE_TABLE, {k: v for k, v in MOVE_GEOM.items() if k != "alloc"}, splice)
         (BUILD / "legacy_report.json").write_text(json.dumps(_lg, indent=1))
+        # Legacy TM / tutor compatibility + egg moves (2026-11-29): legacy.compat_apply (tools/exp_compat.py), after Legacy;
+        # CM_NO_COMPAT=1 builds the control (seaglass_cm_nocompat.gba = the Legacy release; the shipped BPS is left alone).
+        if os.environ.get("CM_NO_COMPAT") == "1":
+            out_rom = BUILD / "seaglass_cm_nocompat.gba"
+        else:
+            _cp = legacy.compat_apply(data, splice)
+            (BUILD / "compat_report.json").write_text(json.dumps(_cp, indent=1))
+            print("Legacy compat: %(teach_set)d teachable adds (%(teach_untaught)d rows untaught), %(egg_add)d egg moves "
+                  "(%(egg_capped)d capped), %(pointers)d pointers, %(block_used)d B" % _cp)
         print("Legacy: %(moves)d moves, %(stats)d stats, %(abilities)d abilities, %(evo_lower)d+%(evo_add)d evolutions, "
               "%(learn_species)d learnsets (+%(learn_shared)d forms), %(block_used)d B in the block, cap %(cap)d" % _lg
               + ", %d adds capped" % len(_lg["learn_capped"]))
