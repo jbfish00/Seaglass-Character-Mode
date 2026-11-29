@@ -1579,6 +1579,22 @@ def main():
         import bpatch
         _bc = bpatch.apply(data, bpatch.load(ROOT / "tools/character_mode/behaviour_cards.json"))
         print(f"behaviour cards: {sum(_bc.values())} edits, {len(_bc)} cards")
+    # Pokemon Legacy balance pass (2026-11-28): tools/legacy.py (rows tools/character_mode/legacy_changes.json, tables via
+    # tools/legacypatch.py). Last writer: its move rows stack on the best-version values, its stats / abilities / evolutions /
+    # learnsets assert every value they replace, new lists are spliced into legacy.LEGACY_BLOCK (0xFF checked).
+    # CM_NO_LEGACY=1 builds the control (seaglass_cm_nolegacy.gba = the previous release; the shipped BPS is left alone);
+    # CM_NO_BEHAVIOUR=1 skips it too, so the _nobeh control stays the cards-off view of the previous release (as RR).
+    if os.environ.get("CM_NO_LEGACY") == "1" or os.environ.get("CM_NO_MOVEBEST") == "1" or os.environ.get("CM_NO_BEHAVIOUR") == "1":
+        if os.environ.get("CM_NO_LEGACY") == "1":
+            out_rom = BUILD / "seaglass_cm_nolegacy.gba"
+    else:
+        sys.path.insert(0, str(HERE))
+        import movepatch, legacy
+        _lg = legacy.apply(data, movepatch, MOVE_TABLE, {k: v for k, v in MOVE_GEOM.items() if k != "alloc"}, splice)
+        (BUILD / "legacy_report.json").write_text(json.dumps(_lg, indent=1))
+        print("Legacy: %(moves)d moves, %(stats)d stats, %(abilities)d abilities, %(evo_lower)d+%(evo_add)d evolutions, "
+              "%(learn_species)d learnsets (+%(learn_shared)d forms), %(block_used)d B in the block, cap %(cap)d" % _lg
+              + ", %d adds capped" % len(_lg["learn_capped"]))
     out_rom.write_bytes(data)
     print(f"wrote {out_rom} sha1={hashlib.sha1(data).hexdigest()}")
     if out_rom.name == "seaglass_cm.gba":         # a control build never replaces the shipped BPS

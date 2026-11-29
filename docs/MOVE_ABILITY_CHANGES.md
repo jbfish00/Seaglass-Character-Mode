@@ -1,6 +1,6 @@
 # Seaglass: move, ability and stat changes
 
-> **Generated 2026-11-26** from the repo manifests by `make_change_docs.py`. Sections 1-3 are in the shipped release; section 4 (Planned) is **not in any release**.
+> **Generated 2026-11-27** from the repo manifests by `make_change_docs.py`. Sections 1-4 are in the shipped release (section 4 = the Pokémon Legacy balance pass, Seaglass-Character-Mode, build 4b11b576).
 >
 > Status: round 2 pushed (4f69a52, build eb005645).
 
@@ -505,11 +505,11 @@ Every move the hack changed is raised to the best value any generation gave it (
 
 **Not done yet in this engine:** round 3: Disable 4-7, Taunt 3-5, Encore 4-8, Flail / Reversal Gen IV bands, Explosion / Self-Destruct Defense halving, Moonlight / Morning Sun / Synthesis Gen II, Thrash, Swallow, Arena Trap / Magnet Pull / Shadow Tag (Gen III), Anger Point, Magic Guard, Moody, Battle Bond, Snow -> Hail outside Snow Warning, Dauntless / Intrepid (Seaglass, Lazarus), Protect 5th+ use (Spirits, Dreamstone). (EXPANSION_BINARIES.md bottom)
 
-## 4. Planned (NOT in any release)
+## 4. Pokémon Legacy balance pass (in the release)
 
-Everything below is the Pokémon Legacy balance pass (`game_plans/legacy_balance_2026-11-26/`): decisions are closed and the manifests are built, but it is not applied in this repo; nothing here ships until the apply step runs.
+Everything below is the Pokémon Legacy balance pass (`game_plans/legacy_balance_2026-11-26/`), applied on top of the best-version values above (Seaglass-Character-Mode, build 4b11b576). Rows the engine could not hold are listed as left out.
 
-### Planned: Pokémon Legacy move values (153 moves)
+### Pokémon Legacy move values (153 moves)
 
 `from` is the value in the release plus the best-version tier above; Legacy values below the hack's are not applied.
 
@@ -669,7 +669,7 @@ Everything below is the Pokémon Legacy balance pass (`game_plans/legacy_balance
 | Dazzling Gleam |  | 12 → 15 |  |  |  |
 | Infestation | 20 → 30 |  |  |  |  |
 
-**Planned move effects (18; candidates, the apply step checks each hack's current effect first):**
+**Move effects NOT applied (18; Legacy candidates left for a later tier):**
 
 - Vise Grip: stat:Attack-1 20% (emerald L.)
 - Razor Wind: one turn + 100% trapping (bind-style), keep power/crit/targeting (user note)
@@ -692,7 +692,7 @@ Everything below is the Pokémon Legacy balance pass (`game_plans/legacy_balance
 
 **Skipped (2):** Night Shade (power 1 is a placeholder (fixed/variable damage); Legacy yellow power 60 not applied); Beat Up (power 1 is a placeholder (fixed/variable damage); Legacy crystal power 20 not applied)
 
-### Planned: base stat changes (150 species)
+### base stat changes (150 species)
 
 Species Legacy changed get Legacy's per-stat delta on the hack's own line; a hack-customised line keeps the higher of each stat (user ruling 2026-11-26).
 
@@ -855,7 +855,7 @@ Species Legacy changed get Legacy's per-stat delta on the hack's own line; a hac
 
 Not built yet: 92 Mega / form stat rows.
 
-### Planned: species ability changes (128 slots)
+### species ability changes (123 slots)
 
 <details><summary>Show the ability table</summary>
 
@@ -871,8 +871,6 @@ Not built yet: 92 Mega / form stat rows.
 | Beedrill | 3 | Sniper → Technician |
 | Spearow | 3 | Sniper → Anger Point |
 | Fearow | 3 | Sniper → Anger Point |
-| Sandshrew | 1 | Sand Veil → Sand Rush |
-| Sandslash | 1 | Sand Veil → Sand Rush |
 | Vulpix | 2 | (none) → Drought |
 | Vulpix | 3 | Drought → Solar Power |
 | Ninetales | 2 | (none) → Drought |
@@ -945,8 +943,6 @@ Not built yet: 92 Mega / form stat rows.
 | Ho-Oh | 3 | Regenerator → Pressure |
 | Beautifly | 3 | Rivalry → Defiant |
 | Shiftry | 3 | Pickpocket → Infiltrator |
-| Wingull | 3 | Rain Dish → Hydration |
-| Pelipper | 3 | Rain Dish → Drizzle |
 | Whismur | 2 | (none) → Rattled |
 | Whismur | 3 | Rattled → Anticipation |
 | Loudred | 2 | (none) → Scrappy |
@@ -959,7 +955,6 @@ Not built yet: 92 Mega / form stat rows.
 | Wailord | 2 | Oblivious → Rain Dish |
 | Camerupt | 1 | Magma Armor → Flame Body |
 | Camerupt | 3 | Anger Point → Sheer Force |
-| Torkoal | 3 | Shell Armor → Drought |
 | Cacnea | 2 | (none) → Rough Skin |
 | Cacturne | 2 | (none) → Rough Skin |
 | Zangoose | 3 | Toxic Boost → Hyper Cutter |
@@ -994,7 +989,7 @@ Not built yet: 92 Mega / form stat rows.
 
 73 slots where the hack already holds something other than Legacy's old ability keep the hack's (user ruling).
 
-### Planned: learnset changes (2428 moves added, 2475 moves learned earlier)
+### learnset changes (2248 moves added, 2475 moves learned earlier)
 
 <details><summary>Show the learnset changes</summary>
 
@@ -1002,10 +997,10 @@ Not built yet: 92 Mega / form stat rows.
 |---|---|---|
 | Bulbasaur | Acid L13, Sludge L25, Body Slam L34, Energy Ball L40, Sludge Bomb L43, Solar Beam L56 | Sleep Powder L13→L11, Poison Powder L13→L11, Sweet Scent L21→L16, Seed Bomb L37→L30 |
 | Ivysaur | Acid L10, Sludge L25, Seed Bomb L30, Body Slam L34, Energy Ball L40, Sludge Bomb L43 | Sleep Powder L13→L11, Poison Powder L13→L11, Sweet Scent L23→L16, Growth L28→L27 |
-| Venusaur | Acid L10, Sludge L25, Seed Bomb L30, Body Slam L34, Energy Ball L40, Sludge Bomb L43, Frenzy Plant L55 | Sleep Powder L13→L11, Poison Powder L13→L11, Sweet Scent L23→L16, Growth L28→L27, Worry Seed L39→L36, Synthesis L45→L39, Solarbeam L53→L46 |
+| Venusaur | Acid L10, Sludge L25, Seed Bomb L30, Body Slam L34, Energy Ball L40, Sludge Bomb L43 | Sleep Powder L13→L11, Poison Powder L13→L11, Sweet Scent L23→L16, Growth L28→L27, Worry Seed L39→L36, Synthesis L45→L39, Solarbeam L53→L46 |
 | Charmander | Leer L13, Rage L13, Fire Punch L19, Flame Wheel L19, Bite L23, Dragon Claw L38, Body Slam L42, Slam L50, Fire Blast L52 | Fire Spin L43→L15, Fire Fang L25→L22, Slash L34→L29 |
 | Charmeleon | Leer L13, Rage L13, Fire Punch L19, Flame Wheel L19, Bite L23, Dragon Claw L38, Body Slam L42, Slam L48, Fire Blast L52 | Fire Spin L50→L15, Fire Fang L28→L22, Slash L39→L29, Flamethrower L43→L31, Inferno L54→L49 |
-| Charizard | Tailwind L1, Rage L13, Fire Punch L19, Flame Wheel L19, Bite L23, Body Slam L42, Slam L48, Outrage L48, Fire Blast L52, Blast Burn L55 | Fire Spin L56→L15, Fire Fang L28→L22, Slash L41→L29, Flamethrower L47→L31, Inferno L62→L49 |
+| Charizard | Tailwind L1, Rage L13, Fire Punch L19, Flame Wheel L19, Bite L23, Body Slam L42, Slam L48 | Fire Spin L56→L15, Fire Fang L28→L22, Slash L41→L29, Flamethrower L47→L31, Inferno L62→L49 |
 | Squirtle | Bubblebeam L21, Soak L26, Body Slam L27, Waterfall L33, Ice Beam L45 | Bubble L13→L5, Withdraw L10→L9, Bite L16→L15, Rapid Spin L19→L17, Protect L22→L20, Water Pulse L25→L22, Skull Bash L31→L30, Iron Defense L34→L33 |
 | Wartortle | Bubblebeam L21, Soak L26, Body Slam L27, Waterfall L33, Ice Beam L45 | Withdraw L10→L9, Bubble L13→L12, Bite L17→L15, Rapid Spin L21→L17, Protect L25→L20, Water Pulse L29→L22, Skull Bash L37→L30, Rain Dance L45→L33, Iron Defense L41→L33, Hydro Pump L49→L47 |
 | Blastoise | Dragon Pulse L1, Bubblebeam L21, Soak L26, Body Slam L27, Waterfall L33, Ice Beam L45, Hydro Cannon L55 | Bubble L13→L12, Bite L17→L15, Rapid Spin L21→L17, Protect L25→L20, Water Pulse L29→L22, Skull Bash L40→L30, Rain Dance L54→L33, Iron Defense L47→L33, Hydro Pump L60→L47 |
@@ -1021,7 +1016,7 @@ Not built yet: 92 Mega / form stat rows.
 | Spearow | Swift L18, Take Down L21, Sharpen L26, Whirlwind L28, Drill Run L36, Brave Bird L43, Thrash L47 | Focus Energy L29→L7, Fury Attack L11→L10, Drill Peck L36→L24 |
 | Fearow | Swift L18, Take Down L21, Sharpen L26, Whirlwind L28, Agility L40, Brave Bird L43, Thrash L47 | Focus Energy L32→L1, Fury Attack L11→L10, Drill Peck L41→L24 |
 | Ekans | Poison Fang L18, Substitute L22, Sludge L27, Crunch L28, Poison Jab L33, Sludge Bomb L36, Foul Play L48 | Bite L9→L6, Glare L12→L10, Acid L20→L13, Screech L17→L15, Gastro Acid L36→L20, Haze L41→L22, Acid Spray L28→L24, Mud Bomb L33→L30, Coil L44→L42, Gunk Shot L49→L45 |
-| Arbok | Poison Fang L18, Substitute L22, Sludge L27, Poison Jab L33, Sludge Bomb L36, Foul Play L48 | Glare L12→L10, Acid L20→L13, Screech L17→L15, Gastro Acid L44→L20, Haze L51→L22, Acid Spray L32→L24, Stockpile L27→L26, Swallow L27→L26, Spit Up L27→L26, Mud Bomb L39→L30, Belch L48→L39, Coil L56→L42, Gunk Shot L63→L45 |
+| Arbok | Poison Fang L18, Substitute L22, Sludge L27, Poison Jab L33, Sludge Bomb L36 | Glare L12→L10, Acid L20→L13, Screech L17→L15, Gastro Acid L44→L20, Haze L51→L22, Acid Spray L32→L24, Stockpile L27→L26, Swallow L27→L26, Spit Up L27→L26, Mud Bomb L39→L30, Belch L48→L39, Coil L56→L42, Gunk Shot L63→L45 |
 | Pikachu | Headbutt L18, Thunderpunch L20, Iron Tail L44, Volt Tackle L50 | Growl L5→L4, Quick Attack L10→L6, Thunder Wave L18→L10, Spark L26→L13, Double Team L23→L16, Discharge L34→L27, Agility L45→L30, Light Screen L53→L40, Thunder L58→L48 |
 | Raichu | Growl L1, Thunder Wave L1, Nasty Plot L1, Spark L13, Double Team L15, Headbutt L18, Thunderpunch L20, Slam L20, Electro Ball L21, Nuzzle L23, Discharge L27, Agility L30, Feint L33, Light Screen L40, Thunder L41, Iron Tail L44, Volt Tackle L53 |  |
 | Sandshrew | Mud-Slap L9, Metal Claw L16, Cut L28, Drill Run L30, Sandstorm L32, X-Scissor L38, Spike Cannon L46 | Fury Swipes L20→L1, Sand Attack L3→L1, Poison Sting L5→L3, Sand Tomb L23→L5, Magnitude L14→L12, Dig L30→L14, Earthquake L46→L33 |
@@ -1050,9 +1045,9 @@ Not built yet: 92 Mega / form stat rows.
 | Diglett | Rototiller L1, Pursuit L12, Rock Tomb L18, Rock Slide L33, Screech L35, Sandstorm L35, Night Slash L43 | Growl L4→L3, Astonish L7→L5, Mud-Slap L10→L7, Magnitude L14→L10, Bulldoze L18→L15, Slash L35→L21, Dig L31→L24 |
 | Dugtrio | Pursuit L12, Rock Tomb L18, Rock Slide L33, Screech L35, Sandstorm L35 | Astonish L7→L5, Mud-Slap L10→L7, Magnitude L14→L10, Bulldoze L18→L15, Slash L41→L21, Dig L35→L24, Earthquake L47→L39, Fissure L53→L48 |
 | Meowth | Swift L20, Take Down L28, Power Gem L32, Snatch L36, Double-Edge L38, Swagger L40, Knock Off L43, Hyper Beam L45, Trump Card L48 | Bite L6→L1, Fake Out L9→L7, Fury Swipes L14→L8, Pay Day L30→L12, Captivate L46→L15, Feint Attack L22→L17, Taunt L25→L22, Slash L33→L24, Assurance L41→L26, Feint L50→L29, Night Slash L49→L34 |
-| Persian | Pay Day L12, Swift L20, Take Down L28, Snatch L36, Double-Edge L38, Swagger L40, Knock Off L43, Trump Card L48, Hyper Beam L50 | Fury Swipes L14→L8, Captivate L56→L15, Feint Attack L22→L17, Taunt L25→L22, Assurance L49→L26, Feint L65→L29, Night Slash L61→L34 |
+| Persian | Pay Day L12, Swift L20, Take Down L28, Snatch L36, Double-Edge L38, Swagger L40, Knock Off L43, Trump Card L48 | Fury Swipes L14→L8, Captivate L56→L15, Feint Attack L22→L17, Taunt L25→L22, Assurance L49→L26, Feint L65→L29, Night Slash L61→L34 |
 | Psyduck | Bubblebeam L17, Signal Beam L29, Scald L34, Psychic L37, Power Gem L42 | Tail Whip L4→L1, Water Gun L7→L4, Confusion L10→L7, Disable L19→L10, Fury Swipes L13→L10, Water Pulse L16→L13, Screech L22→L18, Zen Headbutt L25→L21, Aqua Tail L28→L24, Psych Up L34→L26, Amnesia L37→L29 |
-| Golduck | Bubblebeam L17, Signal Beam L29, Calm Mind L31, Scald L34, Power Gem L42 | Amnesia L37→L1, Confusion L10→L7, Fury Swipes L13→L10, Water Pulse L16→L13, Screech L22→L18, Zen Headbutt L25→L21, Aqua Tail L28→L24, Psych Up L34→L26, Psychic L49→L37, Hydro Pump L45→L43 |
+| Golduck | Bubblebeam L17, Signal Beam L29, Calm Mind L31, Scald L34 | Amnesia L37→L1, Confusion L10→L7, Fury Swipes L13→L10, Water Pulse L16→L13, Screech L22→L18, Zen Headbutt L25→L21, Aqua Tail L28→L24, Psych Up L34→L26, Psychic L49→L37, Hydro Pump L45→L43 |
 | Mankey | Low Sweep L16, Submission L24, Work Up L26, Mega Punch L30 | Seismic Toss L15→L11, Assurance L26→L14, Screech L40→L19, Final Gambit L50→L48 |
 | Primeape | Shadow Punch L1, Low Sweep L16, Covet L21, Submission L24, Work Up L26, Mega Punch L30 | Seismic Toss L15→L11, Assurance L26→L14, Screech L44→L19, Outrage L53→L52 |
 | Growlithe | Growl L1, Snarl L24, Extreme Speed L49 | Ember L6→L1, Leer L8→L6, Odor Sleuth L10→L8, Helping Hand L12→L10, Flame Wheel L17→L13, Take Down L23→L16, Retaliate L32→L31 |
@@ -1079,11 +1074,11 @@ Not built yet: 92 Mega / form stat rows.
 | Magneton | Swift L24, Reflect L27, Thunderbolt L33, Thunder L50, Refresh L57 | Spark L19→L17, Screech L39→L19, Electro Ball L29→L22, Magnet Rise L53→L28, Discharge L43→L37, Gyro Ball L59→L45 |
 | Farfetch'd | Sharpen L9, Wing Attack L18, Baton Pass L28, Drill Peck L31, Body Slam L43 | Knock Off L13→L10, False Swipe L19→L15, Air Cutter L24→L17, Swords Dance L26→L22, Night Slash L33→L25, Acrobatics L37→L31, Feint L43→L33, Air Slash L49→L41 |
 | Doduo | Double Kick L11, Low Kick L23, Bounce L24, Acupressure L27, Agility L33, Tri Attack L39, Double-Edge L50, Mega Kick L52 | Uproar L29→L1, Drill Peck L43→L34, Endeavor L47→L37 |
-| Dodrio | Double Kick L11, Low Kick L23, Bounce L24, Acupressure L27, Agility L33, Double-Edge L50, Mega Kick L52 | Uproar L29→L1, Blaze Kick L34→L1, Thrash L56→L1, Drill Peck L47→L34, Endeavor L52→L37, Jump Kick L43→L40 |
+| Dodrio | Double Kick L11, Low Kick L23, Bounce L24, Acupressure L27, Agility L33, Double-Edge L50 | Uproar L29→L1, Blaze Kick L34→L1, Thrash L56→L1, Drill Peck L47→L34, Endeavor L52→L37, Jump Kick L43→L40 |
 | Seel | Whirlpool L1, Powder Snow L1, Water Gun L5, Bubblebeam L25, Work Up L27, Avalanche L44, Blizzard L50 | Growl L3→L1, Water Sport L7→L3, Aqua Jet L31→L7, Icy Wind L11→L10, Encore L13→L12, Aqua Ring L23→L15, Aurora Beam L27→L16, Brine L33→L20, Take Down L37→L24, Dive L41→L30, Ice Beam L47→L32, Safeguard L51→L38, Aqua Tail L43→L41, Hail L53→L46 |
-| Dewgong | Water Gun L1, Powder Snow L1, Drill Run L1, Whirlpool L1, Water Sport L1, Bubblebeam L25, Work Up L27, Avalanche L44, Blizzard L50 | Aqua Jet L31→L7, Encore L13→L12, Aqua Ring L23→L15, Brine L33→L20, Aurora Beam L27→L22, Take Down L39→L24, Dive L45→L30, Ice Beam L55→L32, Safeguard L61→L38, Aqua Tail L49→L41, Hail L65→L46 |
+| Dewgong | Water Gun L1, Powder Snow L1, Drill Run L1, Whirlpool L1, Water Sport L1, Bubblebeam L25 | Aqua Jet L31→L7, Encore L13→L12, Aqua Ring L23→L15, Brine L33→L20, Aurora Beam L27→L22, Take Down L39→L24, Dive L45→L30, Ice Beam L55→L32, Safeguard L61→L38, Aqua Tail L49→L41, Hail L65→L46 |
 | Grimer | Acid L16, Fling L17, Sludge Wave L22, Toxic L24, Mud Shot L26, Payback L27, Poison Jab L30, Body Slam L37, Pain Split L38, Punishment L45 | Mud-Slap L7→L6, Disable L12→L8, Sludge L15→L11, Minimize L21→L12, Mud Bomb L18→L14, Screech L37→L19, Acid Armor L43→L24, Belch L46→L35 |
-| Muk | Ice Punch L1, Thunder Punch L1, Acid L16, Fling L17, Sludge Wave L22, Toxic L24, Mud Shot L26, Payback L27, Poison Jab L30, Body Slam L37, Pain Split L38, Punishment L45, Hammer Arm L52 | Disable L12→L1, Fire Punch L32→L1, Sludge L15→L11, Minimize L21→L12, Mud Bomb L18→L14, Screech L37→L19, Acid Armor L46→L24, Belch L52→L35, Memento L57→L48 |
+| Muk | Ice Punch L1, Thunder Punch L1, Acid L16, Fling L17, Sludge Wave L22, Toxic L24, Mud Shot L26, Payback L27, Poison Jab L30 | Disable L12→L1, Fire Punch L32→L1, Sludge L15→L11, Minimize L21→L12, Mud Bomb L18→L14, Screech L37→L19, Acid Armor L46→L24, Belch L52→L35, Memento L57→L48 |
 | Shellder | Bubble Beam L22, Blizzard L50, Explosion L55 | Withdraw L4→L1, Supersonic L8→L4, Whirlpool L40→L7, Aurora Beam L37→L12, Protect L16→L14, Leer L20→L17, Ice Shard L28→L17, Clamp L25→L22, Razor Shell L32→L31, Iron Defense L49→L33, Ice Beam L52→L35, Brine L44→L35, Hydro Pump L61→L44, Shell Smash L56→L47 |
 | Cloyster | Tackle L1, Clamp L1, Whirlpool L1, Water Gun L10, Leer L17, Ice Shard L17, Bubble Beam L22, Icicle Spear L26, Razor Shell L31, Iron Defense L33, Brine L35, Ice Beam L37, Blizzard L50 |  |
 | Gastly | Smog L4, Psywave L15, Clear Smog L18, Poison Gas L23 | Payback L26→L23, Hex L43→L28 |
@@ -1091,17 +1086,17 @@ Not built yet: 92 Mega / form stat rows.
 | Gengar | Smog L1, Psywave L1, Clear Smog L18 | Payback L28→L23, Hex L55→L28, Dream Eater L39→L35, Destiny Bond L50→L48, Nightmare L61→L51 |
 | Onix | Bulldoze L18, Earthquake L40 | Rock Throw L7→L4, Rage L13→L6, Slam L28→L13, Stealth Rock L16→L15, Dig L43→L18, Sandstorm L52→L29, Rock Slide L34→L30, Screech L31→L30, Stone Edge L46→L43, Double-Edge L49→L46 |
 | Drowzee | Dream Eater L24, Payback L27, Swagger L30, Skill Swap L35, Zen Headbutt L38, Foul Play L42 | Disable L5→L4, Confusion L9→L6, Headbutt L13→L9, Poison Gas L17→L11, Meditate L21→L14, Psybeam L23→L17, Psych Up L33→L20, Psychic L49→L33, Future Sight L61→L46, Nasty Plot L53→L49 |
-| Hypno | Dream Eater L24, Payback L27, Swagger L30, Skill Swap L35, Zen Headbutt L38, Foul Play L42 | Headbutt L13→L9, Poison Gas L17→L11, Meditate L21→L14, Psybeam L23→L17, Psych Up L33→L20, Psychic L49→L32 |
+| Hypno | Dream Eater L24, Payback L27, Swagger L30 | Headbutt L13→L9, Poison Gas L17→L11, Meditate L21→L14, Psybeam L23→L17, Psych Up L33→L20, Psychic L49→L32 |
 | Krabby | Razor Shell L25, Hone Claws L28, Cut L29, X-Scissor L31, Swords Dance L46 | Harden L11→L1, Leer L9→L7, Bubble Beam L15→L11, Mud Shot L19→L14, Metal Claw L21→L17, Brine L39→L20, Stomp L25→L23, Crabhammer L41→L34 |
 | Kingler | Hammer Arm L1, Razor Shell L25, Cut L28, Hone Claws L28, X-Scissor L31, Swords Dance L46 | Harden L11→L1, Bubble Beam L15→L11, Mud Shot L19→L14, Metal Claw L21→L17, Brine L51→L20, Stomp L25→L23, Crabhammer L56→L27, Flail L63→L49 |
 | Voltorb | Rapid Spin L1, Thunder Wave L14, Thundershock L19, Electric Terrain L21, Thunderbolt L35, Thunder L40, Signal Beam L40, Rain Dance L42, Nasty Plot L54 | Eerie Impulse L6→L4, Swift L20→L17, Discharge L37→L35 |
-| Electrode | Volt Tackle L1, Weather Ball L1, Rapid Spin L1, Thunder Wave L14, Thundershock L19, Electric Terrain L21, Thunderbolt L35, Thunder L40, Signal Beam L40, Rain Dance L42, Nasty Plot L54, Refresh L59 | Spark L9→L1, Swift L20→L17, Discharge L41→L35, Explosion L47→L44, Mirror Coat L58→L49 |
+| Electrode | Volt Tackle L1, Weather Ball L1, Rapid Spin L1, Thunder Wave L14, Thundershock L19, Electric Terrain L21, Thunderbolt L35, Thunder L40, Signal Beam L40 | Spark L9→L1, Swift L20→L17, Discharge L41→L35, Explosion L47→L44, Mirror Coat L58→L49 |
 | Exeggcute | Mega Drain L19, Psybeam L28, Grassy Terrain L39, Egg Bomb L40, Soft-Boiled L45 | Reflect L7→L5, Leech Seed L11→L9, Poisonpowder L15→L10, Confusion L19→L13, Natural Gift L37→L30, Solarbeam L43→L42, Bestow L50→L42, Psychic L47→L45 |
 | Exeggutor | Stomp L13, Mega Drain L20, Psybeam L28, Growth L30, Grassy Terrain L39, Egg Bomb L40, Soft-Boiled L45 | Reflect L7→L1, Giga Drain L28→L1, Leech Seed L11→L9, Poisonpowder L15→L10, Solarbeam L43→L42, Psychic L47→L45 |
 | Cubone | Tackle L1, Earthquake L47, Belly Drum L51, Iron Head L53 | Leer L13→L5, Focus Energy L17→L13, False Swipe L27→L15, Rage L23→L17, Fling L33→L27, Bone Rush L43→L33, Endeavor L41→L37, Double-Edge L51→L41, Retaliate L47→L43 |
 | Marowak | Tackle L1, Head Smash L1, Earthquake L46, Belly Drum L51, Iron Head L53 | Leer L13→L5, Focus Energy L17→L13, False Swipe L27→L15, Rage L23→L17, Fling L33→L27, Bone Rush L43→L33, Endeavor L41→L37, Double-Edge L51→L41, Retaliate L47→L43 |
-| Hitmonlee | Helping Hand L1, Fake Out L1, Feint L10, Mind Reader L23, Knock Off L27, Bounce L43 | Foresight L37→L1, Focus Energy L21→L14, Wide Guard L41→L36 |
-| Hitmonchan | Helping Hand L1, Fake Out L1, Foresight L1, Power-Up Punch L7, Karate Chop L25, Dynamic Punch L36, Dizzy Punch L39, Submission L42, Shadow Punch L47 | Bullet Punch L16→L14, Feint L21→L17, Drain Punch L37→L20, Mega Punch L46→L23, Ice Punch L33→L27, Thunder Punch L33→L27, Fire Punch L33→L27, Sky Uppercut L41→L30, Detect L50→L41 |
+| Hitmonlee | Helping Hand L1, Fake Out L1, Feint L10, Mind Reader L23, Knock Off L27 | Foresight L37→L1, Focus Energy L21→L14, Wide Guard L41→L36 |
+| Hitmonchan | Helping Hand L1, Fake Out L1, Foresight L1 | Bullet Punch L16→L14, Feint L21→L17, Drain Punch L37→L20, Mega Punch L46→L23, Ice Punch L33→L27, Thunder Punch L33→L27, Fire Punch L33→L27, Sky Uppercut L41→L30, Detect L50→L41 |
 | Lickitung | Pound L1, Headbutt L19, Slam L21, Curse L25, Belly Drum L40 | Wrap L17→L1, Disable L25→L1, Defense Curl L9→L8, Stomp L21→L13, Rollout L33→L17, Chip Away L37→L24, Refresh L45→L29, Me First L41→L40, Screech L49→L43, Power Whip L53→L47, Wring Out L57→L52 |
 | Koffing | Rapid Spin L1, Acid L23, Venoshock L25, Amnesia L26, Payback L28, Pain Split L49 | Clear Smog L15→L10, Selfdestruct L23→L15, Sludge L18→L16, Haze L26→L22, Memento L45→L30 |
 | Weezing | Acid L23, Venoshock L25, Amnesia L26, Payback L28, Pain Split L49 | Clear Smog L15→L10, Sludge L18→L16, Self-Destruct L23→L20, Haze L26→L22, Memento L57→L30, Explosion L40→L39, Destiny Bond L46→L43, Belch L51→L47 |
@@ -1126,8 +1121,8 @@ Not built yet: 92 Mega / form stat rows.
 | Lapras | Icy Wind L15, Aurora Beam L23, Waterfall L34, Surf L43, Heal Pulse L46, Blizzard L55 | Brine L37→L29, Safeguard L43→L33 |
 | Eevee | Double Kick L14, Headbutt L22, Focus Energy L30, Wish L35, Jump Kick L36 | Sand Attack L5→L4, Quick Attack L13→L6, Bite L17→L9, Charm L29→L20, Baton Pass L33→L30 |
 | Vaporeon | Bubble L1, Growl L1, Icy Wind L1, Jump Kick L1, Mist L12, Double Kick L14, Bite L17, Bubblebeam L26, Brine L29, Rest L47, Ice Beam L52 | Sand Attack L5→L4, Quick Attack L13→L6, Aqua Ring L25→L22 |
-| Jolteon | Growl L1, Magnet Rise L1, Jump Kick L1, Charge L12, Bite L17, Eerie Impulse L22, Spark L26, Charge Beam L29, Thunderbolt L36, Electric Terrain L48, Zap Cannon L52 | Sand Attack L5→L4, Quick Attack L13→L6, Double Kick L17→L14, Thunder L50→L49 |
-| Flareon | Leer L1, Growl L1, Inferno L1, Jump Kick L1, Double Kick L14, Facade L25, Flame Wheel L26, Growth L32, Will-O-Wisp L35, Flamethrower L36, Double-Edge L36, Play Rough L48, Fire Blast L52, Superpower L52 | Sand Attack L5→L4, Quick Attack L13→L6, Fire Spin L25→L12, Scary Face L29→L22, Lava Plume L37→L29 |
+| Jolteon | Growl L1, Magnet Rise L1, Jump Kick L1, Charge L12, Bite L17, Eerie Impulse L22, Spark L26, Charge Beam L29, Thunderbolt L36, Electric Terrain L48 | Sand Attack L5→L4, Quick Attack L13→L6, Double Kick L17→L14, Thunder L50→L49 |
+| Flareon | Leer L1, Growl L1, Inferno L1, Jump Kick L1, Double Kick L14, Facade L25, Flame Wheel L26, Growth L32, Will-O-Wisp L35, Flamethrower L36, Double-Edge L36 | Sand Attack L5→L4, Quick Attack L13→L6, Fire Spin L25→L12, Scary Face L29→L22, Lava Plume L37→L29 |
 | Porygon | Swift L10, Electroweb L18, Barrier L40, Psyshock L44, Hyper Beam L50 | Psybeam L7→L4, Agility L12→L7, Recover L18→L14, Magnet Rise L23→L21, Signal Beam L29→L24, Tri Attack L50→L28, Recycle L34→L28, Discharge L40→L31, Magic Coat L56→L34, Lock-On L45→L41, Zap Cannon L62→L48 |
 | Omanyte | Rock Throw L14, Clamp L14, Bubblebeam L18, Horn Attack L22, Spike Cannon L27, Iron Defense L29, Rock Slide L37, Power Gem L38, Earth Power L45, Spikes L51 | Leer L19→L1, Water Gun L10→L5, Rollout L16→L12, Mud Shot L25→L17, Protect L34→L23, Ancient Power L37→L26, Tickle L43→L35, Hydro Pump L55→L46, Shell Smash L50→L49 |
 | Omastar | Stealth Rock L1, Rock Throw L14, Clamp L14, Bubblebeam L18, Iron Defense L29, Rock Slide L37, Power Gem L38, Earth Power L45, Spikes L51 | Leer L19→L1, Water Gun L10→L1, Rollout L16→L12, Mud Shot L25→L17, Protect L34→L23, Ancient Power L37→L26, Tickle L43→L35, Hydro Pump L55→L46, Shell Smash L50→L49 |
@@ -1141,34 +1136,34 @@ Not built yet: 92 Mega / form stat rows.
 | Dratini | Tackle L1, Headbutt L18, Dragon Breath L31, Tri Attack L53 | Twister L11→L9, Dragon Rage L15→L14, Agility L25→L22, Dragon Tail L31→L27, Safeguard L45→L40, Outrage L55→L45, Dragon Dance L51→L48, Hyper Beam L61→L54 |
 | Dragonair | Tackle L1, Headbutt L18, Dragon Breath L31, Tri Attack L53 | Dragon Rage L15→L14, Agility L25→L22, Dragon Tail L33→L27, Aqua Tail L39→L35, Safeguard L53→L40, Dragon Rush L47→L44, Dragon Dance L61→L48, Outrage L67→L50, Hyper Beam L75→L61 |
 | Dragonite | Tackle L1, Heal Bell L1, Extreme Speed L1, Headbutt L18, Dragon Breath L31, Tri Attack L53 | Dragon Rage L15→L14, Agility L25→L22, Dragon Tail L33→L27, Aqua Tail L39→L35, Safeguard L53→L40, Dragon Rush L47→L44, Dragon Dance L61→L48, Outrage L67→L56, Hyper Beam L75→L61 |
-| Mew | Sky Attack L1, Superpower L1, Knock Off L1, Iron Tail L1, Icy Wind L1, Soft-Boiled L1, Stealth Rock L1, Helping Hand L1, Trick L1, Defog L1, Psywave L1, Hyper Voice L10, Confusion L15, Psybeam L25, Zen Headbutt L30 |  |
+| Mew | Sky Attack L1, Superpower L1, Knock Off L1, Iron Tail L1, Icy Wind L1, Soft-Boiled L1, Stealth Rock L1, Helping Hand L1, Trick L1, Defog L1, Psywave L1, Hyper Voice L10, Confusion L15, Psybeam L25 |  |
 | Chikorita | Leech Seed L9, Mega Drain L21, Giga Drain L26, Seed Bomb L39, Heal Pulse L42, Sunny Day L46 | Razor Leaf L6→L4, Poison Powder L9→L6, Reflect L17→L12, Magical Leaf L20→L15, Natural Gift L23→L20, Light Screen L31→L23, Body Slam L34→L30, Safeguard L39→L34 |
 | Bayleef | Leech Seed L9, Mega Drain L21, Giga Drain L26, Seed Bomb L39, Heal Pulse L42, Sunny Day L46 | Reflect L18→L12, Magical Leaf L20→L15, Natural Gift L26→L20, Light Screen L36→L23, Body Slam L40→L30, Safeguard L46→L34, Solarbeam L54→L45 |
-| Meganium | Power Whip L1, Weather Ball L1, Leech Seed L9, Mega Drain L21, Giga Drain L26, Heal Pulse L42, Sunny Day L46, Flower Shield L54 | Reflect L18→L12, Magical Leaf L20→L15, Natural Gift L26→L20, Light Screen L36→L23, Body Slam L40→L30, Safeguard L46→L34, Solarbeam L54→L45 |
+| Meganium | Power Whip L1, Weather Ball L1, Leech Seed L9, Mega Drain L21 | Reflect L18→L12, Magical Leaf L20→L15, Natural Gift L26→L20, Light Screen L36→L23, Body Slam L40→L30, Safeguard L46→L34, Solarbeam L54→L45 |
 | Cyndaquil | Work Up L25, Sunny Day L34, Endure L47, Fire Blast L50, Heat Wave L51 | Ember L10→L4, Quick Attack L13→L10, Defense Curl L22→L12, Flame Wheel L19→L16, Swift L31→L19, Flame Charge L28→L23, Lava Plume L37→L29, Flamethrower L40→L31, Rollout L49→L31, Inferno L46→L42, Double-Edge L55→L45 |
 | Quilava | Work Up L25, Sunny Day L34, Heat Wave L45, Endure L47, Fire Blast L50 | Ember L10→L1, Quick Attack L13→L10, Defense Curl L24→L12, Flame Wheel L20→L16, Swift L31→L19, Flame Charge L35→L23, Lava Plume L42→L29, Flamethrower L46→L31, Rollout L57→L31, Inferno L53→L42, Double-Edge L64→L45 |
-| Typhlosion | Thunder Punch L1, Work Up L25, Sunny Day L34, Heat Wave L45, Endure L47, Fire Blast L50 | Quick Attack L13→L10, Defense Curl L24→L12, Flame Wheel L20→L16, Swift L31→L19, Flame Charge L35→L23, Lava Plume L42→L29, Flamethrower L46→L31, Rollout L57→L31, Inferno L53→L42 |
+| Typhlosion | Thunder Punch L1, Work Up L25, Sunny Day L34, Heat Wave L45 | Quick Attack L13→L10, Defense Curl L24→L12, Flame Wheel L20→L16, Swift L31→L19, Flame Charge L35→L23, Lava Plume L42→L29, Flamethrower L46→L31, Rollout L57→L31, Inferno L53→L42 |
 | Totodile | Bubble Beam L17, Agility L25, Dive L28 | Water Gun L6→L4, Bite L13→L11, Scary Face L15→L13, Chip Away L29→L22, Aqua Tail L43→L40 |
 | Croconaw | Bubble Beam L17, Agility L25, Dive L28 | Bite L13→L11, Scary Face L15→L13, Ice Fang L21→L20, Chip Away L33→L22, Slash L39→L35, Screech L42→L37, Aqua Tail L51→L40, Hydro Pump L60→L50, Superpower L57→L51 |
 | Feraligatr | Dynamic Punch L1, Bubble Beam L17, Circle Throw L22, Dive L28, Outrage L47 | Bite L13→L11, Scary Face L15→L13, Ice Fang L21→L20, Slash L39→L35, Screech L42→L37, Aqua Tail L51→L40, Hydro Pump L60→L50, Superpower L57→L51 |
 | Sentret | Thief L9, Pursuit L16, Dig L20, Coil L22, Extremespeed L30, Double-Edge L43 | Quick Attack L7→L6, Helping Hand L16→L10, Fury Swipes L13→L12, Headbutt L25→L15, Baton Pass L39→L28 |
 | Furret | Thief L1, Tackle L1, Hyper Voice L1, Pursuit L16, Dig L20, Extremespeed L30 | Helping Hand L17→L10, Fury Swipes L13→L12, Headbutt L28→L15, Baton Pass L40→L28, Sucker Punch L36→L34, Amnesia L44→L40, Double-Edge L56→L43, Me First L50→L46 |
 | Hoothoot | Take Down L18, Psybeam L20, Light Screen L22, Wing Attack L24, Mirror Coat L30, Psychic L40, Hyper Voice L41, Defog L43, Future Sight L50 | Peck L7→L6, Echoed Voice L13→L10, Psycho Shift L19→L16, Roost L37→L29, Dream Eater L46→L45 |
-| Noctowl | Future Sight L1, Take Down L18, Psybeam L20, Light Screen L22, Wing Attack L24, Mirror Coat L30, Psychic L40, Hyper Voice L41, Defog L43 | Echoed Voice L13→L10, Psycho Shift L19→L16, Roost L43→L29, Air Slash L35→L33 |
+| Noctowl | Future Sight L1, Take Down L18, Psybeam L20, Light Screen L22, Wing Attack L24, Mirror Coat L30, Psychic L40 | Echoed Voice L13→L10, Psycho Shift L19→L16, Roost L43→L29, Air Slash L35→L33 |
 | Ledyba | Leech Life L6, Swift L10, Silver Wind L18, Work Up L22, Signal Beam L27, Giga Drain L36, Barrier L41, Me First L46 | Supersonic L5→L3, Baton Pass L26→L20, Agility L29→L24, Air Slash L36→L32 |
-| Ledian | Leech Life L1, Power Swap L1, Guard Swap L1, Swift L1, Silver Wind L18, Work Up L22, Signal Beam L27, Giga Drain L36, Barrier L41, Me First L46 | Baton Pass L29→L20, Agility L33→L24, Air Slash L42→L32, Bug Buzz L40→L39, Double-Edge L47→L44 |
+| Ledian | Leech Life L1, Power Swap L1, Guard Swap L1, Swift L1, Silver Wind L18, Work Up L22, Signal Beam L27 | Baton Pass L29→L20, Agility L33→L24, Air Slash L42→L32, Bug Buzz L40→L39, Double-Edge L47→L44 |
 | Spinarak | Leech Life L5, Fury Swipes L10, Poison Fang L13, Twineedle L18, Fell Stinger L22, Giga Drain L25, Psychic L30, Megahorn L43, Knock Off L44 | Scary Face L12→L1, Night Shade L15→L8, Shadow Sneak L19→L15, Spider Web L29→L20, Poison Jab L43→L27, Pin Missile L36→L35, Sticky Web L50→L38 |
-| Ariados | Leech Life L1, Electroweb L1, Fury Swipes L10, Poison Fang L13, Twineedle L18, Giga Drain L25, Psychic L30, Megahorn L43, Knock Off L44 | Night Shade L15→L8, Shadow Sneak L19→L15, Spider Web L32→L20, Poison Jab L47→L27, Pin Missile L41→L35, Sticky Web L52→L38, Cross Poison L44→L41 |
+| Ariados | Leech Life L1 | Night Shade L15→L8, Shadow Sneak L19→L15, Spider Web L32→L20, Poison Jab L47→L27, Pin Missile L41→L35, Sticky Web L52→L38, Cross Poison L44→L41 |
 | Crobat | Gust L1, Giga Drain L1, Sludge L27, Acrobatics L31, Sludge Bomb L36, X-Scissor L46, Toxic L50 | Swift L24→L19, Poison Fang L27→L25, Mean Look L32→L27, Haze L40→L34, Air Slash L48→L41, Quick Guard L51→L43 |
 | Chinchou | Take Down L15, Thunderbolt L33, Rain Dance L33, Dive L35, Thunder L42, Charge L44 | Flail L31→L1, Thunder Wave L6→L5, Spark L23→L19, Signal Beam L28→L26, Discharge L34→L30, Ion Deluge L47→L38 |
 | Lanturn | Take Down L15, Thunderbolt L33, Rain Dance L33, Dive L35, Thunder L42 | Flail L31→L1, Spark L23→L19, Signal Beam L28→L26, Discharge L34→L30, Ion Deluge L47→L38, Hydro Pump L45→L41 |
 | Togepi | Helping Hand L1, Fairy Wind L1, Return L10, Disarming Voice L20, Swift L25, Dazzling Gleam L35, Tri Attack L43, Soft-Boiled L50 | Sweet Kiss L9→L7, Encore L17→L15, Follow Me L21→L17, Bestow L25→L22, Ancient Power L33→L27, Safeguard L37→L32, Double-Edge L45→L38, After You L53→L47 |
-| Togetic | Helping Hand L1, Return L10, Disarming Voice L20, Tailwind L22, Wing Attack L24, Air Cutter L25, Tri Attack L39, Defog L47, Soft-Boiled L50 | Fairy Wind L14→L1, Encore L17→L15, Follow Me L21→L17, Ancient Power L29→L27, Safeguard L37→L32 |
+| Togetic | Helping Hand L1, Return L10, Disarming Voice L20, Tailwind L22, Wing Attack L24 | Fairy Wind L14→L1, Encore L17→L15, Follow Me L21→L17, Ancient Power L29→L27, Safeguard L37→L32 |
 | Natu | Morning Sun L1, Air Cutter L16, Psybeam L21, Recover L30, Baton Pass L30, Air Slash L31, Wing Attack L40, Drill Peck L40 | Miracle Eye L36→L1, Confusion L15→L4, Teleport L9→L7, Confuse Ray L23→L19, Wish L28→L25, Power Swap L47→L40, Guard Swap L47→L40 |
-| Xatu | Ally Switch L1, Air Cutter L16, Psybeam L21, Recover L30, Baton Pass L30, Wing Attack L40, Drill Peck L40, Morning Sun L49 | Confusion L15→L1, Miracle Eye L35→L1, Confuse Ray L23→L19, Wish L29→L25, Psycho Shift L43→L34, Power Swap L53→L40, Guard Swap L53→L40 |
+| Xatu | Ally Switch L1, Air Cutter L16, Psybeam L21, Recover L30, Baton Pass L30, Wing Attack L40 | Confusion L15→L1, Miracle Eye L35→L1, Confuse Ray L23→L19, Wish L29→L25, Psycho Shift L43→L34, Power Swap L53→L40, Guard Swap L53→L40 |
 | Mareep | Shock Wave L21, Thunderbolt L47, Natural Gift L47, Tail Glow L62 | Cotton Spore L11→L4, Thundershock L8→L7, Confuse Ray L25→L24 |
 | Flaaffy | Shock Wave L21, Thunderbolt L47, Natural Gift L47, Tail Glow L62 | Cotton Spore L11→L1, Charge L16→L15, Take Down L20→L18, Confuse Ray L29→L24, Power Gem L34→L33, Discharge L38→L37, Signal Beam L47→L41, Thunder L56→L52 |
-| Ampharos | Shock Wave L21, Thunderbolt L47, Tail Glow L62 | Cotton Spore L11→L1, Charge L16→L15, Take Down L20→L18, Confuse Ray L29→L24, Power Gem L35→L33, Discharge L38→L37, Light Screen L57→L39, Cotton Guard L46→L44, Thunder L62→L52 |
+| Ampharos | Shock Wave L21, Thunderbolt L47 | Cotton Spore L11→L1, Charge L16→L15, Take Down L20→L18, Confuse Ray L29→L24, Power Gem L35→L33, Discharge L38→L37, Light Screen L57→L39, Cotton Guard L46→L44, Thunder L62→L52 |
 | Bellossom | Poisonpowder L1, Charm L1, Absorb L1, Sleep Powder L13, Lucky Chant L20, Razor Leaf L23, Grassy Terrain L26, Morning Sun L28, Natural Gift L28, Giga Drain L31, Moonlight L35, Solar Beam L45 | Petal Blizzard L49→L1, Quiver Dance L39→L1, Petal Dance L59→L40 |
 | Marill | Double Slap L19, Take Down L22, Aqua Jet L27, Covet L32, Belly Drum L45 | Helping Hand L16→L13, Aqua Ring L26→L24, Rain Dance L31→L28, Superpower L40→L39, Hydro Pump L47→L42 |
 | Azumarill | Bounce L1, Double Slap L19, Take Down L22, Aqua Jet L27, Covet L32, Belly Drum L45 | Helping Hand L16→L13, Aqua Ring L29→L24, Rain Dance L35→L28, Superpower L46→L39, Hydro Pump L55→L42 |
@@ -1191,13 +1186,13 @@ Not built yet: 92 Mega / form stat rows.
 | Unown | Ancientpower L1 |  |
 | Girafarig | Odor Sleuth L4, Bite L8, Zen Headbutt L27, Work Up L29, Tri Attack L40, Body Slam L42, Skill Swap L48 | Psybeam L19→L15, Double Hit L28→L24, Crunch L37→L32, Baton Pass L41→L33, Psychic L50→L38, Nasty Plot L46→L44 |
 | Pineco | Harden L1, Pin Missile L7, Mega Drain L15, Steamroller L32 | Rapid Spin L17→L4, Bug Bite L9→L7, Bide L20→L14, Spikes L28→L27, Payback L31→L30 |
-| Forretress | Harden L1, Pin Missile L1, Mega Drain L15, Steamroller L32, Spike Cannon L33 | Rapid Spin L17→L1, Bide L20→L14, Spikes L28→L27, Payback L32→L30, Iron Defense L42→L39, Gyro Ball L46→L42, Double-Edge L50→L46 |
+| Forretress | Harden L1 | Rapid Spin L17→L1, Bide L20→L14, Spikes L28→L27, Payback L32→L30, Iron Defense L42→L39, Gyro Ball L46→L42, Double-Edge L50→L46 |
 | Dunsparce | Tackle L1, Headbutt L10, Flail L39, Dragon Rush L50 | Rollout L3→L1, Spite L6→L4, Pursuit L8→L6, Yawn L16→L14, Dig L33→L15, Take Down L28→L20, Roost L26→L22, Glare L36→L25, Endure L48→L37 |
 | Gligar | Mud-Slap L16, Wing Attack L18, Air Cutter L24, Earthquake L36, Sky Uppercut L38 | Sand Attack L4→L1, Harden L7→L3, Quick Attack L13→L6, Sand Tomb L25→L10, Fury Cutter L16→L14, Screech L35→L24 |
 | Steelix | Bulldoze L18, Earthquake L45 | Rock Slide L34→L1, Rock Throw L7→L4, Rage L13→L6, Slam L28→L13, Stealth Rock L16→L15, Dig L43→L18, Screech L31→L30, Stone Edge L46→L43, Double-Edge L49→L46 |
 | Snubbull | Double Slap L14, Covet L24, Heal Bell L31, Take Down L32, Super Fang L34, Thrash L44, Double-Edge L47 | Lick L13→L10, Roar L25→L16, Rage L31→L21, Crunch L49→L39 |
-| Granbull | Double Slap L14, Rage L21, Covet L24, Heal Bell L31, Take Down L32, Super Fang L34, Crunch L39, Thrash L44, Double-Edge L47 | Lick L13→L10, Roar L27→L16, Play Rough L51→L38 |
-| Qwilfish | Poison Tail L16, Sludge L20, Bubblebeam L30, Protect L32, Toxic L36, Sludge Bomb L45 | Bubble L13→L1, Harden L9→L5, Minimize L9→L5, Revenge L29→L21, Pin Missile L41→L26, Brine L33→L28, Poison Jab L37→L31, Aqua Tail L45→L36 |
+| Granbull | Double Slap L14, Rage L21, Covet L24 | Lick L13→L10, Roar L27→L16, Play Rough L51→L38 |
+| Qwilfish | Poison Tail L16, Sludge L20, Bubblebeam L30, Protect L32, Toxic L36 | Bubble L13→L1, Harden L9→L5, Minimize L9→L5, Revenge L29→L21, Pin Missile L41→L26, Brine L33→L28, Poison Jab L37→L31, Aqua Tail L45→L36 |
 | Scizor | Razor Wind L1, Cut L15, Double Team L24, Steel Wing L35, Twineedle L42 | Fury Cutter L25→L1, Pursuit L9→L8, False Swipe L13→L11, Slash L29→L28, Iron Defense L37→L31, X-Scissor L41→L40, Night Slash L45→L44, Double Hit L49→L48 |
 | Shuckle | Acid L1, Knock Off L1, Stealth Rock L1, Infestation L12, Defense Curl L18, Sandstorm L24, Acid Armor L31, Protect L35 | Shell Smash L34→L1, Rock Throw L23→L3, Gastro Acid L27→L6, Wrap L9→L7, Safeguard L16→L15, Rock Slide L38→L30, Bug Bite L42→L39, Stone Edge L49→L45 |
 | Heracross | Spike Cannon L1, Struggle Bug L1, Pin Missile L5, Work Up L6, Twineedle L34, Cross Chop L38 | Fury Attack L23→L15, Reversal L46→L41 |
@@ -1205,7 +1200,7 @@ Not built yet: 92 Mega / form stat rows.
 | Teddiursa | Metal Claw L15, Captivate L28, Submission L44, Play Rough L50, Yawn L53 | Fury Swipes L8→L6, Sweet Scent L22→L11, Rest L43→L29, Snore L43→L34, Charm L36→L35, Thrash L50→L42 |
 | Ursaring | Submission L1, Metal Claw L15, Circle Throw L24, Focus Energy L28, Play Rough L50, Giga Impact L57 | Fury Swipes L8→L6, Sweet Scent L22→L11, Rest L47→L29, Snore L49→L34, Scary Face L42→L35, Thrash L52→L42 |
 | Slugma | Flame Wheel L21, Rock Blast L27, Power Gem L39, Fire Blast L48 | Harden L13→L1, Rock Throw L8→L7, Incinerate L15→L14, Clear Smog L20→L17, Ancient Power L22→L20, Amnesia L36→L22, Body Slam L41→L28, Flamethrower L48→L34, Earth Power L50→L45 |
-| Magcargo | Inferno L1, Flame Wheel L21, Rock Blast L27, Body Slam L28, Power Gem L39, Fire Blast L48, Earthquake L50 | Harden L13→L1, Incinerate L15→L14, Clear Smog L20→L17, Ancient Power L22→L20, Amnesia L36→L22, Flamethrower L40→L34 |
+| Magcargo | Inferno L1, Flame Wheel L21, Rock Blast L27, Body Slam L28, Power Gem L39, Fire Blast L48 | Harden L13→L1, Incinerate L15→L14, Clear Smog L20→L17, Ancient Power L22→L20, Amnesia L36→L22, Flamethrower L40→L34 |
 | Swinub | Take Down L26, Ice Fang L30, Dig L35, Icicle Crash L44 | Mud Sport L5→L3, Powder Snow L8→L6, Mud-Slap L11→L8, Endure L14→L12, Icy Wind L21→L16, Ice Shard L24→L19, Mist L35→L34, Amnesia L48→L45 |
 | Piloswine | Ice Shard L19, Mud Shot L22, Take Down L26, Dig L35, Blizzard L50 | Mud-Slap L11→L1, Endure L14→L12, Icy Wind L21→L16, Mist L35→L34, Earthquake L43→L39, Amnesia L58→L45 |
 | Corsola | Growth L1, Rock Throw L9, Water Gun L13, Spikes L22, Hydro Pump L43 | Bubble L4→L1, Refresh L13→L7, Lucky Chant L23→L12, Brine L27→L26, Power Gem L41→L31, Aqua Ring L38→L35 |
@@ -1217,10 +1212,10 @@ Not built yet: 92 Mega / form stat rows.
 | Houndoom | Torment L20, Flame Wheel L22, Snarl L23, Flame Burst L26, Feint Attack L29, Destiny Bond L56 | Roar L13→L1, Bite L16→L1, Beat Up L28→L1, Odor Sleuth L20→L15, Fire Fang L24→L18, Embargo L36→L31, Flamethrower L39→L38, Dark Pulse L45→L41 |
 | Kingdra | Bubblebeam L22, Aurora Beam L24, Dragon Breath L28, Flail L38, Body Slam L47, Outrage L56 | Twister L17→L14, Agility L36→L26, Dragon Dance L52→L50 |
 | Phanpy | Mud-Slap L5, Mud Sport L7, Bulldoze L27, Earthquake L40, Curse L52 | Natural Gift L13→L12, Magnitude L16→L14 |
-| Donphan | Mud-Slap L1, Odor Sleuth L1, Endure L19, Flail L23, Take Down L25, Scary Face L33, Superpower L44, Double-Edge L48, Curse L52 | Assurance L15→L12, Magnitude L16→L14, Body Slam L33→L30, Earthquake L43→L40 |
+| Donphan | Mud-Slap L1, Odor Sleuth L1, Endure L19, Flail L23, Take Down L25, Scary Face L33, Superpower L44, Double-Edge L48 | Assurance L15→L12, Magnitude L16→L14, Body Slam L33→L30, Earthquake L43→L40 |
 | Porygon2 | Sharpen L1, Curse L1, Imprison L1, Swift L10, Electroweb L18, Psyshock L44 | Psybeam L7→L4, Agility L12→L7, Recover L18→L14, Magnet Rise L23→L21, Signal Beam L29→L24, Recycle L34→L28, Discharge L40→L31, Lock-On L45→L41, Hyper Beam L67→L50 |
 | Stantler | Pursuit L17, Reflect L33, Light Screen L33, Rock Climb L35, Double-Edge L40, Dream Eater L45 | Role Play L33→L1, Astonish L7→L6, Hypnosis L10→L9, Stomp L13→L12, Sand Attack L16→L14, Confuse Ray L23→L18, Captivate L50→L20, Zen Headbutt L38→L31, Jump Kick L43→L41, Imprison L49→L46 |
-| Hitmontop | Fake Out L1, Helping Hand L1, Foresight L1, Low Kick L9, Low Sweep L15, Seismic Toss L22, Storm Throw L28, Dig L29, Dynamic Punch L36, Sucker Punch L42, Iron Tail L51 | Rapid Spin L19→L18, Agility L37→L30, Gyro Ball L42→L33, Wide Guard L46→L39, Quick Guard L46→L39 |
+| Hitmontop | Fake Out L1, Helping Hand L1, Foresight L1, Low Kick L9 | Rapid Spin L19→L18, Agility L37→L30, Gyro Ball L42→L33, Wide Guard L46→L39, Quick Guard L46→L39 |
 | Smoochum | Double Slap L13, Icy Wind L16, Psybeam L22, Frost Breath L28, Ice Punch L30, Ice Beam L41, Nasty Plot L46 | Powder Snow L11→L1, Lick L5→L1, Sweet Kiss L8→L7, Heart Stamp L21→L10 |
 | Elekid | Spark L17, Work Up L21, Mega Punch L32, Electric Terrain L44, Cross Chop L48 | Thundershock L5→L1, Low Kick L8→L6, Shock Wave L15→L9, Thunder Wave L19→L16, Electro Ball L22→L19, Thunder Punch L29→L25 |
 | Magby | Flame Wheel L17, Work Up L21, Poison Gas L25, Will-O-Wisp L28, Mega Punch L32, Dark Pulse L48 | Ember L5→L1, Smokescreen L8→L6, Fire Spin L15→L9, Clear Smog L19→L16, Flame Burst L22→L19, Fire Punch L29→L25 |
@@ -1236,8 +1231,7 @@ Not built yet: 92 Mega / form stat rows.
 | Celebi | Helping Hand L1, Mega Drain L20, Zen Headbutt L25, Psybeam L30, Nasty Plot L60, Earth Power L65 | Heal Block L55→L1, Natural Gift L44→L1, Safeguard L10→L5, Magical Leaf L19→L10, Ancient Power L28→L15, Healing Wish L73→L30, Future Sight L64→L45, Perish Song L91→L50, Leaf Storm L82→L55 |
 | Igglybuff | Fairy Wind L7, Double Slap L14, Round L14, Perish Song L25 | Pound L5→L1 |
 | Treecko | Absorb L5, False Swipe L13, Astonish L16, Growth L18, Chip Away L29, Fling L41, Solar Beam L46 | Quick Attack L9→L7, Pursuit L17→L10, Dragon Breath L24→L21, Energy Ball L37→L33, Endeavor L45→L36 |
-| Grovyle | Razor Leaf L15, Growth L18, Leaf Tornado L24, Focus Energy L26, Dual Chop L36, Extreme Speed L41, Dragon Pulse L54 | Pursuit L18→L10, False Swipe L48→L13, Dragon Breath L24→L21, Slash L33→L29, X-Scissor L43→L41, Leaf Storm L58→L46, Quick Guard L53→L48 |
-| Sceptile | Extreme Speed L1, Fake Out L5, Vine Whip L10, Razor Leaf L15, Astonish L16, Growth L18, Leaf Tornado L24, Focus Energy L26, Solar Beam L51 | Pursuit L18→L10, False Swipe L51→L13, Dragon Breath L24→L21, Slash L33→L29, Detect L39→L38, Quick Guard L57→L48 |
+| Grovyle | Razor Leaf L15, Growth L18, Leaf Tornado L24, Focus Energy L26 | Pursuit L18→L10, False Swipe L48→L13, Dragon Breath L24→L21, Slash L33→L29, X-Scissor L43→L41, Leaf Storm L58→L46, Quick Guard L53→L48 |
 | Torchic | Flame Charge L18, Feather Dance L34, Bounce L44, Overheat L48 | Ember L6→L5, Peck L14→L6, Quick Attack L23→L21, Mirror Move L41→L28, Flamethrower L46→L38 |
 | Combusken | Fire Punch L23, Rolling Kick L25, Mach Punch L32, Bounce L44, Overheat L48, High Jump Kick L51, Brave Bird L55 | Peck L14→L7, Flame Charge L19→L18, Quick Attack L23→L21, Mirror Move L47→L28, Sky Uppercut L53→L38 |
 | Blaziken | Mach Punch L1, Thunder Punch L1, Rolling Kick L25, Mirror Move L28, Bounce L44, Overheat L48 | Peck L14→L1, Flame Charge L19→L18, Quick Attack L23→L21, Sky Uppercut L57→L38, Slash L44→L41 |
@@ -1245,7 +1239,7 @@ Not built yet: 92 Mega / form stat rows.
 | Marshtomp | Bubble Beam L16, Mud Sport L18, Dive L28, Hydro Pump L50 | Foresight L12→L10, Take Down L42→L26, Earthquake L48→L43, Endeavor L52→L46 |
 | Swampert | Earth Power L1, Bubble Beam L16, Mud Sport L18, Take Down L26, Hydro Pump L50 | Foresight L12→L10, Dive L39→L28, Earthquake L48→L43, Endeavor L56→L46 |
 | Poochyena | Pursuit L8, Thief L15, Super Fang L39, Double-Edge L43, Torment L46 | Odor Sleuth L13→L1, Roar L16→L12, Embargo L28→L22, Take Down L40→L27 |
-| Mightyena | Pursuit L18, Take Down L27, Super Fang L39, Double-Edge L43, Torment L46 | Odor Sleuth L13→L1, Roar L16→L12, Swagger L20→L19, Embargo L32→L22, Sucker Punch L52→L46 |
+| Mightyena | Pursuit L18 | Odor Sleuth L13→L1, Roar L16→L12, Swagger L20→L19, Embargo L32→L22, Sucker Punch L52→L46 |
 | Zigzagoon | Fury Swipes L18, Slash L31, Double-Edge L38, Play Rough L42 | Tail Whip L5→L4, Mud Sport L17→L16, Covet L23→L22, Fling L41→L24, Flail L29→L26, Rest L35→L32, Belly Drum L37→L35 |
 | Linoone | Pursuit L20, Pin Missile L29, Night Slash L46 | Mud Sport L17→L16, Fury Swipes L19→L18, Covet L24→L22, Fling L48→L24, Slash L32→L26, Rest L40→L32, Belly Drum L43→L35 |
 | Silcoon | Tackle L1, String Shot L1, Poison Sting L5 |  |
@@ -1261,7 +1255,7 @@ Not built yet: 92 Mega / form stat rows.
 | Taillow | Chip Away L22, Whirlwind L23, Tailwind L28, Hyper Voice L39 | Wing Attack L13→L12, Double Team L17→L15, Aerial Ace L21→L18, Air Slash L33→L32 |
 | Swellow | Sky Attack L1, Chip Away L22, Whirlwind L23, Tailwind L28, Hyper Voice L39 | Wing Attack L13→L12, Double Team L17→L15, Aerial Ace L21→L18, Quick Guard L27→L25 |
 | Wingull | Hydro Pump L42, Tailwind L44, Defog L47 | Mist L12→L11, Quick Attack L19→L18, Air Slash L40→L36 |
-| Pelipper | Air Cutter L22, Feather Dance L25, Rain Dance L32, Air Slash L36 | Supersonic L5→L1, Mist L12→L11, Payback L19→L18, Stockpile L33→L25, Swallow L33→L25, Spit Up L33→L25 |
+| Pelipper | Air Cutter L22, Feather Dance L25, Rain Dance L32 | Supersonic L5→L1, Mist L12→L11, Payback L19→L18, Stockpile L33→L25, Swallow L33→L25, Spit Up L33→L25 |
 | Kirlia | Fairy Wind L1, Psybeam L18, Wish L42, Moonblast L58 | Magical Leaf L17→L1, Charm L40→L16, Imprison L33→L32 |
 | Gardevoir | Fairy Wind L1, Lucky Chant L15, Charm L16, Psybeam L18 | Magical Leaf L17→L1, Captivate L44→L23, Imprison L35→L32, Hypnosis L49→L47, Dream Eater L53→L49 |
 | Surskit | Leech Life L5, Infestation L14, Hydro Pump L37 | Bubble Beam L17→L16, Aqua Jet L30→L26, Baton Pass L35→L33 |
@@ -1271,27 +1265,27 @@ Not built yet: 92 Mega / form stat rows.
 | Slakoth | Fury Swipes L12, Mega Punch L31, Block L34, Knock Off L38 | Encore L6→L5, Slack Off L9→L8, Covet L22→L21, Chip Away L25→L24, Counter L30→L27 |
 | Vigoroth | Yawn L1, Vital Throw L15, Faint Attack L22, Mega Punch L31, Retaliate L38 | Fury Swipes L14→L12, Slash L23→L21, Chip Away L27→L24, Counter L33→L27 |
 | Nincada | Silver Wind L28, X-Scissor L30 | Sand Attack L9→L1, Mud-Slap L17→L8, Fury Swipes L13→L11, Mind Reader L25→L15, Metal Claw L21→L18, Dig L37→L22, Bide L29→L27 |
-| Ninjask | Gust L8, Aerial Ace L22, Silver Wind L28, U-turn L28, Air Cutter L34, Acrobatics L34, Metal Claw L38, Quick Guard L50 | Fury Swipes L13→L9, Mind Reader L29→L15 |
+| Ninjask | Gust L8, Aerial Ace L22, Silver Wind L28, U-turn L28 | Fury Swipes L13→L9, Mind Reader L29→L15 |
 | Shedinja | Leech Life L1, Astonish L8, Gust L12, Silver Wind L23, Shadow Ball L29, X-Scissor L35, Faint Attack L38, Bug Buzz L44 | Fury Swipes L13→L9, Mind Reader L25→L15, Confuse Ray L29→L26, Heal Block L41→L32 |
 | Whismur | Disarming Voice L9, Work Up L22, Flail L29, Boomburst L44, Endeavor L49 | Astonish L8→L1, Howl L11→L6, Supersonic L18→L11, Stomp L22→L18, Roar L29→L26, Hyper Voice L39→L29, Synchronoise L43→L39 |
 | Loudred | Disarming Voice L9, Work Up L22, Boomburst L44, Outrage L49, Hyper Beam L50 | Supersonic L18→L11, Stomp L23→L18, Roar L32→L26, Hyper Voice L45→L29, Synchronoise L50→L39 |
-| Exploud | Disarming Voice L9, Work Up L22, Outrage L49 | Supersonic L18→L11, Stomp L23→L18, Roar L32→L26, Synchronoise L53→L39, Hyper Beam L64→L55 |
+| Exploud | Disarming Voice L9 | Supersonic L18→L11, Stomp L23→L18, Roar L32→L26, Synchronoise L53→L39, Hyper Beam L64→L55 |
 | Makuhita | Brick Break L30, Body Slam L32, Fling L35, Superpower L38 | Seismic Toss L31→L1, Sand Attack L4→L3, Arm Thrust L7→L5, Fake Out L10→L8, Force Palm L13→L12, Whirlwind L16→L14, Smelling Salts L28→L20, Wake-Up Slap L34→L24, Heavy Slam L46→L41 |
 | Hariyama | Bulk Up L1, Brick Break L30, Body Slam L32, Fling L35, Superpower L38, Focus Punch L51 | Seismic Toss L34→L1, Close Combat L46→L1, Fake Out L10→L8, Force Palm L13→L12, Whirlwind L16→L14, Smelling Salts L30→L20, Wake-Up Slap L39→L24, Heavy Slam L54→L41, Reversal L50→L43 |
 | Nosepass | Headbutt L11, Shock Wave L17, Ancient Power L20, Smelling Salts L26, Iron Defense L34, Tri Attack L39, Thunderbolt L40, Sleep Talk L45 | Harden L4→L1, Block L7→L5, Rock Throw L10→L9, Sandstorm L34→L33 |
-| Skitty | Fury Swipes L9, Take Down L23, Faint Attack L26, Play Rough L30, Encore L32, Hyper Voice L34, Moonblast L42, Mimic L43, Wish L47 | Attract L10→L3, Copycat L19→L6, Double Slap L16→L11, Covet L34→L11, Assist L31→L16, Wake-Up Slap L29→L20, Charm L25→L23 |
-| Delcatty | Helping Hand L1, Follow Me L1, Fury Swipes L9, Take Down L19, Faint Attack L26, Play Rough L30, Encore L32, Hyper Voice L34, Moonblast L42, Mimic L43, Wish L47 | Copycat L19→L6, Covet L34→L11, Assist L31→L16, Wake-Up Slap L29→L20, Charm L25→L23 |
+| Skitty | Fury Swipes L9, Take Down L23, Faint Attack L26, Play Rough L30, Encore L32, Hyper Voice L34, Moonblast L42 | Attract L10→L3, Copycat L19→L6, Double Slap L16→L11, Covet L34→L11, Assist L31→L16, Wake-Up Slap L29→L20, Charm L25→L23 |
+| Delcatty | Helping Hand L1, Follow Me L1, Fury Swipes L9, Take Down L19, Faint Attack L26 | Copycat L19→L6, Covet L34→L11, Assist L31→L16, Wake-Up Slap L29→L20, Charm L25→L23 |
 | Sableye | Taunt L9, Bite L12, Shadow Punch L24, Crunch L27, Pain Split L31, Parting Shot L41, Sucker Punch L45 | Foresight L4→L1, Punishment L24→L1, Quash L44→L1, Astonish L9→L3, Fury Swipes L11→L5, Shadow Sneak L16→L14, Fake Out L21→L17, Knock Off L26→L21, Shadow Claw L29→L24, Confuse Ray L32→L26, Shadow Ball L39→L36 |
 | Mawile | Sweet Scent L1, Double Slap L12, Meteor Mash L45, Metal Burst L47, Swords Dance L53 | Swallow L41→L1, Spit Up L41→L1, Fake Tears L5→L3, Bite L9→L6, Iron Defense L33→L27 |
 | Aron | Rock Throw L9, Rock Blast L23, Submission L42, Earthquake L51, Head Smash L56 | Iron Defense L37→L15, Roar L19→L16, Take Down L28→L21, Metal Sound L31→L25 |
-| Lairon | Rock Throw L9, Rock Blast L23, Metal Sound L25, Double-Edge L41, Submission L42, Earthquake L51, Head Smash L56 | Iron Defense L39→L15, Roar L19→L16, Take Down L28→L21, Autotomize L47→L44, Heavy Slam L51→L47 |
-| Aggron | Submission L1, Rock Throw L9, Rock Blast L23, Metal Sound L25, Double-Edge L41, Autotomize L44, Earthquake L51, Head Smash L56 | Iron Defense L39→L15, Roar L19→L16, Take Down L28→L21, Heavy Slam L51→L47 |
+| Lairon | Rock Throw L9, Rock Blast L23, Metal Sound L25, Double-Edge L41, Submission L42 | Iron Defense L39→L15, Roar L19→L16, Take Down L28→L21, Autotomize L47→L44, Heavy Slam L51→L47 |
+| Aggron | Submission L1, Rock Throw L9, Rock Blast L23, Metal Sound L25, Double-Edge L41 | Iron Defense L39→L15, Roar L19→L16, Take Down L28→L21, Heavy Slam L51→L47 |
 | Meditite | Karate Chop L13, Jump Kick L22, Rolling Kick L23, Extrasensory L29, Drain Punch L32, Zen Headbutt L44 | Detect L9→L1, Endure L12→L10, Force Palm L17→L12, Psych Up L31→L20, Reversal L42→L38 |
-| Medicham | Karate Chop L14, Jump Kick L22, Rolling Kick L23, Extrasensory L29, Drain Punch L32 | Endure L12→L10, Force Palm L17→L12, Psych Up L31→L20, Reversal L42→L38 |
+| Medicham | Karate Chop L14 | Endure L12→L10, Force Palm L17→L12, Psych Up L31→L20, Reversal L42→L38 |
 | Electrike | Thunder Shock L7, Shock Wave L17, Electric Terrain L29, Snarl L32, Thunderbolt L36, Crunch L40, Rain Dance L46 | Roar L34→L1, Bite L24→L20, Charge L44→L31 |
 | Manectric | Thunder Shock L1, Shock Wave L17, Snarl L32, Thunderbolt L36, Crunch L40, Wild Charge L43, Rain Dance L46 | Flamethrower L45→L1, Roar L36→L1, Bite L24→L20, Charge L48→L31, Thunder L54→L50 |
-| Plusle | Thunder Shock L1, Magnetic Flux L1, Quick Guard L1, Fake Tears L21, Thunderbolt L28, Fake Out L30, Extreme Speed L37, Volt Tackle L48 | Swift L16→L14, Discharge L31→L26, Agility L37→L33 |
-| Minun | Thunder Shock L1, Wide Guard L1, Shock Wave L10, Follow Me L16, Charm L25, Thunderbolt L28, Magnetic Flux L28, Trick L34, Wish L37, Volt Tackle L48 | Charge L28→L1, Swift L16→L14, Discharge L31→L26, Agility L37→L33 |
+| Plusle | Thunder Shock L1, Magnetic Flux L1, Quick Guard L1, Fake Tears L21, Thunderbolt L28 | Swift L16→L14, Discharge L31→L26, Agility L37→L33 |
+| Minun | Thunder Shock L1, Wide Guard L1, Shock Wave L10, Follow Me L16, Charm L25 | Charge L28→L1, Swift L16→L14, Discharge L31→L26, Agility L37→L33 |
 | Volbeat | Captivate L1, Leech Life L10, Silver Wind L23, Baton Pass L29, U-turn L35, Bug Buzz L40, Light Screen L41, Moonblast L45 | Struggle Bug L15→L12, Tail Glow L22→L19, Signal Beam L26→L24, Protect L29→L26, Helping Hand L36→L32, Zen Headbutt L33→L32 |
 | Illumise | Leech Life L10, Follow Me L16, Silver Wind L23, Signal Beam L24, U-turn L35, Reflect L41 | Flatter L29→L1, Charm L9→L6, Struggle Bug L15→L12, Wish L22→L19, Helping Hand L36→L32, Extrasensory L47→L32 |
 | Roselia | Venoshock L25, Sludge L27, Solar Beam L50 | Sweet Scent L31→L1, Aromatherapy L43→L22, Ingrain L34→L33, Toxic L40→L37, Petal Dance L50→L40 |
@@ -1308,12 +1302,12 @@ Not built yet: 92 Mega / form stat rows.
 | Grumpig | Headbutt L1, Tackle L1, Slack Off L1, Confusion L8, Extrasensory L21, Barrier L23, Sleep Talk L32, Yawn L42, Skill Swap L48 | Snore L33→L1, Psych Up L15→L10, Confuse Ray L18→L15, Magic Coat L21→L18, Payback L38→L26, Psyshock L35→L29, Psychic L40→L36, Bounce L50→L40 |
 | Spinda | Petal Dance L1, Role Play L1, Assist L1, Rapid Spin L1, Play Rough L33, Outrage L39, Dynamic Punch L45 | Superpower L45→L1, Copycat L5→L4, Psybeam L14→L13, Hypnosis L19→L16, Dizzy Punch L23→L20, Sucker Punch L28→L23, Teeter Dance L32→L25, Psych Up L41→L27, Thrash L55→L30, Flail L50→L36, Double-Edge L43→L42 |
 | Trapinch | Hyper Fang L33, Earth Power L36, Magnitude L38, Block L39, Screech L43, Bug Bite L43, Hyper Beam L55 | Mud-Slap L5→L4, Sandstorm L36→L15 |
-| Vibrava | Bite L1, Uproar L20, Crunch L25, Dig L27, Signal Beam L33, Earth Power L36, Hyper Beam L55, Dragon Rush L55, Boomburst L59 | Supersonic L19→L1, Sandstorm L36→L15, Dragon Dance L41→L39 |
-| Flygon | Superpower L1, Bite L1, Crunch L25, Dig L27, Signal Beam L33, Earth Power L36, Bug Buzz L44, Hyper Beam L55, Dragon Rush L55, Boomburst L59 | Sandstorm L36→L1, Supersonic L19→L1, Dragon Tail L28→L20 |
+| Vibrava | Bite L1, Uproar L20, Crunch L25, Dig L27, Signal Beam L33, Earth Power L36, Hyper Beam L55 | Supersonic L19→L1, Sandstorm L36→L15, Dragon Dance L41→L39 |
+| Flygon | Superpower L1, Bite L1, Crunch L25, Dig L27, Signal Beam L33, Earth Power L36 | Sandstorm L36→L1, Supersonic L19→L1, Dragon Tail L28→L20 |
 | Cacnea | Pursuit L7, Seed Bomb L24, Dark Pulse L37 | Absorb L4→L1, Growth L7→L4, Sand Attack L13→L7, Needle Arm L16→L14, Ingrain L22→L21, Sucker Punch L34→L27, Spikes L30→L28, Cotton Spore L46→L39, Sandstorm L50→L47, Destiny Bond L54→L48 |
-| Cacturne | Spike Cannon L1, Pursuit L7, Seed Bomb L24, Dark Pulse L37 | Sand Attack L13→L7, Needle Arm L16→L14, Ingrain L22→L21, Sucker Punch L34→L27, Spikes L30→L28, Cotton Spore L49→L39, Sandstorm L54→L45 |
+| Cacturne | Spike Cannon L1, Pursuit L7, Seed Bomb L24 | Sand Attack L13→L7, Needle Arm L16→L14, Ingrain L22→L21, Sucker Punch L34→L27, Spikes L30→L28, Cotton Spore L49→L39, Sandstorm L54→L45 |
 | Swablu | Air Cutter L13, Take Down L19, Pluck L23, Feather Dance L28, Heal Bell L29, Sky Attack L45 | Astonish L3→L1, Sing L5→L3, Fury Attack L7→L5, Safeguard L9→L7, Disarming Voice L11→L9, Refresh L26→L11, Round L17→L16, Hyper Voice L37→L33 |
-| Altaria | Dragon Rush L1, Air Cutter L13, Take Down L19, Feather Dance L28, Heal Bell L29, Dragon Claw L42 | Fury Attack L7→L5, Safeguard L9→L7, Disarming Voice L11→L9, Refresh L26→L11, Round L17→L16, Hyper Voice L37→L33, Perish Song L52→L46 |
+| Altaria | Dragon Rush L1, Air Cutter L13, Take Down L19 | Fury Attack L7→L5, Safeguard L9→L7, Disarming Voice L11→L9, Refresh L26→L11, Round L17→L16, Hyper Voice L37→L33, Perish Song L52→L46 |
 | Zangoose | Metal Claw L24, Feint Attack L34, Double-Edge L40 | False Swipe L29→L1, Pursuit L12→L11, Swords Dance L47→L32 |
 | Seviper | Poison Sting L1, Revenge L25, Super Fang L32, Gunk Shot L40, Iron Tail L43, Sucker Punch L48 | Lick L6→L3, Haze L34→L5, Poison Fang L21→L10, Screech L14→L12, Venom Drench L24→L15, Glare L19→L17, Coil L44→L23, Poison Jab L31→L30, Crunch L39→L37 |
 | Lunatone | Icy Wind L12, Psybeam L19, Calm Mind L21, Ancient Power L28, Moonlight L34, Baton Pass L43, Ice Beam L46 | Psywave L13→L1, Heal Block L33→L30 |
@@ -1322,27 +1316,27 @@ Not built yet: 92 Mega / form stat rows.
 | Whiscash | Yawn L14, Sleep Talk L26, Earth Power L36 | Mud Bomb L13→L12, Magnitude L20→L13, Muddy Water L39→L29, Future Sight L45→L39, Fissure L52→L50 |
 | Corphish | Assurance L15, Aqua Jet L20, Metal Claw L24 | Leer L10→L9, Bubble Beam L14→L12, Taunt L34→L31 |
 | Crawdaunt | Assurance L15, Aqua Jet L20, Metal Claw L24 | Bubble Beam L14→L12, Taunt L36→L31, Crabhammer L48→L36, Crunch L43→L39 |
-| Baltoy | Smokescreen L3, Stealth Rock L8, Mud Shot L19, Psychic L36, Zen Headbutt L41, Earthquake L42, Hyper Beam L48, Recover L53 | Heal Block L10→L1, Mud-Slap L7→L5, Psybeam L16→L11, Self-Destruct L28→L17, Extrasensory L31→L27, Sandstorm L46→L30, Earth Power L40→L33, Imprison L52→L46 |
-| Claydol | Gravity L1, Smokescreen L3, Stealth Rock L8, Mud Shot L19, Psychic L36, Zen Headbutt L41, Earthquake L42, Recover L53 | Heal Block L10→L1, Mud-Slap L7→L5, Psybeam L16→L11, Self-Destruct L28→L17, Extrasensory L31→L27, Sandstorm L46→L30, Earth Power L40→L33, Imprison L52→L46 |
+| Baltoy | Smokescreen L3, Stealth Rock L8, Mud Shot L19, Psychic L36, Zen Headbutt L41, Earthquake L42, Hyper Beam L48 | Heal Block L10→L1, Mud-Slap L7→L5, Psybeam L16→L11, Self-Destruct L28→L17, Extrasensory L31→L27, Sandstorm L46→L30, Earth Power L40→L33, Imprison L52→L46 |
+| Claydol | Gravity L1, Smokescreen L3, Stealth Rock L8 | Heal Block L10→L1, Mud-Slap L7→L5, Psybeam L16→L11, Self-Destruct L28→L17, Extrasensory L31→L27, Sandstorm L46→L30, Earth Power L40→L33, Imprison L52→L46 |
 | Lileep | Rock Throw L7, Mega Drain L12, Rock Blast L33, Stealth Rock L38, Recover L44 | Acid L5→L4, Brine L21→L20, Gastro Acid L31→L22, Stockpile L46→L30, Swallow L46→L30, Spit Up L46→L30, Wring Out L52→L50 |
 | Cradily | Rock Throw L1, Leech Seed L1, Mega Drain L12, Rock Blast L33, Stealth Rock L38, Recover L44 | Brine L21→L20, Gastro Acid L31→L22 |
 | Anorith | Rock Throw L15, Brine L20, Hone Claws L25, Twineedle L36, Stone Edge L45, Swords Dance L50 | Mud Sport L4→L1, Water Gun L15→L6, Smack Down L13→L8, Metal Claw L17→L14, Ancient Power L21→L17, Bug Bite L25→L23, Crush Claw L37→L28, Rock Blast L53→L32 |
 | Armaldo | Iron Tail L1, Rock Throw L15, Brine L20, Hone Claws L25, Twineedle L36, Aqua Tail L41, Stone Edge L45, Swords Dance L50 | Smack Down L13→L8, Metal Claw L17→L14, Ancient Power L21→L17, Bug Bite L25→L23, Rock Blast L53→L32 |
 | Milotic | Sing L1, Whirlpool L10, Light Screen L40, Dragon Pulse L46, Mirror Coat L50 | Attract L34→L1, Safeguard L37→L5, Twister L14→L7, Recover L27→L25, Coil L42→L34 |
 | Castform | Water Pulse L10, Flame Wheel L10, Aurora Beam L10, Incinerate L10, Icy Wind L10, Secret Power L15, Muddy Water L30, Heat Wave L30, Freeze-Dry L30, Tri Attack L35 | Water Gun L10→L1, Ember L10→L1, Powder Snow L10→L1, Headbutt L15→L5 |
-| Kecleon | Fake Out L1, Conversion L1, Swift L20, Swagger L22, Psychic L37, Double-Edge L44 | Feint L10→L7, Psybeam L18→L16, Camouflage L30→L27, Substitute L42→L30, Shadow Claw L33→L32, Sucker Punch L46→L40 |
-| Shuppet | Lick L1, Astonish L14, Revenge L25, Substitute L34, Destiny Bond L56 | Shadow Sneak L13→L12, Curse L26→L17, Snatch L42→L41, Grudge L46→L44, Phantom Force L54→L48 |
-| Banette | Lick L1, Play Rough L1, Astonish L14, Revenge L25, Substitute L34, Shadow Claw L37, Destiny Bond L50 | Shadow Sneak L13→L12, Snatch L42→L41, Grudge L46→L44 |
+| Kecleon | Fake Out L1, Conversion L1, Swift L20, Swagger L22 | Feint L10→L7, Psybeam L18→L16, Camouflage L30→L27, Substitute L42→L30, Shadow Claw L33→L32, Sucker Punch L46→L40 |
+| Shuppet | Lick L1, Astonish L14, Revenge L25, Substitute L34 | Shadow Sneak L13→L12, Curse L26→L17, Snatch L42→L41, Grudge L46→L44, Phantom Force L54→L48 |
+| Banette | Lick L1, Play Rough L1 | Shadow Sneak L13→L12, Snatch L42→L41, Grudge L46→L44 |
 | Duskull | Hypnosis L31, Shadow Punch L32, Pain Split L37, Snatch L37, Sucker Punch L44, Phantom Force L53 | Disable L6→L4, Astonish L9→L6, Foresight L14→L8, Pursuit L22→L11, Shadow Sneak L17→L14, Will-O-Wisp L25→L18, Hex L38→L21, Payback L49→L26, Curse L33→L28, Mean Look L46→L34, Shadow Ball L41→L40, Future Sight L54→L48 |
-| Dusclops | Hypnosis L31, Pain Split L37, Snatch L37, Sucker Punch L44, Phantom Force L53 | Astonish L9→L1, Foresight L14→L8, Pursuit L22→L11, Shadow Sneak L17→L14, Will-O-Wisp L25→L18, Hex L38→L21, Payback L49→L26, Curse L33→L28, Mean Look L46→L34, Shadow Ball L41→L40 |
+| Dusclops | Hypnosis L31, Pain Split L37 | Astonish L9→L1, Foresight L14→L8, Pursuit L22→L11, Shadow Sneak L17→L14, Will-O-Wisp L25→L18, Hex L38→L21, Payback L49→L26, Curse L33→L28, Mean Look L46→L34, Shadow Ball L41→L40 |
 | Tropius | Outrage L1, Air Cutter L18, Sunny Day L23, Defog L43 | Sweet Scent L6→L5, Stomp L10→L9, Whirlwind L21→L11, Magical Leaf L16→L14, Solar Beam L54→L38, Synthesis L48→L45, Dragon Pulse L51→L46 |
-| Chimecho | Follow Me L1, Helping Hand L1, Ally Switch L3, Echoed Voice L6, Disarming Voice L13, Psyshock L20, Psychic L38, Wish L38, Magic Room L44, Hyper Voice L47 | Psywave L16→L1, Recover L45→L1, Uproar L32→L10, Yawn L13→L11, Take Down L19→L16, Heal Bell L27→L22, Heal Pulse L47→L27, Safeguard L38→L32 |
+| Chimecho | Follow Me L1, Helping Hand L1, Ally Switch L3, Echoed Voice L6, Disarming Voice L13 | Psywave L16→L1, Recover L45→L1, Uproar L32→L10, Yawn L13→L11, Take Down L19→L16, Heal Bell L27→L22, Heal Pulse L47→L27, Safeguard L38→L32 |
 | Absol | Air Cutter L26, Crunch L40, Air Slash L44 | Pursuit L10→L7, Psycho Cut L37→L35, Sucker Punch L45→L41 |
 | Snorunt | Fake Tears L23, Icicle Spear L24, Ice Beam L37, Body Slam L40, Endeavor L43 | Ice Shard L10→L7, Hail L50→L13, Headbutt L28→L18, Ice Fang L23→L21, Frost Breath L37→L26, Crunch L41→L30 |
 | Glalie | Ice Ball L1, Super Fang L1, Scary Face L23, Icicle Spear L24, Icicle Crash L37, Body Slam L40, Explosion L47, Wide Guard L49 | Hail L54→L15, Headbutt L28→L18, Ice Fang L23→L21, Frost Breath L37→L26, Crunch L41→L30, Blizzard L48→L43 |
 | Spheal | Water Pulse L25, Frost Breath L29, Dive L33, Avalanche L40, Hydro Pump L47, Slack Off L53 | Rollout L5→L4, Ice Ball L13→L11, Brine L17→L15, Body Slam L26→L16, Aurora Beam L21→L18, Rest L31→L25, Snore L31→L25 |
 | Sealeo | Water Pulse L25, Frost Breath L29, Dive L33, Avalanche L40, Hydro Pump L47, Slack Off L53 | Rollout L5→L4, Ice Ball L13→L11, Brine L17→L15, Body Slam L26→L16, Aurora Beam L21→L18, Rest L31→L25, Snore L31→L25, Blizzard L50→L43, Sheer Cold L52→L50 |
-| Walrein | Icicle Spear L1, Super Fang L1, Water Pulse L25, Frost Breath L29, Dive L33, Avalanche L40, Hydro Pump L47 | Rollout L5→L4, Ice Ball L13→L11, Brine L17→L15, Body Slam L26→L16, Aurora Beam L21→L18, Rest L31→L25, Snore L31→L25, Blizzard L50→L43, Sheer Cold L52→L50 |
+| Walrein | Icicle Spear L1, Super Fang L1, Water Pulse L25 | Rollout L5→L4, Ice Ball L13→L11, Brine L17→L15, Body Slam L26→L16, Aurora Beam L21→L18, Rest L31→L25, Snore L31→L25, Blizzard L50→L43, Sheer Cold L52→L50 |
 | Huntail | Agility L1, Take Down L21, Double-Edge L43, Shell Smash L50 | Water Pulse L14→L9, Dive L26→L25, Coil L45→L30, Aqua Tail L39→L35, Hydro Pump L50→L47 |
 | Gorebyss | Psybeam L27, Double-Edge L43, Shell Smash L50 | Agility L9→L1, Captivate L23→L5, Water Pulse L14→L9, Amnesia L16→L13, Dive L26→L25, Coil L45→L30, Dazzling Gleam L35→L32, Aqua Tail L39→L35, Hydro Pump L50→L47 |
 | Relicanth | Water Pulse L18, Take Down L22, Sleep Talk L30, Rock Slide L37, Stealth Rock L46, Hydro Pump L51 | Rock Tomb L13→L10, Yawn L35→L13, Rest L42→L30, Double-Edge L50→L41 |
@@ -1370,7 +1364,7 @@ Not built yet: 92 Mega / form stat rows.
 | Tyrogue | Rock Smash L10 |  |
 | Blissey | Wish L1, Recycle L1, Echoed Voice L10, Helping Hand L14, Disarming Voice L24, Heal Bell L42, Hyper Voice L46 | Tail Whip L5→L1, Refresh L9→L6, Double Slap L12→L8, Bestow L20→L12, Take Down L27→L17, Sing L31→L22, Fling L34→L27, Egg Bomb L44→L30, Heal Pulse L39→L32, Light Screen L50→L37, Healing Wish L57→L49 |
 | Ralts | Fairy Wind L1, Psybeam L18, Wish L42, Moonblast L58 | Charm L34→L23 |
-| Slaking | Sucker Punch L1, Fury Swipes L12, Mega Punch L31, Block L34, Knock Off L38, Play Rough L45, Double-Edge L50, Giga Impact L65 | Covet L23→L21, Chip Away L27→L24, Counter L33→L27 |
+| Slaking | Sucker Punch L1, Fury Swipes L12, Mega Punch L31, Block L34, Knock Off L38, Play Rough L45 | Covet L23→L21, Chip Away L27→L24, Counter L33→L27 |
 | Azurill | Tackle L7, Double Slap L19 | Helping Hand L16→L13 |
 | Feebas | Bounce L35 | Flail L30→L25 |
 | Wynaut | Tickle L30 |  |
@@ -1395,27 +1389,28 @@ Not built yet: 92 Mega / form stat rows.
 | Tangrowth | Energy Ball L43, Morning Sun L55 | Absorb L10→L1, Sleep Powder L4→L1, Poison Powder L14→L10, Bind L17→L13, Growth L20→L16, Mega Drain L23→L19, Knock Off L27→L22, Stun Spore L30→L25, Natural Gift L32→L28, Giga Drain L34→L31, Ancient Power L36→L34, Body Slam L39→L37, Tickle L44→L40 |
 | Electivire | Ice Punch L1, Work Up L21, Mega Punch L32, Discharge L35, Cross Chop L48 | Shock Wave L15→L9, Thunder Wave L19→L16, Electro Ball L22→L19, Thunder Punch L29→L25, Screech L42→L38, Thunderbolt L49→L42, Thunder L55→L52, Giga Impact L62→L57 |
 | Magmortar | Aura Sphere L1, Zap Cannon L1, Work Up L21, Will-O-Wisp L28, Mega Punch L32 | Fire Spin L15→L9, Clear Smog L19→L16, Flame Burst L22→L19, Fire Punch L29→L25, Lava Plume L36→L35, Flamethrower L46→L42, Fire Blast L55→L52, Hyper Beam L62→L57 |
-| Togekiss | Return L10, Disarming Voice L20, Tailwind L22, Air Cutter L25, Tri Attack L45, Defog L47, Soft-Boiled L50 | Fairy Wind L14→L1, Encore L17→L15, Follow Me L21→L17, Ancient Power L29→L27, Safeguard L37→L32 |
-| Yanmega | Defog L1, Leech Life L1, Feint L1, Twister L12, Wing Attack L15, Supersonic L20, Signal Beam L24, Air Cutter L26, Slash L28, Acrobatics L49 | Sonic Boom L15→L10, U-turn L40→L35 |
+| Togekiss | Return L10, Disarming Voice L20, Tailwind L22, Air Cutter L25 | Fairy Wind L14→L1, Encore L17→L15, Follow Me L21→L17, Ancient Power L29→L27, Safeguard L37→L32 |
+| Yanmega | Defog L1, Leech Life L1, Feint L1, Twister L12, Wing Attack L15 | Sonic Boom L15→L10, U-turn L40→L35 |
 | Leafeon | Worry Seed L1, Jump Kick L1, Growl L1, Grassy Terrain L12, Double Kick L14, Bite L17, Bullet Seed L29, X-Scissor L48, Solar Beam L52 | Sand Attack L5→L4, Quick Attack L13→L6, Magical Leaf L20→L9, Leaf Blade L45→L37 |
 | Glaceon | Sheer Cold L1, Jump Kick L1, Growl L1, Powder Snow L9, Disable L12, Double Kick L14, Haze L22, Frost Breath L29, Yawn L35, Ice Beam L37, Freeze-Dry L48 | Sand Attack L5→L4, Quick Attack L13→L6 |
 | Gliscor | Wing Attack L18, Sky Uppercut L38, Earthquake L44, Sky Attack L59 | Quick Attack L13→L1, Sand Tomb L25→L10, Fury Cutter L16→L14, Screech L35→L24 |
 | Mamoswine | Icy Wind L16, Ice Shard L19, Take Down L26, Dig L35, Amnesia L51 | Mud-Slap L11→L8, Endure L14→L12 |
 | Porygon-Z | Curse L1, Imprison L1, Swift L10, Electroweb L18, Gravity L21, Trick L34, Foul Play L44 | Psybeam L7→L4, Agility L12→L7, Recover L18→L14, Signal Beam L29→L24, Embargo L34→L28, Discharge L40→L31, Tri Attack L50→L38, Lock-On L45→L41, Hyper Beam L67→L52 |
-| Gallade | Cross Chop L1, Double Kick L1, Brick Break L28, Sacred Sword L39, Zen Headbutt L46 | Wide Guard L23→L20 |
+| Gallade | Cross Chop L1, Double Kick L1 | Wide Guard L23→L20 |
 | Probopass | Heavy Slam L11, Shock Wave L17, Ancient Power L20, Flash Cannon L39, Iron Head L54 | Rock Throw L10→L1, Sandstorm L34→L33 |
-| Dusknoir | Snatch L37, Sucker Punch L44, Phantom Force L53, Drain Punch L58 | Astonish L9→L1, Foresight L14→L8, Pursuit L22→L11, Shadow Sneak L17→L14, Will-O-Wisp L25→L18, Hex L38→L21, Payback L49→L26, Curse L33→L29, Mean Look L46→L34, Shadow Ball L41→L40 |
-| Froslass | Trick L1, Icicle Spear L21, Frost Breath L26, Curse L49, Sheer Cold L58 | Hail L54→L15, Draining Kiss L23→L18, Captivate L41→L23, Ice Beam L44→L37, Blizzard L48→L47 |
+| Dusknoir | Snatch L37 | Astonish L9→L1, Foresight L14→L8, Pursuit L22→L11, Shadow Sneak L17→L14, Will-O-Wisp L25→L18, Hex L38→L21, Payback L49→L26, Curse L33→L29, Mean Look L46→L34, Shadow Ball L41→L40 |
+| Froslass | Trick L1, Icicle Spear L21, Frost Breath L26, Curse L49 | Hail L54→L15, Draining Kiss L23→L18, Captivate L41→L23, Ice Beam L44→L37, Blizzard L48→L47 |
 | Sylveon | Lucky Chant L1, Jump Kick L1, Confide L1, Double Kick L14, Bite L17, Wrap L25, Amnesia L32, Dazzling Gleam L37, Encore L48, Hyper Voice L52 | Sand Attack L5→L4, Quick Attack L13→L6, Swift L17→L12, Misty Terrain L29→L22 |
 | Mr. Mime |  | Role Play L43→L3, Meditate L8→L5, Double Slap L11→L10, Encore L18→L12, Reflect L22→L18, Light Screen L22→L18, Psybeam L25→L24, Substitute L29→L27, Recycle L32→L30, Trick L36→L32, Psychic L39→L36, Baton Pass L46→L43, Safeguard L50→L47 |
+| Sceptile |  | Pursuit L18→L10, False Swipe L51→L13, Dragon Breath L24→L21, Slash L33→L29, Detect L39→L38, Quick Guard L57→L48 |
 | Clamperl |  | Shell Smash L50→L40 |
 | Magnezone |  | Spark L19→L17, Screech L39→L19, Electro Ball L29→L22, Magnet Rise L53→L28, Discharge L43→L37, Gyro Ball L59→L45 |
 
 </details>
 
-Engine learnset caps may stop adds short of this list (never overflow); Legacy learnset adds never remove a move.
+Legacy learnset adds never remove a move. **Left out at this engine's learnset cap** (lowest-level adds kept): Venusaur Frenzy Plant L55, Charizard Outrage L48, Charizard Fire Blast L52, Charizard Blast Burn L55, Arbok Foul Play L48, Persian Hyper Beam L50, Golduck Power Gem L42, Dodrio Mega Kick L52, Dewgong Work Up L27, Dewgong Avalanche L44, Dewgong Blizzard L50, Muk Body Slam L37, Muk Pain Split L38, Muk Punishment L45, Muk Hammer Arm L52, Hypno Skill Swap L35, Hypno Zen Headbutt L38, Hypno Foul Play L42, Electrode Rain Dance L42, Electrode Nasty Plot L54, Electrode Refresh L59, Hitmonlee Bounce L43, Hitmonchan Power-Up Punch L7, Hitmonchan Karate Chop L25, Hitmonchan Dynamic Punch L36, Hitmonchan Dizzy Punch L39, Hitmonchan Submission L42, Hitmonchan Shadow Punch L47, Jolteon Zap Cannon L52, Flareon Play Rough L48, Flareon Fire Blast L52, Flareon Superpower L52, Mew Zen Headbutt L30, Meganium Giga Drain L26, Meganium Heal Pulse L42, Meganium Sunny Day L46, Meganium Flower Shield L54, Typhlosion Endure L47, Typhlosion Fire Blast L50, Noctowl Hyper Voice L41, Noctowl Defog L43, Ledian Giga Drain L36, Ledian Barrier L41, Ledian Me First L46, Ariados Electroweb L1, Ariados Fury Swipes L10, Ariados Poison Fang L13, Ariados Twineedle L18, Ariados Giga Drain L25, Ariados Psychic L30, Ariados Megahorn L43, Ariados Knock Off L44, Togetic Air Cutter L25, Togetic Tri Attack L39, Togetic Defog L47, Togetic Soft-Boiled L50, Xatu Drill Peck L40, Xatu Morning Sun L49, Ampharos Tail Glow L62, Forretress Pin Missile L1, Forretress Mega Drain L15, Forretress Steamroller L32, Forretress Spike Cannon L33, Granbull Heal Bell L31, Granbull Take Down L32, Granbull Super Fang L34, Granbull Crunch L39, Granbull Thrash L44, Granbull Double-Edge L47, Qwilfish Sludge Bomb L45, Magcargo Earthquake L50, Donphan Curse L52, Hitmontop Low Sweep L15, Hitmontop Seismic Toss L22, Hitmontop Storm Throw L28, Hitmontop Dig L29, Hitmontop Dynamic Punch L36, Hitmontop Sucker Punch L42, Hitmontop Iron Tail L51, Grovyle Dual Chop L36, Grovyle Extreme Speed L41, Grovyle Dragon Pulse L54, Sceptile Extreme Speed L1, Sceptile Fake Out L5, Sceptile Vine Whip L10, Sceptile Razor Leaf L15, Sceptile Astonish L16, Sceptile Growth L18, Sceptile Leaf Tornado L24, Sceptile Focus Energy L26, Sceptile Solar Beam L51, Mightyena Take Down L27, Mightyena Super Fang L39, Mightyena Double-Edge L43, Mightyena Torment L46, Pelipper Air Slash L36, Ninjask Air Cutter L34, Ninjask Acrobatics L34, Ninjask Metal Claw L38, Ninjask Quick Guard L50, Exploud Work Up L22, Exploud Outrage L49, Skitty Mimic L43, Skitty Wish L47, Delcatty Play Rough L30, Delcatty Encore L32, Delcatty Hyper Voice L34, Delcatty Moonblast L42, Delcatty Mimic L43, Delcatty Wish L47, Lairon Earthquake L51, Lairon Head Smash L56, Aggron Autotomize L44, Aggron Earthquake L51, Aggron Head Smash L56, Medicham Jump Kick L22, Medicham Rolling Kick L23, Medicham Extrasensory L29, Medicham Drain Punch L32, Plusle Fake Out L30, Plusle Extreme Speed L37, Plusle Volt Tackle L48, Minun Thunderbolt L28, Minun Magnetic Flux L28, Minun Trick L34, Minun Wish L37, Minun Volt Tackle L48, Vibrava Dragon Rush L55, Vibrava Boomburst L59, Flygon Bug Buzz L44, Flygon Hyper Beam L55, Flygon Dragon Rush L55, Flygon Boomburst L59, Cacturne Dark Pulse L37, Altaria Feather Dance L28, Altaria Heal Bell L29, Altaria Dragon Claw L42, Baltoy Recover L53, Claydol Mud Shot L19, Claydol Psychic L36, Claydol Zen Headbutt L41, Claydol Earthquake L42, Claydol Recover L53, Kecleon Psychic L37, Kecleon Double-Edge L44, Shuppet Destiny Bond L56, Banette Astonish L14, Banette Revenge L25, Banette Substitute L34, Banette Shadow Claw L37, Banette Destiny Bond L50, Dusclops Snatch L37, Dusclops Sucker Punch L44, Dusclops Phantom Force L53, Chimecho Psyshock L20, Chimecho Psychic L38, Chimecho Wish L38, Chimecho Magic Room L44, Chimecho Hyper Voice L47, Walrein Frost Breath L29, Walrein Dive L33, Walrein Avalanche L40, Walrein Hydro Pump L47, Slaking Double-Edge L50, Slaking Giga Impact L65, Togekiss Tri Attack L45, Togekiss Defog L47, Togekiss Soft-Boiled L50, Yanmega Supersonic L20, Yanmega Signal Beam L24, Yanmega Air Cutter L26, Yanmega Slash L28, Yanmega Acrobatics L49, Gallade Brick Break L28, Gallade Sacred Sword L39, Gallade Zen Headbutt L46, Dusknoir Sucker Punch L44, Dusknoir Phantom Force L53, Dusknoir Drain Punch L58, Froslass Sheer Cold L58.
 
-### Planned: evolution changes (16)
+### evolution changes (16)
 
 - Poliwag → Poliwhirl: level 25 → 18 (yellow)
 - Goldeen → Seaking: level 33 → 26 (xy)

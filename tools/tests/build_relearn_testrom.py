@@ -24,16 +24,22 @@ def main():
     lvctl = "--anylevel-control" in sys.argv
     src = ROOT / "build" / "seaglass_cm.gba"
     if control or lvctl:
-        keep = {f: f.read_bytes() for f in (src, src.with_suffix(".bps")) if f.exists()}
+        keep = {f: f.read_bytes() for f in (src, src.with_suffix(".bps"), ROOT / "build" / "seaglass_cm_nolegacy.gba") if f.exists()}
         subprocess.run([sys.executable, str(ROOT / "tools" / "inject_character_mode.py")], check=True, cwd=ROOT,
-                       env=dict(os.environ, **({"CM_NO_ANYLEVEL": "1"} if lvctl else {"CM_NO_EGGRELEARN": "1"})),
+                       env=dict(os.environ, **({"CM_NO_ANYLEVEL": "1"} if lvctl else {"CM_NO_EGGRELEARN": "1", "CM_NO_LEGACY": "1"})),
                        stdout=subprocess.DEVNULL)
+        # Legacy pass (2026-11-28): the --control build is also CM_NO_LEGACY. Its pinned "vanilla count = 0" is about the
+        # savestate lead's own learnset; Legacy adds a move below the lead's level (count 1), so without Legacy the control
+        # keeps measuring only the egg-move hook. CM_NO_LEGACY writes build/seaglass_cm_nolegacy.gba, not the shipping name.
+        if control:
+            src = ROOT / "build" / "seaglass_cm_nolegacy.gba"
         d = bytearray(src.read_bytes())
+        src = ROOT / "build" / "seaglass_cm.gba"
         # the control injection also rewrote the ELF/symbols/report in build/: rebuild the shipping set so later checks
         # never read the control's (verify_artifacts did once, 2026-10-24); then the ROM + BPS bytes are restored as before
         subprocess.run([sys.executable, str(ROOT / "tools" / "inject_character_mode.py")], check=True, cwd=ROOT,
                        stdout=subprocess.DEVNULL)
-        for f, b in keep.items():                   # the shipping ROM + BPS stay the shipping ones
+        for f, b in keep.items():                   # the shipping ROM + BPS (and the Legacy control) stay as they were
             f.write_bytes(b)
     else:
         d = bytearray(src.read_bytes())

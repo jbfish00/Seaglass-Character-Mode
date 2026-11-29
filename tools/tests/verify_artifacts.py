@@ -364,6 +364,9 @@ def main():
     ok(hashlib.sha1(rt).digest() == hashlib.sha1(patched).digest(),
        "flips-apply == built ROM byte-identical")
     tmp.unlink(missing_ok=True)
+    sys.path.insert(0, str(ROOT / "tools"))   # Pokemon Legacy (2026-11-28): the checks below pin every CM byte; Legacy's
+    import legacy                              # are checked by tools/tests/check_legacy.py, so check the Legacy-off view
+    patched = legacy.legacy_off_view(patched)
 
 
     _spr_blobs = (ROOT / "tools" / "character_mode" / "cm_sprite_blobs.bin").read_bytes() if (ROOT / "tools" / "character_mode" / "cm_sprite_blobs.bin").is_file() else b""

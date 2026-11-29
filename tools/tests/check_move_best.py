@@ -33,6 +33,9 @@ def check(base, built):
 def main():
     a = [x for x in sys.argv[1:] if not x.startswith("--")]
     built = bytearray(Path(a[0] if a else ROOT / "build" / "seaglass_cm.gba").read_bytes())
+    sys.path.insert(0, str(ROOT / "tools"))   # Pokemon Legacy (2026-11-28): the checks below pin every CM byte; Legacy's
+    import legacy                              # are checked by tools/tests/check_legacy.py, so check the Legacy-off view
+    built = legacy.legacy_off_view(built)
     base = BASE.read_bytes()
     # Behaviour cards (2026-11-25) own a few move-table bits (Double-Edge recoil, Minimize punish, ignoresSubstitute on
     # sound moves); tests/check_behaviour_exp.py checks them. When the built ROM carries them they are folded into the

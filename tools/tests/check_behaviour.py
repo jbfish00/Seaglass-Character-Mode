@@ -149,6 +149,9 @@ def main():
     sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))   # expansion-kit keeps bpatch in kit/tools
     import bpatch
     shipped = bytearray(Path(a[2] if len(a) > 2 else root / "build" / ("%s_cm.gba" % h)).read_bytes())
+    sys.path.insert(0, str(root / "tools"))   # Pokemon Legacy (2026-11-28): the checks below pin every CM byte; Legacy's
+    import legacy                              # are checked by tools/tests/check_legacy.py, so check the Legacy-off view
+    shipped = legacy.legacy_off_view(shipped)
     control = bytearray(Path(a[3] if len(a) > 3 else root / "build" / ("%s_cm_nobeh.gba" % h)).read_bytes())
     cards = bpatch.load(root / "tools" / "character_mode" / "behaviour_cards.json")
     rc = 0
