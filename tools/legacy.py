@@ -26,6 +26,10 @@ LEGACY_BLOCK, LEGACY_BLOCK_END = 0x08F70000, 0x08F9F000
 COMPAT_BLOCK, COMPAT_BLOCK_END = 0x08F88000, 0x08F9E000
 COMPAT_PATH = ROOT / "tools/character_mode/legacy_compat.json"
 CONTROL_COMPAT = ROOT / "build/seaglass_cm_nocompat.gba"
+# Legacy form / Mega stat rows (2026-11-29): tools/character_mode/legacy_forms.json, legacypatch.apply_forms after compat.
+# CM_NO_LEGACY_FORMS=1 builds the control (seaglass_cm_noforms.gba = the compat release).
+FORMS_PATH = ROOT / "tools/character_mode/legacy_forms.json"
+CONTROL_FORMS = ROOT / "build/seaglass_cm_noforms.gba"
 CAP = 29
 EXPECT = dict(moves=217, stats=300, abilities=123, evo_lower=10, evo_add=6, learn_species=410, capped=180)     # pinned 2026-11-28 (report counts)
 
@@ -101,6 +105,16 @@ def compat_apply(data, splice=None):
     return rep
 
 
+def forms_rows():
+    return json.loads(FORMS_PATH.read_text())["rows"] if FORMS_PATH.exists() else []
+
+
+def forms_apply(data):
+    """The form tier on `data` (after compat): each row checked before the first write. Returns the row count."""
+    import legacypatch
+    return legacypatch.apply_forms(data, forms_rows(), geom(bytes(data)), json.loads(SL_PATH.read_text()))
+
+
 def _replay(ctl, compat):
     import importlib, sys
     sys.path.insert(0, str(ROOT / "tools"))
@@ -159,6 +173,12 @@ def legacy_off_view(shipped):
         Dc = _diff(work, wc)
         if Dc and all(shipped[i] == wc[i] for i in Dc):
             work = wc
+            if FORMS_PATH.exists():          # the form tier (2026-11-29) stacks on compat the same way
+                wf = bytearray(work)
+                forms_apply(wf)
+                Df = _diff(work, wf)
+                if Df and all(shipped[i] == wf[i] for i in Df):
+                    work = wf
     D = [i for c in range(0, len(ctl), 4096) if ctl[c:c + 4096] != work[c:c + 4096]
          for i in range(c, min(c + 4096, len(ctl))) if ctl[i] != work[i]]
     on = sum(shipped[i] == work[i] for i in D)

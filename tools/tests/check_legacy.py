@@ -74,6 +74,8 @@ def main():
     # CM_NO_COMPAT control's values so this check sees the Legacy release's species records
     built = legacy.compat_off_view(bytearray((out / "seaglass_cm.gba").read_bytes())) if legacy.CONTROL_COMPAT.exists() \
         else bytearray((out / "seaglass_cm.gba").read_bytes())
+    # the form tier (2026-11-29, check_forms.py): its stat bytes put back to their `from` (only where they read `to`)
+    built = LP.forms_off_view(built, legacy.forms_rows(), legacy.geom(bytes(built)))
     ctl = bytes(legacy.CONTROL.read_bytes())
     rep = json.loads((out / "legacy_report.json").read_text())
     bad = check(ctl, built, rep)

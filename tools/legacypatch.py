@@ -467,3 +467,61 @@ def verify(base, built, slice_, geom, item_usable=None, kit_evo=()):
         if any(got[i][0] > got[i + 1][0] for i in range(len(got) - 1)) and sp in want:
             bad.append("learnset %d not sorted by level" % sp)
     return bad
+
+
+# ---- Legacy form / Mega stat rows (2026-11-29): LEGACY_FORMS_MANIFEST.json[hack]["rows"], same {hack_id, field, from, to}
+# shape as the base tier's stats rows, on the form's own species slot.
+def _form_offsets(rows, geom):
+    S, W = geom['stats_at'] - GBA, geom['stats_width']
+    return [S + geom['stats_stride'] * r['hack_id'] + W * STAT_KEYS.index(r['field']) for r in rows]
+
+
+def apply_forms(rom, rows, geom, base_slice=None):
+    """Check every row before the first write (its `from` reads in the ROM, no (slot, field) twice, not a byte the base
+    tier's stats rows write, a slot below n_species), then write the `to` values. Returns the row count."""
+    W = geom['stats_width']
+    fmt = '<B' if W == 1 else '<H'
+    offs = _form_offsets(rows, geom)
+    assert len(set(offs)) == len(offs), "a form (slot, field) appears twice"
+    base = set(_form_offsets(base_slice['stats'], geom)) if base_slice else set()
+    for r, o in zip(rows, offs):
+        assert 0 < r['hack_id'] < geom['n_species'], "form row slot %d out of range" % r['hack_id']
+        assert o not in base, "form row %s #%d %s is a base-tier byte" % (r['species'], r['hack_id'], r['field'])
+        cur = struct.unpack_from(fmt, rom, o)[0]
+        assert cur == r['from'], "form %s #%d %s: ROM %d, row %d" % (r['species'], r['hack_id'], r['field'], cur, r['from'])
+        assert 0 < r['to'] < (256 if W == 1 else 65536) and r['to'] != r['from'], r   # a card 'apply' may lower (base tier)
+    for r, o in zip(rows, offs):
+        struct.pack_into(fmt, rom, o, r['to'])
+    return len(rows)
+
+
+def verify_forms(control, built, rows, geom):
+    """Failures: each row reads `from` in the control and `to` in the build; no other byte of the stats table differs."""
+    bad = []
+    W = geom['stats_width']
+    fmt = '<B' if W == 1 else '<H'
+    offs = _form_offsets(rows, geom)
+    for r, o in zip(rows, offs):
+        c, b = struct.unpack_from(fmt, control, o)[0], struct.unpack_from(fmt, built, o)[0]
+        if c != r['from'] or b != r['to']:
+            bad.append("form %s #%d %s: control %d / built %d (want %d -> %d)" % (r['species'], r['hack_id'], r['field'], c, b,
+                                                                                   r['from'], r['to']))
+    own = {o + k for o in offs for k in range(W)}
+    S = geom['stats_at'] - GBA
+    for o in range(S, S + geom['stats_stride'] * geom['n_species']):
+        if control[o] != built[o] and o not in own:
+            bad.append("stats table byte %#x changed outside the form rows" % (o + GBA))
+            break
+    return bad
+
+
+def forms_off_view(built, rows, geom):
+    """For the checkers written before the form tier: a copy of `built` with every form row's byte(s) put back to its
+    `from`, only where the ROM holds the row's `to` (a ROM without the tier passes through; a wrong value stays visible)."""
+    W = geom['stats_width']
+    fmt = '<B' if W == 1 else '<H'
+    view = bytearray(built)
+    for r, o in zip(rows, _form_offsets(rows, geom)):
+        if struct.unpack_from(fmt, view, o)[0] == r['to']:
+            struct.pack_into(fmt, view, o, r['from'])
+    return view

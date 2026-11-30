@@ -1601,6 +1601,12 @@ def main():
             (BUILD / "compat_report.json").write_text(json.dumps(_cp, indent=1))
             print("Legacy compat: %(teach_set)d teachable adds (%(teach_untaught)d rows untaught), %(egg_add)d egg moves "
                   "(%(egg_capped)d capped), %(pointers)d pointers, %(block_used)d B" % _cp)
+        # Legacy form / Mega stat rows (2026-11-29), after compat (also in the CM_NO_COMPAT control: each control drops only
+        # its own tier). CM_NO_LEGACY_FORMS=1: control (seaglass_cm_noforms.gba = the compat release).
+        if os.environ.get("CM_NO_LEGACY_FORMS") == "1":
+            out_rom = BUILD / "seaglass_cm_noforms.gba"
+        elif legacy.FORMS_PATH.exists():
+            print("Legacy forms: %d rows" % legacy.forms_apply(data))
         print("Legacy: %(moves)d moves, %(stats)d stats, %(abilities)d abilities, %(evo_lower)d+%(evo_add)d evolutions, "
               "%(learn_species)d learnsets (+%(learn_shared)d forms), %(block_used)d B in the block, cap %(cap)d" % _lg
               + ", %d adds capped" % len(_lg["learn_capped"]))

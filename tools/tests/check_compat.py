@@ -43,6 +43,12 @@ def check(ctl, built, rep, rows, g, taught):
 
 def main():
     built = bytearray((ROOT / "build" / ("%s_cm.gba" % HACK)).read_bytes())
+    bp_ = ROOT / "build" / ("%s_cm.gba" % HACK)
+    if not legacy.CONTROL_COMPAT.exists() or legacy.CONTROL_COMPAT.stat().st_mtime < bp_.stat().st_mtime:
+        # a control older than the build is another tree (2026-11-29: the form tier landed after it): rebuild it
+        import os, subprocess
+        subprocess.run([sys.executable, "-I", str(ROOT / "tools/inject_character_mode.py")], cwd=ROOT,
+                       env=dict(os.environ, CM_NO_COMPAT="1"), check=True, capture_output=True)
     ctl = bytearray(legacy.CONTROL_COMPAT.read_bytes())
     rep = json.loads((ROOT / "build/compat_report.json").read_text())
     rows = json.loads(legacy.COMPAT_PATH.read_text())

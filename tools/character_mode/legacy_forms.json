@@ -1,0 +1,65 @@
+{
+"source": "game_plans/legacy_balance_2026-11-26/LEGACY_FORMS_MANIFEST.json[seaglass] (copied 2026-11-29)",
+"rows": [
+{
+"species": "Castform",
+"form": "Sunny (named)",
+"hack_id": 1051,
+"field": "speed",
+"from": 80,
+"to": 95,
+"why": "hack-custom: higher of each (user)"
+},
+{
+"species": "Castform",
+"form": "Sunny (named)",
+"hack_id": 1051,
+"field": "specialAttack",
+"from": 80,
+"to": 90,
+"why": "hack-custom: higher of each (user)"
+},
+{
+"species": "Castform",
+"form": "Rainy (named)",
+"hack_id": 1052,
+"field": "speed",
+"from": 80,
+"to": 95,
+"why": "hack-custom: higher of each (user)"
+},
+{
+"species": "Castform",
+"form": "Rainy (named)",
+"hack_id": 1052,
+"field": "specialAttack",
+"from": 80,
+"to": 90,
+"why": "hack-custom: higher of each (user)"
+},
+{
+"species": "Castform",
+"form": "Snowy (named)",
+"hack_id": 1053,
+"field": "speed",
+"from": 80,
+"to": 95,
+"why": "hack-custom: higher of each (user)"
+},
+{
+"species": "Castform",
+"form": "Snowy (named)",
+"hack_id": 1053,
+"field": "specialAttack",
+"from": 80,
+"to": 90,
+"why": "hack-custom: higher of each (user)"
+}
+],
+"not_legacy": [],
+"skipped": [
+"Blaziken #257: base tier edited it",
+"Castform #351: base tier edited it",
+"Banette #354: base tier edited it"
+]
+}
