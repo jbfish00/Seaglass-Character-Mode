@@ -1,0 +1,116 @@
+{
+ "hack": "seaglass",
+ "engine": "1.9.2",
+ "rows": [
+  {
+   "hack_move_id": 11,
+   "move": "Vise Grip",
+   "power": 55,
+   "effect_from": 1,
+   "effect_to": 1,
+   "n_from": 0,
+   "n_to": 1,
+   "ptr_from": 0,
+   "array_from": "",
+   "array_to": "16000014",
+   "why": "Legacy (ruling 4, recommended): atk_minus_1 20%"
+  },
+  {
+   "hack_move_id": 21,
+   "move": "Slam",
+   "power": 80,
+   "effect_from": 1,
+   "effect_to": 1,
+   "n_from": 0,
+   "n_to": 1,
+   "ptr_from": 0,
+   "array_from": "",
+   "array_to": "0900000a",
+   "why": "Legacy (ruling 4, recommended): flinch 10%"
+  },
+  {
+   "hack_move_id": 304,
+   "move": "Hyper Voice",
+   "power": 100,
+   "effect_from": 1,
+   "effect_to": 1,
+   "n_from": 0,
+   "n_to": 1,
+   "ptr_from": 0,
+   "array_from": "",
+   "array_to": "0800001e",
+   "why": "Legacy (ruling 4, recommended): confusion 30%"
+  },
+  {
+   "hack_move_id": 408,
+   "move": "Power Gem",
+   "power": 80,
+   "effect_from": 1,
+   "effect_to": 1,
+   "n_from": 0,
+   "n_to": 1,
+   "ptr_from": 0,
+   "array_from": "",
+   "array_to": "1a000014",
+   "why": "Legacy (ruling 4, recommended): sp_def_minus_1 20%"
+  },
+  {
+   "hack_move_id": 130,
+   "move": "Skull Bash",
+   "power": 150,
+   "effect_from": 58,
+   "effect_to": 1,
+   "n_from": 1,
+   "n_to": 1,
+   "ptr_from": 141325456,
+   "array_from": "10000500",
+   "array_to": "10000100",
+   "why": "Legacy (ruling 4, recommended): one turn"
+  },
+  {
+   "hack_move_id": 143,
+   "move": "Sky Attack",
+   "power": 200,
+   "effect_from": 58,
+   "effect_to": 1,
+   "n_from": 1,
+   "n_to": 1,
+   "ptr_from": 141326272,
+   "array_from": "0900001e",
+   "array_to": "0900001e",
+   "why": "Legacy (ruling 4, recommended): one turn"
+  },
+  {
+   "hack_move_id": 13,
+   "move": "Razor Wind",
+   "power": 80,
+   "effect_from": 58,
+   "effect_to": 1,
+   "n_from": 0,
+   "n_to": 1,
+   "ptr_from": 0,
+   "array_from": "",
+   "array_to": "0e000000",
+   "why": "Legacy (ruling 4, recommended): one turn, wraps like Bind"
+  }
+ ],
+ "keep": [
+  {
+   "move": "Crunch",
+   "why": "kept (already right, or the recommendation)"
+  },
+  {
+   "move": "Dizzy Punch",
+   "why": "kept (already right, or the recommendation)"
+  },
+  {
+   "move": "Rock Slide",
+   "why": "kept (already right, or the recommendation)"
+  },
+  {
+   "move": "Egg Bomb",
+   "why": "kept (already right, or the recommendation)"
+  }
+ ],
+ "source": "move_effects_exp.py (user ruling 2026-11-30)"
+}

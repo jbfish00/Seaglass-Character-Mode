@@ -33,6 +33,11 @@ def check(base, built):
 def main():
     a = [x for x in sys.argv[1:] if not x.startswith("--")]
     built = bytearray(Path(a[0] if a else ROOT / "build" / "seaglass_cm.gba").read_bytes())
+    fxb = []
+    fx = ROOT / "tools/character_mode/legacy_effects.json"       # Legacy move-effect rows (2026-12-03): tools/tests/check_effects.py owns them
+    if fx.exists() and "_noeffects" not in str(a[0] if a else ""):
+        import effectspatch
+        built, fxb = effectspatch.mask(built, TABLE, json.load(fx.open())["rows"], GEOM)
     sys.path.insert(0, str(ROOT / "tools"))   # Pokemon Legacy (2026-11-28): the checks below pin every CM byte; Legacy's
     import legacy                              # are checked by tools/tests/check_legacy.py, so check the Legacy-off view
     built = legacy.legacy_off_view(built)
@@ -50,6 +55,7 @@ def main():
             base[o:o + len(e["to"]) // 2] = bytes.fromhex(e["to"])
         base = bytes(base)
     bad, todo = check(base, built)
+    bad = fxb + bad
     for b in bad[:20]:
         print("FAIL", b)
     print(f"move edits checked: {len(todo)} applied, {len(bad)} failures (want 0)")

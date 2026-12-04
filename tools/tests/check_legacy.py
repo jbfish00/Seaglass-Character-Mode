@@ -77,6 +77,18 @@ def main():
     # the form tier (2026-11-29, check_forms.py): its stat bytes put back to their `from` (only where they read `to`)
     built = LP.forms_off_view(built, legacy.forms_rows(), legacy.geom(bytes(built)))
     ctl = bytes(legacy.CONTROL.read_bytes())
+    # the move-effects tier (2026-12-03, check_effects.py owns it): a changed effect array lives in the move-array pool,
+    # outside the move table; put the array the built record points at back to the control's bytes there
+    fx = ROOT / "tools/character_mode/legacy_effects.json"
+    if fx.exists():
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        from check_move_best import TABLE, GEOM
+        for x in json.load(fx.open())["rows"]:
+            if x["array_to"] != x["array_from"]:
+                p = struct.unpack_from("<I", built, TABLE + GEOM["stride"] * x["hack_move_id"] + GEOM["effptr"])[0] - GBA
+                if 0 <= p < len(built):
+                    n = len(x["array_to"]) // 2
+                    built[p:p + n] = ctl[p:p + n]
     rep = json.loads((out / "legacy_report.json").read_text())
     bad = check(ctl, built, rep)
     for b in bad[:20]:

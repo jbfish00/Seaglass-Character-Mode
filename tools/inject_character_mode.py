@@ -1607,6 +1607,17 @@ def main():
             out_rom = BUILD / "seaglass_cm_noforms.gba"
         elif legacy.FORMS_PATH.exists():
             print("Legacy forms: %d rows" % legacy.forms_apply(data))
+        # Legacy move-effect rows (user ruling 2026-11-30, recommended verdicts), after forms (each control drops only its own
+        # tier): tools/effectspatch.py on the move records (every row checked first). CM_NO_LEGACY_EFFECTS=1: control
+        # (seaglass_cm_noeffects.gba = the forms release).
+        if os.environ.get("CM_NO_LEGACY_EFFECTS") == "1":
+            out_rom = BUILD / "seaglass_cm_noeffects.gba"
+        elif (ROOT / "tools/character_mode/legacy_effects.json").exists():
+            import effectspatch
+            _fx = json.loads((ROOT / "tools/character_mode/legacy_effects.json").read_text())["rows"]
+            _look, _st = effectspatch.pool(data, MOVE_TABLE - 0x08000000, MOVE_GEOM)
+            effectspatch.apply(data, MOVE_TABLE - 0x08000000, _fx, MOVE_GEOM, _look)
+            print("Legacy move effects: %d rows (%d new effect arrays)" % (len(_fx), len(_st["made"])))
         print("Legacy: %(moves)d moves, %(stats)d stats, %(abilities)d abilities, %(evo_lower)d+%(evo_add)d evolutions, "
               "%(learn_species)d learnsets (+%(learn_shared)d forms), %(block_used)d B in the block, cap %(cap)d" % _lg
               + ", %d adds capped" % len(_lg["learn_capped"]))
