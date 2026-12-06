@@ -41,6 +41,8 @@ H.onFrame(function(f)
     else
         H.clearFlag(0x2B0)
     end
+    -- Solo Mode (2026-12-05): SOLO=<species> sets VAR_SOLO 0x40E0 (CM off): every throw is a sure catch (ruling 6)
+    if os.getenv("SOLO") then H.setVar(0x40E0, tonumber(os.getenv("SOLO"))) end
     H.log(string.format("CM %s char=%d seed=%d partyCount=%d", CM_ON and "ON" or "OFF",
         H.getVar(0x40E4), SEED, emu:read8(PARTY_COUNT)))
 end)

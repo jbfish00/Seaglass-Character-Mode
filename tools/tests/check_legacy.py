@@ -72,8 +72,10 @@ def main():
     out = ROOT / "build"
     # the compat tier (2026-11-29, tools/tests/check_compat.py) stacks on Legacy: its bytes are put back to the
     # CM_NO_COMPAT control's values so this check sees the Legacy release's species records
-    built = legacy.compat_off_view(bytearray((out / "seaglass_cm.gba").read_bytes())) if legacy.CONTROL_COMPAT.exists() \
-        else bytearray((out / "seaglass_cm.gba").read_bytes())
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import check_solo                          # Solo Mode (2026-12-05) is newer: the shipping ROM with Solo undone
+    _ship = check_solo.solo_off_view((out / "seaglass_cm.gba").read_bytes())
+    built = legacy.compat_off_view(bytearray(_ship)) if legacy.CONTROL_COMPAT.exists() else bytearray(_ship)
     # the form tier (2026-11-29, check_forms.py): its stat bytes put back to their `from` (only where they read `to`)
     built = LP.forms_off_view(built, legacy.forms_rows(), legacy.geom(bytes(built)))
     ctl = bytes(legacy.CONTROL.read_bytes())

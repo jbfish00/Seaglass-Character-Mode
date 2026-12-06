@@ -1,0 +1,10617 @@
+{
+"rom": "rom/seaglass v3.0.gba",
+"layout": {
+"table": "0x88f0780",
+"stride": 208,
+"name_off": 44,
+"regional_dex_off": 58,
+"evolutions_off": 152,
+"evo_entry_stride": 8
+},
+"species": [
+{
+"id": 0,
+"name": "??????????",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1,
+"name": "Bulbasaur",
+"natdex": 1,
+"evos": [
+{
+"method": 4,
+"param": 16,
+"target": 2
+}
+]
+},
+{
+"id": 2,
+"name": "Ivysaur",
+"natdex": 2,
+"evos": [
+{
+"method": 4,
+"param": 32,
+"target": 3
+}
+]
+},
+{
+"id": 3,
+"name": "Venusaur",
+"natdex": 3,
+"evos": []
+},
+{
+"id": 4,
+"name": "Charmander",
+"natdex": 4,
+"evos": [
+{
+"method": 4,
+"param": 16,
+"target": 5
+}
+]
+},
+{
+"id": 5,
+"name": "Charmeleon",
+"natdex": 5,
+"evos": [
+{
+"method": 4,
+"param": 36,
+"target": 6
+}
+]
+},
+{
+"id": 6,
+"name": "Charizard",
+"natdex": 6,
+"evos": []
+},
+{
+"id": 7,
+"name": "Squirtle",
+"natdex": 7,
+"evos": [
+{
+"method": 4,
+"param": 16,
+"target": 8
+}
+]
+},
+{
+"id": 8,
+"name": "Wartortle",
+"natdex": 8,
+"evos": [
+{
+"method": 4,
+"param": 36,
+"target": 9
+}
+]
+},
+{
+"id": 9,
+"name": "Blastoise",
+"natdex": 9,
+"evos": []
+},
+{
+"id": 10,
+"name": "Caterpie",
+"natdex": 10,
+"evos": [
+{
+"method": 4,
+"param": 7,
+"target": 11
+}
+]
+},
+{
+"id": 11,
+"name": "Metapod",
+"natdex": 11,
+"evos": [
+{
+"method": 4,
+"param": 10,
+"target": 12
+}
+]
+},
+{
+"id": 12,
+"name": "Butterfree",
+"natdex": 12,
+"evos": []
+},
+{
+"id": 13,
+"name": "Weedle",
+"natdex": 13,
+"evos": [
+{
+"method": 4,
+"param": 7,
+"target": 14
+}
+]
+},
+{
+"id": 14,
+"name": "Kakuna",
+"natdex": 14,
+"evos": [
+{
+"method": 4,
+"param": 10,
+"target": 15
+}
+]
+},
+{
+"id": 15,
+"name": "Beedrill",
+"natdex": 15,
+"evos": []
+},
+{
+"id": 16,
+"name": "Pidgey",
+"natdex": 16,
+"evos": [
+{
+"method": 4,
+"param": 18,
+"target": 17
+}
+]
+},
+{
+"id": 17,
+"name": "Pidgeotto",
+"natdex": 17,
+"evos": [
+{
+"method": 4,
+"param": 36,
+"target": 18
+}
+]
+},
+{
+"id": 18,
+"name": "Pidgeot",
+"natdex": 18,
+"evos": []
+},
+{
+"id": 19,
+"name": "Rattata",
+"natdex": 19,
+"evos": [
+{
+"method": 4,
+"param": 20,
+"target": 20
+}
+]
+},
+{
+"id": 20,
+"name": "Raticate",
+"natdex": 20,
+"evos": []
+},
+{
+"id": 21,
+"name": "Spearow",
+"natdex": 21,
+"evos": [
+{
+"method": 4,
+"param": 20,
+"target": 22
+}
+]
+},
+{
+"id": 22,
+"name": "Fearow",
+"natdex": 22,
+"evos": []
+},
+{
+"id": 23,
+"name": "Ekans",
+"natdex": 23,
+"evos": [
+{
+"method": 4,
+"param": 22,
+"target": 24
+}
+]
+},
+{
+"id": 24,
+"name": "Arbok",
+"natdex": 24,
+"evos": []
+},
+{
+"id": 25,
+"name": "Pikachu",
+"natdex": 26,
+"evos": [
+{
+"method": 7,
+"param": 213,
+"target": 26
+}
+]
+},
+{
+"id": 26,
+"name": "Raichu",
+"natdex": 27,
+"evos": []
+},
+{
+"id": 27,
+"name": "Sandshrew",
+"natdex": 28,
+"evos": [
+{
+"method": 4,
+"param": 22,
+"target": 28
+}
+]
+},
+{
+"id": 28,
+"name": "Sandslash",
+"natdex": 29,
+"evos": []
+},
+{
+"id": 29,
+"name": "Nidoran\u2640",
+"natdex": 30,
+"evos": [
+{
+"method": 4,
+"param": 16,
+"target": 30
+}
+]
+},
+{
+"id": 30,
+"name": "Nidorina",
+"natdex": 31,
+"evos": [
+{
+"method": 7,
+"param": 217,
+"target": 31
+}
+]
+},
+{
+"id": 31,
+"name": "Nidoqueen",
+"natdex": 32,
+"evos": []
+},
+{
+"id": 32,
+"name": "Nidoran\u2642",
+"natdex": 33,
+"evos": [
+{
+"method": 4,
+"param": 16,
+"target": 33
+}
+]
+},
+{
+"id": 33,
+"name": "Nidorino",
+"natdex": 34,
+"evos": [
+{
+"method": 7,
+"param": 217,
+"target": 34
+}
+]
+},
+{
+"id": 34,
+"name": "Nidoking",
+"natdex": 35,
+"evos": []
+},
+{
+"id": 35,
+"name": "Clefairy",
+"natdex": 37,
+"evos": [
+{
+"method": 7,
+"param": 217,
+"target": 36
+}
+]
+},
+{
+"id": 36,
+"name": "Clefable",
+"natdex": 38,
+"evos": []
+},
+{
+"id": 37,
+"name": "Vulpix",
+"natdex": 39,
+"evos": [
+{
+"method": 7,
+"param": 211,
+"target": 38
+}
+]
+},
+{
+"id": 38,
+"name": "Ninetales",
+"natdex": 40,
+"evos": []
+},
+{
+"id": 39,
+"name": "Jigglypuff",
+"natdex": 42,
+"evos": [
+{
+"method": 7,
+"param": 217,
+"target": 40
+}
+]
+},
+{
+"id": 40,
+"name": "Wigglytuff",
+"natdex": 43,
+"evos": []
+},
+{
+"id": 41,
+"name": "Zubat",
+"natdex": 44,
+"evos": [
+{
+"method": 4,
+"param": 22,
+"target": 42
+}
+]
+},
+{
+"id": 42,
+"name": "Golbat",
+"natdex": 45,
+"evos": [
+{
+"method": 1,
+"param": 0,
+"target": 169
+}
+]
+},
+{
+"id": 43,
+"name": "Oddish",
+"natdex": 47,
+"evos": [
+{
+"method": 4,
+"param": 21,
+"target": 44
+}
+]
+},
+{
+"id": 44,
+"name": "Gloom",
+"natdex": 48,
+"evos": [
+{
+"method": 7,
+"param": 214,
+"target": 45
+},
+{
+"method": 7,
+"param": 216,
+"target": 182
+}
+]
+},
+{
+"id": 45,
+"name": "Vileplume",
+"natdex": 49,
+"evos": []
+},
+{
+"id": 46,
+"name": "Paras",
+"natdex": 51,
+"evos": [
+{
+"method": 4,
+"param": 24,
+"target": 47
+}
+]
+},
+{
+"id": 47,
+"name": "Parasect",
+"natdex": 52,
+"evos": []
+},
+{
+"id": 48,
+"name": "Venonat",
+"natdex": 53,
+"evos": [
+{
+"method": 4,
+"param": 31,
+"target": 49
+}
+]
+},
+{
+"id": 49,
+"name": "Venomoth",
+"natdex": 54,
+"evos": []
+},
+{
+"id": 50,
+"name": "Diglett",
+"natdex": 55,
+"evos": [
+{
+"method": 4,
+"param": 26,
+"target": 51
+}
+]
+},
+{
+"id": 51,
+"name": "Dugtrio",
+"natdex": 56,
+"evos": []
+},
+{
+"id": 52,
+"name": "Meowth",
+"natdex": 57,
+"evos": [
+{
+"method": 4,
+"param": 28,
+"target": 53
+}
+]
+},
+{
+"id": 53,
+"name": "Persian",
+"natdex": 58,
+"evos": []
+},
+{
+"id": 54,
+"name": "Psyduck",
+"natdex": 59,
+"evos": [
+{
+"method": 4,
+"param": 27,
+"target": 55
+}
+]
+},
+{
+"id": 55,
+"name": "Golduck",
+"natdex": 60,
+"evos": []
+},
+{
+"id": 56,
+"name": "Mankey",
+"natdex": 61,
+"evos": [
+{
+"method": 4,
+"param": 28,
+"target": 57
+}
+]
+},
+{
+"id": 57,
+"name": "Primeape",
+"natdex": 62,
+"evos": [
+{
+"method": 47,
+"param": 815,
+"target": 1370
+}
+]
+},
+{
+"id": 58,
+"name": "Growlithe",
+"natdex": 64,
+"evos": [
+{
+"method": 7,
+"param": 211,
+"target": 59
+}
+]
+},
+{
+"id": 59,
+"name": "Arcanine",
+"natdex": 65,
+"evos": []
+},
+{
+"id": 60,
+"name": "Poliwag",
+"natdex": 66,
+"evos": [
+{
+"method": 4,
+"param": 25,
+"target": 61
+}
+]
+},
+{
+"id": 61,
+"name": "Poliwhirl",
+"natdex": 67,
+"evos": [
+{
+"method": 7,
+"param": 212,
+"target": 62
+},
+{
+"method": 6,
+"param": 465,
+"target": 186
+},
+{
+"method": 7,
+"param": 465,
+"target": 186
+}
+]
+},
+{
+"id": 62,
+"name": "Poliwrath",
+"natdex": 68,
+"evos": []
+},
+{
+"id": 63,
+"name": "Abra",
+"natdex": 70,
+"evos": [
+{
+"method": 4,
+"param": 16,
+"target": 64
+}
+]
+},
+{
+"id": 64,
+"name": "Kadabra",
+"natdex": 71,
+"evos": [
+{
+"method": 5,
+"param": 0,
+"target": 65
+},
+{
+"method": 7,
+"param": 796,
+"target": 65
+}
+]
+},
+{
+"id": 65,
+"name": "Alakazam",
+"natdex": 72,
+"evos": []
+},
+{
+"id": 66,
+"name": "Machop",
+"natdex": 73,
+"evos": [
+{
+"method": 4,
+"param": 28,
+"target": 67
+}
+]
+},
+{
+"id": 67,
+"name": "Machoke",
+"natdex": 74,
+"evos": [
+{
+"method": 5,
+"param": 0,
+"target": 68
+},
+{
+"method": 7,
+"param": 796,
+"target": 68
+}
+]
+},
+{
+"id": 68,
+"name": "Machamp",
+"natdex": 75,
+"evos": []
+},
+{
+"id": 69,
+"name": "Bellsprout",
+"natdex": 76,
+"evos": [
+{
+"method": 4,
+"param": 21,
+"target": 70
+}
+]
+},
+{
+"id": 70,
+"name": "Weepinbell",
+"natdex": 77,
+"evos": [
+{
+"method": 7,
+"param": 214,
+"target": 71
+}
+]
+},
+{
+"id": 71,
+"name": "Victreebel",
+"natdex": 78,
+"evos": []
+},
+{
+"id": 72,
+"name": "Tentacool",
+"natdex": 79,
+"evos": [
+{
+"method": 4,
+"param": 30,
+"target": 73
+}
+]
+},
+{
+"id": 73,
+"name": "Tentacruel",
+"natdex": 80,
+"evos": []
+},
+{
+"id": 74,
+"name": "Geodude",
+"natdex": 81,
+"evos": [
+{
+"method": 4,
+"param": 25,
+"target": 75
+}
+]
+},
+{
+"id": 75,
+"name": "Graveler",
+"natdex": 82,
+"evos": [
+{
+"method": 5,
+"param": 0,
+"target": 76
+},
+{
+"method": 7,
+"param": 796,
+"target": 76
+}
+]
+},
+{
+"id": 76,
+"name": "Golem",
+"natdex": 83,
+"evos": []
+},
+{
+"id": 77,
+"name": "Ponyta",
+"natdex": 84,
+"evos": [
+{
+"method": 4,
+"param": 40,
+"target": 78
+}
+]
+},
+{
+"id": 78,
+"name": "Rapidash",
+"natdex": 85,
+"evos": []
+},
+{
+"id": 79,
+"name": "Slowpoke",
+"natdex": 86,
+"evos": [
+{
+"method": 4,
+"param": 37,
+"target": 80
+},
+{
+"method": 6,
+"param": 465,
+"target": 199
+},
+{
+"method": 7,
+"param": 465,
+"target": 199
+}
+]
+},
+{
+"id": 80,
+"name": "Slowbro",
+"natdex": 87,
+"evos": []
+},
+{
+"id": 81,
+"name": "Magnemite",
+"natdex": 89,
+"evos": [
+{
+"method": 4,
+"param": 30,
+"target": 82
+}
+]
+},
+{
+"id": 82,
+"name": "Magneton",
+"natdex": 90,
+"evos": [
+{
+"method": 25,
+"param": 62,
+"target": 462
+},
+{
+"method": 7,
+"param": 213,
+"target": 462
+}
+]
+},
+{
+"id": 83,
+"name": "Farfetch'd",
+"natdex": 92,
+"evos": []
+},
+{
+"id": 84,
+"name": "Doduo",
+"natdex": 93,
+"evos": [
+{
+"method": 4,
+"param": 31,
+"target": 85
+}
+]
+},
+{
+"id": 85,
+"name": "Dodrio",
+"natdex": 94,
+"evos": []
+},
+{
+"id": 86,
+"name": "Seel",
+"natdex": 95,
+"evos": [
+{
+"method": 4,
+"param": 34,
+"target": 87
+}
+]
+},
+{
+"id": 87,
+"name": "Dewgong",
+"natdex": 96,
+"evos": []
+},
+{
+"id": 88,
+"name": "Grimer",
+"natdex": 97,
+"evos": [
+{
+"method": 4,
+"param": 34,
+"target": 89
+}
+]
+},
+{
+"id": 89,
+"name": "Muk",
+"natdex": 98,
+"evos": []
+},
+{
+"id": 90,
+"name": "Shellder",
+"natdex": 99,
+"evos": [
+{
+"method": 7,
+"param": 212,
+"target": 91
+}
+]
+},
+{
+"id": 91,
+"name": "Cloyster",
+"natdex": 100,
+"evos": []
+},
+{
+"id": 92,
+"name": "Gastly",
+"natdex": 101,
+"evos": [
+{
+"method": 4,
+"param": 25,
+"target": 93
+}
+]
+},
+{
+"id": 93,
+"name": "Haunter",
+"natdex": 102,
+"evos": [
+{
+"method": 5,
+"param": 0,
+"target": 94
+},
+{
+"method": 7,
+"param": 796,
+"target": 94
+}
+]
+},
+{
+"id": 94,
+"name": "Gengar",
+"natdex": 103,
+"evos": []
+},
+{
+"id": 95,
+"name": "Onix",
+"natdex": 104,
+"evos": [
+{
+"method": 6,
+"param": 441,
+"target": 208
+},
+{
+"method": 7,
+"param": 441,
+"target": 208
+}
+]
+},
+{
+"id": 96,
+"name": "Drowzee",
+"natdex": 106,
+"evos": [
+{
+"method": 4,
+"param": 26,
+"target": 97
+}
+]
+},
+{
+"id": 97,
+"name": "Hypno",
+"natdex": 107,
+"evos": []
+},
+{
+"id": 98,
+"name": "Krabby",
+"natdex": 108,
+"evos": [
+{
+"method": 4,
+"param": 28,
+"target": 99
+}
+]
+},
+{
+"id": 99,
+"name": "Kingler",
+"natdex": 109,
+"evos": []
+},
+{
+"id": 100,
+"name": "Voltorb",
+"natdex": 110,
+"evos": [
+{
+"method": 4,
+"param": 30,
+"target": 101
+}
+]
+},
+{
+"id": 101,
+"name": "Electrode",
+"natdex": 111,
+"evos": []
+},
+{
+"id": 102,
+"name": "Exeggcute",
+"natdex": 112,
+"evos": [
+{
+"method": 7,
+"param": 214,
+"target": 103
+}
+]
+},
+{
+"id": 103,
+"name": "Exeggutor",
+"natdex": 113,
+"evos": []
+},
+{
+"id": 104,
+"name": "Cubone",
+"natdex": 114,
+"evos": [
+{
+"method": 4,
+"param": 28,
+"target": 105
+}
+]
+},
+{
+"id": 105,
+"name": "Marowak",
+"natdex": 115,
+"evos": []
+},
+{
+"id": 106,
+"name": "Hitmonlee",
+"natdex": 117,
+"evos": []
+},
+{
+"id": 107,
+"name": "Hitmonchan",
+"natdex": 118,
+"evos": []
+},
+{
+"id": 108,
+"name": "Lickitung",
+"natdex": 120,
+"evos": [
+{
+"method": 23,
+"param": 205,
+"target": 463
+}
+]
+},
+{
+"id": 109,
+"name": "Koffing",
+"natdex": 122,
+"evos": [
+{
+"method": 4,
+"param": 35,
+"target": 110
+}
+]
+},
+{
+"id": 110,
+"name": "Weezing",
+"natdex": 123,
+"evos": []
+},
+{
+"id": 111,
+"name": "Rhyhorn",
+"natdex": 124,
+"evos": [
+{
+"method": 4,
+"param": 42,
+"target": 112
+}
+]
+},
+{
+"id": 112,
+"name": "Rhydon",
+"natdex": 125,
+"evos": [
+{
+"method": 7,
+"param": 229,
+"target": 464
+}
+]
+},
+{
+"id": 113,
+"name": "Chansey",
+"natdex": 128,
+"evos": [
+{
+"method": 1,
+"param": 0,
+"target": 242
+}
+]
+},
+{
+"id": 114,
+"name": "Tangela",
+"natdex": 130,
+"evos": [
+{
+"method": 23,
+"param": 246,
+"target": 465
+}
+]
+},
+{
+"id": 115,
+"name": "Kangaskhan",
+"natdex": 132,
+"evos": []
+},
+{
+"id": 116,
+"name": "Horsea",
+"natdex": 133,
+"evos": [
+{
+"method": 4,
+"param": 32,
+"target": 117
+}
+]
+},
+{
+"id": 117,
+"name": "Seadra",
+"natdex": 134,
+"evos": [
+{
+"method": 7,
+"param": 227,
+"target": 230
+}
+]
+},
+{
+"id": 118,
+"name": "Goldeen",
+"natdex": 136,
+"evos": [
+{
+"method": 4,
+"param": 33,
+"target": 119
+}
+]
+},
+{
+"id": 119,
+"name": "Seaking",
+"natdex": 137,
+"evos": []
+},
+{
+"id": 120,
+"name": "Staryu",
+"natdex": 138,
+"evos": [
+{
+"method": 7,
+"param": 212,
+"target": 121
+}
+]
+},
+{
+"id": 121,
+"name": "Starmie",
+"natdex": 139,
+"evos": []
+},
+{
+"id": 122,
+"name": "Mr. Mime",
+"natdex": 141,
+"evos": []
+},
+{
+"id": 123,
+"name": "Scyther",
+"natdex": 142,
+"evos": [
+{
+"method": 6,
+"param": 441,
+"target": 212
+},
+{
+"method": 7,
+"param": 795,
+"target": 900
+},
+{
+"method": 7,
+"param": 441,
+"target": 212
+}
+]
+},
+{
+"id": 124,
+"name": "Jynx",
+"natdex": 146,
+"evos": []
+},
+{
+"id": 125,
+"name": "Electabuzz",
+"natdex": 148,
+"evos": [
+{
+"method": 7,
+"param": 230,
+"target": 466
+}
+]
+},
+{
+"id": 126,
+"name": "Magmar",
+"natdex": 151,
+"evos": [
+{
+"method": 7,
+"param": 231,
+"target": 467
+}
+]
+},
+{
+"id": 127,
+"name": "Pinsir",
+"natdex": 153,
+"evos": []
+},
+{
+"id": 128,
+"name": "Tauros",
+"natdex": 154,
+"evos": []
+},
+{
+"id": 129,
+"name": "Magikarp",
+"natdex": 155,
+"evos": [
+{
+"method": 4,
+"param": 20,
+"target": 130
+}
+]
+},
+{
+"id": 130,
+"name": "Gyarados",
+"natdex": 156,
+"evos": []
+},
+{
+"id": 131,
+"name": "Lapras",
+"natdex": 157,
+"evos": []
+},
+{
+"id": 132,
+"name": "Ditto",
+"natdex": 158,
+"evos": []
+},
+{
+"id": 133,
+"name": "Eevee",
+"natdex": 159,
+"evos": [
+{
+"method": 7,
+"param": 213,
+"target": 135
+},
+{
+"method": 7,
+"param": 212,
+"target": 134
+},
+{
+"method": 7,
+"param": 211,
+"target": 136
+},
+{
+"method": 7,
+"param": 216,
+"target": 196
+},
+{
+"method": 7,
+"param": 217,
+"target": 197
+},
+{
+"method": 7,
+"param": 214,
+"target": 470
+},
+{
+"method": 7,
+"param": 215,
+"target": 471
+},
+{
+"method": 7,
+"param": 218,
+"target": 700
+}
+]
+},
+{
+"id": 134,
+"name": "Vaporeon",
+"natdex": 160,
+"evos": []
+},
+{
+"id": 135,
+"name": "Jolteon",
+"natdex": 161,
+"evos": []
+},
+{
+"id": 136,
+"name": "Flareon",
+"natdex": 162,
+"evos": []
+},
+{
+"id": 137,
+"name": "Porygon",
+"natdex": 168,
+"evos": [
+{
+"method": 6,
+"param": 228,
+"target": 233
+},
+{
+"method": 7,
+"param": 228,
+"target": 233
+}
+]
+},
+{
+"id": 138,
+"name": "Omanyte",
+"natdex": 171,
+"evos": [
+{
+"method": 4,
+"param": 40,
+"target": 139
+}
+]
+},
+{
+"id": 139,
+"name": "Omastar",
+"natdex": 172,
+"evos": []
+},
+{
+"id": 140,
+"name": "Kabuto",
+"natdex": 173,
+"evos": [
+{
+"method": 4,
+"param": 40,
+"target": 141
+}
+]
+},
+{
+"id": 141,
+"name": "Kabutops",
+"natdex": 174,
+"evos": []
+},
+{
+"id": 142,
+"name": "Aerodactyl",
+"natdex": 175,
+"evos": []
+},
+{
+"id": 143,
+"name": "Snorlax",
+"natdex": 177,
+"evos": []
+},
+{
+"id": 144,
+"name": "Articuno",
+"natdex": 178,
+"evos": []
+},
+{
+"id": 145,
+"name": "Zapdos",
+"natdex": 179,
+"evos": []
+},
+{
+"id": 146,
+"name": "Moltres",
+"natdex": 180,
+"evos": []
+},
+{
+"id": 147,
+"name": "Dratini",
+"natdex": 181,
+"evos": [
+{
+"method": 4,
+"param": 30,
+"target": 148
+}
+]
+},
+{
+"id": 148,
+"name": "Dragonair",
+"natdex": 182,
+"evos": [
+{
+"method": 4,
+"param": 55,
+"target": 149
+}
+]
+},
+{
+"id": 149,
+"name": "Dragonite",
+"natdex": 183,
+"evos": []
+},
+{
+"id": 150,
+"name": "Mewtwo",
+"natdex": 184,
+"evos": []
+},
+{
+"id": 151,
+"name": "Mew",
+"natdex": 185,
+"evos": []
+},
+{
+"id": 152,
+"name": "Chikorita",
+"natdex": 186,
+"evos": [
+{
+"method": 4,
+"param": 16,
+"target": 153
+}
+]
+},
+{
+"id": 153,
+"name": "Bayleef",
+"natdex": 187,
+"evos": [
+{
+"method": 4,
+"param": 32,
+"target": 154
+}
+]
+},
+{
+"id": 154,
+"name": "Meganium",
+"natdex": 188,
+"evos": []
+},
+{
+"id": 155,
+"name": "Cyndaquil",
+"natdex": 189,
+"evos": [
+{
+"method": 4,
+"param": 14,
+"target": 156
+}
+]
+},
+{
+"id": 156,
+"name": "Quilava",
+"natdex": 190,
+"evos": [
+{
+"method": 4,
+"param": 36,
+"target": 157
+}
+]
+},
+{
+"id": 157,
+"name": "Typhlosion",
+"natdex": 191,
+"evos": []
+},
+{
+"id": 158,
+"name": "Totodile",
+"natdex": 192,
+"evos": [
+{
+"method": 4,
+"param": 18,
+"target": 159
+}
+]
+},
+{
+"id": 159,
+"name": "Croconaw",
+"natdex": 193,
+"evos": [
+{
+"method": 4,
+"param": 30,
+"target": 160
+}
+]
+},
+{
+"id": 160,
+"name": "Feraligatr",
+"natdex": 194,
+"evos": []
+},
+{
+"id": 161,
+"name": "Sentret",
+"natdex": 195,
+"evos": [
+{
+"method": 4,
+"param": 15,
+"target": 162
+}
+]
+},
+{
+"id": 162,
+"name": "Furret",
+"natdex": 196,
+"evos": []
+},
+{
+"id": 163,
+"name": "Hoothoot",
+"natdex": 197,
+"evos": [
+{
+"method": 4,
+"param": 20,
+"target": 164
+}
+]
+},
+{
+"id": 164,
+"name": "Noctowl",
+"natdex": 198,
+"evos": []
+},
+{
+"id": 165,
+"name": "Ledyba",
+"natdex": 199,
+"evos": [
+{
+"method": 4,
+"param": 18,
+"target": 166
+}
+]
+},
+{
+"id": 166,
+"name": "Ledian",
+"natdex": 200,
+"evos": []
+},
+{
+"id": 167,
+"name": "Spinarak",
+"natdex": 201,
+"evos": [
+{
+"method": 4,
+"param": 22,
+"target": 168
+}
+]
+},
+{
+"id": 168,
+"name": "Ariados",
+"natdex": 202,
+"evos": []
+},
+{
+"id": 169,
+"name": "Crobat",
+"natdex": 46,
+"evos": []
+},
+{
+"id": 170,
+"name": "Chinchou",
+"natdex": 203,
+"evos": [
+{
+"method": 4,
+"param": 27,
+"target": 171
+}
+]
+},
+{
+"id": 171,
+"name": "Lanturn",
+"natdex": 204,
+"evos": []
+},
+{
+"id": 172,
+"name": "Pichu",
+"natdex": 25,
+"evos": [
+{
+"method": 4,
+"param": 15,
+"target": 25
+}
+]
+},
+{
+"id": 173,
+"name": "Cleffa",
+"natdex": 36,
+"evos": [
+{
+"method": 1,
+"param": 0,
+"target": 35
+}
+]
+},
+{
+"id": 174,
+"name": "Igglybuff",
+"natdex": 41,
+"evos": [
+{
+"method": 1,
+"param": 0,
+"target": 39
+}
+]
+},
+{
+"id": 175,
+"name": "Togepi",
+"natdex": 205,
+"evos": [
+{
+"method": 1,
+"param": 0,
+"target": 176
+}
+]
+},
+{
+"id": 176,
+"name": "Togetic",
+"natdex": 206,
+"evos": [
+{
+"method": 7,
+"param": 218,
+"target": 468
+}
+]
+},
+{
+"id": 177,
+"name": "Natu",
+"natdex": 208,
+"evos": [
+{
+"method": 4,
+"param": 25,
+"target": 178
+}
+]
+},
+{
+"id": 178,
+"name": "Xatu",
+"natdex": 209,
+"evos": []
+},
+{
+"id": 179,
+"name": "Mareep",
+"natdex": 210,
+"evos": [
+{
+"method": 4,
+"param": 15,
+"target": 180
+}
+]
+},
+{
+"id": 180,
+"name": "Flaaffy",
+"natdex": 211,
+"evos": [
+{
+"method": 4,
+"param": 30,
+"target": 181
+}
+]
+},
+{
+"id": 181,
+"name": "Ampharos",
+"natdex": 212,
+"evos": []
+},
+{
+"id": 182,
+"name": "Bellossom",
+"natdex": 50,
+"evos": []
+},
+{
+"id": 183,
+"name": "Marill",
+"natdex": 214,
+"evos": [
+{
+"method": 4,
+"param": 18,
+"target": 184
+}
+]
+},
+{
+"id": 184,
+"name": "Azumarill",
+"natdex": 215,
+"evos": []
+},
+{
+"id": 185,
+"name": "Sudowoodo",
+"natdex": 217,
+"evos": []
+},
+{
+"id": 186,
+"name": "Politoed",
+"natdex": 69,
+"evos": []
+},
+{
+"id": 187,
+"name": "Hoppip",
+"natdex": 218,
+"evos": [
+{
+"method": 4,
+"param": 18,
+"target": 188
+}
+]
+},
+{
+"id": 188,
+"name": "Skiploom",
+"natdex": 219,
+"evos": [
+{
+"method": 4,
+"param": 27,
+"target": 189
+}
+]
+},
+{
+"id": 189,
+"name": "Jumpluff",
+"natdex": 220,
+"evos": []
+},
+{
+"id": 190,
+"name": "Aipom",
+"natdex": 221,
+"evos": [
+{
+"method": 23,
+"param": 458,
+"target": 424
+}
+]
+},
+{
+"id": 191,
+"name": "Sunkern",
+"natdex": 223,
+"evos": [
+{
+"method": 7,
+"param": 216,
+"target": 192
+}
+]
+},
+{
+"id": 192,
+"name": "Sunflora",
+"natdex": 224,
+"evos": []
+},
+{
+"id": 193,
+"name": "Yanma",
+"natdex": 225,
+"evos": [
+{
+"method": 23,
+"param": 246,
+"target": 469
+}
+]
+},
+{
+"id": 194,
+"name": "Wooper",
+"natdex": 227,
+"evos": [
+{
+"method": 4,
+"param": 20,
+"target": 195
+}
+]
+},
+{
+"id": 195,
+"name": "Quagsire",
+"natdex": 228,
+"evos": []
+},
+{
+"id": 196,
+"name": "Espeon",
+"natdex": 163,
+"evos": []
+},
+{
+"id": 197,
+"name": "Umbreon",
+"natdex": 164,
+"evos": []
+},
+{
+"id": 198,
+"name": "Murkrow",
+"natdex": 229,
+"evos": [
+{
+"method": 7,
+"param": 219,
+"target": 430
+}
+]
+},
+{
+"id": 199,
+"name": "Slowking",
+"natdex": 88,
+"evos": []
+},
+{
+"id": 200,
+"name": "Misdreavus",
+"natdex": 231,
+"evos": [
+{
+"method": 7,
+"param": 219,
+"target": 429
+}
+]
+},
+{
+"id": 201,
+"name": "Unown",
+"natdex": 233,
+"evos": []
+},
+{
+"id": 202,
+"name": "Wobbuffet",
+"natdex": 235,
+"evos": []
+},
+{
+"id": 203,
+"name": "Girafarig",
+"natdex": 236,
+"evos": [
+{
+"method": 23,
+"param": 814,
+"target": 1372
+}
+]
+},
+{
+"id": 204,
+"name": "Pineco",
+"natdex": 238,
+"evos": [
+{
+"method": 4,
+"param": 29,
+"target": 205
+}
+]
+},
+{
+"id": 205,
+"name": "Forretress",
+"natdex": 239,
+"evos": []
+},
+{
+"id": 206,
+"name": "Dunsparce",
+"natdex": 240,
+"evos": [
+{
+"method": 43,
+"param": 813,
+"target": 1373
+},
+{
+"method": 44,
+"param": 813,
+"target": 1374
+}
+]
+},
+{
+"id": 207,
+"name": "Gligar",
+"natdex": 242,
+"evos": [
+{
+"method": 7,
+"param": 493,
+"target": 472
+}
+]
+},
+{
+"id": 208,
+"name": "Steelix",
+"natdex": 105,
+"evos": []
+},
+{
+"id": 209,
+"name": "Snubbull",
+"natdex": 244,
+"evos": [
+{
+"method": 4,
+"param": 23,
+"target": 210
+}
+]
+},
+{
+"id": 210,
+"name": "Granbull",
+"natdex": 245,
+"evos": []
+},
+{
+"id": 211,
+"name": "Qwilfish",
+"natdex": 246,
+"evos": []
+},
+{
+"id": 212,
+"name": "Scizor",
+"natdex": 143,
+"evos": []
+},
+{
+"id": 213,
+"name": "Shuckle",
+"natdex": 247,
+"evos": []
+},
+{
+"id": 214,
+"name": "Heracross",
+"natdex": 248,
+"evos": []
+},
+{
+"id": 215,
+"name": "Sneasel",
+"natdex": 249,
+"evos": [
+{
+"method": 7,
+"param": 492,
+"target": 461
+}
+]
+},
+{
+"id": 216,
+"name": "Teddiursa",
+"natdex": 251,
+"evos": [
+{
+"method": 4,
+"param": 30,
+"target": 217
+}
+]
+},
+{
+"id": 217,
+"name": "Ursaring",
+"natdex": 252,
+"evos": [
+{
+"method": 7,
+"param": 797,
+"target": 901
+}
+]
+},
+{
+"id": 218,
+"name": "Slugma",
+"natdex": 254,
+"evos": [
+{
+"method": 4,
+"param": 38,
+"target": 219
+}
+]
+},
+{
+"id": 219,
+"name": "Magcargo",
+"natdex": 255,
+"evos": []
+},
+{
+"id": 220,
+"name": "Swinub",
+"natdex": 256,
+"evos": [
+{
+"method": 4,
+"param": 28,
+"target": 221
+}
+]
+},
+{
+"id": 221,
+"name": "Piloswine",
+"natdex": 257,
+"evos": [
+{
+"method": 23,
+"param": 246,
+"target": 473
+}
+]
+},
+{
+"id": 222,
+"name": "Corsola",
+"natdex": 259,
+"evos": []
+},
+{
+"id": 223,
+"name": "Remoraid",
+"natdex": 260,
+"evos": [
+{
+"method": 4,
+"param": 27,
+"target": 224
+}
+]
+},
+{
+"id": 224,
+"name": "Octillery",
+"natdex": 261,
+"evos": []
+},
+{
+"id": 225,
+"name": "Delibird",
+"natdex": 262,
+"evos": []
+},
+{
+"id": 226,
+"name": "Mantine",
+"natdex": 264,
+"evos": []
+},
+{
+"id": 227,
+"name": "Skarmory",
+"natdex": 265,
+"evos": []
+},
+{
+"id": 228,
+"name": "Houndour",
+"natdex": 266,
+"evos": [
+{
+"method": 4,
+"param": 24,
+"target": 229
+}
+]
+},
+{
+"id": 229,
+"name": "Houndoom",
+"natdex": 267,
+"evos": []
+},
+{
+"id": 230,
+"name": "Kingdra",
+"natdex": 135,
+"evos": []
+},
+{
+"id": 231,
+"name": "Phanpy",
+"natdex": 268,
+"evos": [
+{
+"method": 4,
+"param": 25,
+"target": 232
+}
+]
+},
+{
+"id": 232,
+"name": "Donphan",
+"natdex": 269,
+"evos": []
+},
+{
+"id": 233,
+"name": "Porygon2",
+"natdex": 169,
+"evos": [
+{
+"method": 6,
+"param": 232,
+"target": 474
+},
+{
+"method": 7,
+"param": 232,
+"target": 474
+}
+]
+},
+{
+"id": 234,
+"name": "Stantler",
+"natdex": 270,
+"evos": [
+{
+"method": 47,
+"param": 756,
+"target": 899
+}
+]
+},
+{
+"id": 235,
+"name": "Smeargle",
+"natdex": 272,
+"evos": []
+},
+{
+"id": 236,
+"name": "Tyrogue",
+"natdex": 116,
+"evos": [
+{
+"method": 10,
+"param": 20,
+"target": 107
+},
+{
+"method": 8,
+"param": 20,
+"target": 106
+},
+{
+"method": 9,
+"param": 20,
+"target": 237
+}
+]
+},
+{
+"id": 237,
+"name": "Hitmontop",
+"natdex": 119,
+"evos": []
+},
+{
+"id": 238,
+"name": "Smoochum",
+"natdex": 145,
+"evos": [
+{
+"method": 4,
+"param": 30,
+"target": 124
+}
+]
+},
+{
+"id": 239,
+"name": "Elekid",
+"natdex": 147,
+"evos": [
+{
+"method": 4,
+"param": 30,
+"target": 125
+}
+]
+},
+{
+"id": 240,
+"name": "Magby",
+"natdex": 150,
+"evos": [
+{
+"method": 4,
+"param": 30,
+"target": 126
+}
+]
+},
+{
+"id": 241,
+"name": "Miltank",
+"natdex": 273,
+"evos": []
+},
+{
+"id": 242,
+"name": "Blissey",
+"natdex": 129,
+"evos": []
+},
+{
+"id": 243,
+"name": "Raikou",
+"natdex": 274,
+"evos": []
+},
+{
+"id": 244,
+"name": "Entei",
+"natdex": 275,
+"evos": []
+},
+{
+"id": 245,
+"name": "Suicune",
+"natdex": 276,
+"evos": []
+},
+{
+"id": 246,
+"name": "Larvitar",
+"natdex": 277,
+"evos": [
+{
+"method": 4,
+"param": 30,
+"target": 247
+}
+]
+},
+{
+"id": 247,
+"name": "Pupitar",
+"natdex": 278,
+"evos": [
+{
+"method": 4,
+"param": 55,
+"target": 248
+}
+]
+},
+{
+"id": 248,
+"name": "Tyranitar",
+"natdex": 279,
+"evos": []
+},
+{
+"id": 249,
+"name": "Lugia",
+"natdex": 280,
+"evos": []
+},
+{
+"id": 250,
+"name": "Ho-Oh",
+"natdex": 281,
+"evos": []
+},
+{
+"id": 251,
+"name": "Celebi",
+"natdex": 282,
+"evos": []
+},
+{
+"id": 252,
+"name": "Treecko",
+"natdex": 283,
+"evos": [
+{
+"method": 4,
+"param": 16,
+"target": 253
+}
+]
+},
+{
+"id": 253,
+"name": "Grovyle",
+"natdex": 284,
+"evos": [
+{
+"method": 4,
+"param": 36,
+"target": 254
+}
+]
+},
+{
+"id": 254,
+"name": "Sceptile",
+"natdex": 285,
+"evos": []
+},
+{
+"id": 255,
+"name": "Torchic",
+"natdex": 286,
+"evos": [
+{
+"method": 4,
+"param": 16,
+"target": 256
+}
+]
+},
+{
+"id": 256,
+"name": "Combusken",
+"natdex": 287,
+"evos": [
+{
+"method": 4,
+"param": 36,
+"target": 257
+}
+]
+},
+{
+"id": 257,
+"name": "Blaziken",
+"natdex": 288,
+"evos": []
+},
+{
+"id": 258,
+"name": "Mudkip",
+"natdex": 289,
+"evos": [
+{
+"method": 4,
+"param": 16,
+"target": 259
+}
+]
+},
+{
+"id": 259,
+"name": "Marshtomp",
+"natdex": 290,
+"evos": [
+{
+"method": 4,
+"param": 36,
+"target": 260
+}
+]
+},
+{
+"id": 260,
+"name": "Swampert",
+"natdex": 291,
+"evos": []
+},
+{
+"id": 261,
+"name": "Poochyena",
+"natdex": 292,
+"evos": [
+{
+"method": 4,
+"param": 18,
+"target": 262
+}
+]
+},
+{
+"id": 262,
+"name": "Mightyena",
+"natdex": 293,
+"evos": []
+},
+{
+"id": 263,
+"name": "Zigzagoon",
+"natdex": 294,
+"evos": [
+{
+"method": 4,
+"param": 20,
+"target": 264
+}
+]
+},
+{
+"id": 264,
+"name": "Linoone",
+"natdex": 295,
+"evos": []
+},
+{
+"id": 265,
+"name": "Wurmple",
+"natdex": 296,
+"evos": [
+{
+"method": 11,
+"param": 7,
+"target": 266
+},
+{
+"method": 12,
+"param": 7,
+"target": 268
+}
+]
+},
+{
+"id": 266,
+"name": "Silcoon",
+"natdex": 297,
+"evos": [
+{
+"method": 4,
+"param": 10,
+"target": 267
+}
+]
+},
+{
+"id": 267,
+"name": "Beautifly",
+"natdex": 298,
+"evos": []
+},
+{
+"id": 268,
+"name": "Cascoon",
+"natdex": 299,
+"evos": [
+{
+"method": 4,
+"param": 10,
+"target": 269
+}
+]
+},
+{
+"id": 269,
+"name": "Dustox",
+"natdex": 300,
+"evos": []
+},
+{
+"id": 270,
+"name": "Lotad",
+"natdex": 301,
+"evos": [
+{
+"method": 4,
+"param": 14,
+"target": 271
+}
+]
+},
+{
+"id": 271,
+"name": "Lombre",
+"natdex": 302,
+"evos": [
+{
+"method": 7,
+"param": 212,
+"target": 272
+}
+]
+},
+{
+"id": 272,
+"name": "Ludicolo",
+"natdex": 303,
+"evos": []
+},
+{
+"id": 273,
+"name": "Seedot",
+"natdex": 304,
+"evos": [
+{
+"method": 4,
+"param": 14,
+"target": 274
+}
+]
+},
+{
+"id": 274,
+"name": "Nuzleaf",
+"natdex": 305,
+"evos": [
+{
+"method": 7,
+"param": 214,
+"target": 275
+}
+]
+},
+{
+"id": 275,
+"name": "Shiftry",
+"natdex": 306,
+"evos": []
+},
+{
+"id": 276,
+"name": "Taillow",
+"natdex": 307,
+"evos": [
+{
+"method": 4,
+"param": 22,
+"target": 277
+}
+]
+},
+{
+"id": 277,
+"name": "Swellow",
+"natdex": 308,
+"evos": []
+},
+{
+"id": 278,
+"name": "Wingull",
+"natdex": 309,
+"evos": [
+{
+"method": 4,
+"param": 25,
+"target": 279
+}
+]
+},
+{
+"id": 279,
+"name": "Pelipper",
+"natdex": 310,
+"evos": []
+},
+{
+"id": 280,
+"name": "Ralts",
+"natdex": 311,
+"evos": [
+{
+"method": 4,
+"param": 20,
+"target": 281
+}
+]
+},
+{
+"id": 281,
+"name": "Kirlia",
+"natdex": 312,
+"evos": [
+{
+"method": 4,
+"param": 30,
+"target": 282
+},
+{
+"method": 7,
+"param": 220,
+"target": 475
+}
+]
+},
+{
+"id": 282,
+"name": "Gardevoir",
+"natdex": 313,
+"evos": []
+},
+{
+"id": 283,
+"name": "Surskit",
+"natdex": 315,
+"evos": [
+{
+"method": 4,
+"param": 22,
+"target": 284
+}
+]
+},
+{
+"id": 284,
+"name": "Masquerain",
+"natdex": 316,
+"evos": []
+},
+{
+"id": 285,
+"name": "Shroomish",
+"natdex": 317,
+"evos": [
+{
+"method": 4,
+"param": 23,
+"target": 286
+}
+]
+},
+{
+"id": 286,
+"name": "Breloom",
+"natdex": 318,
+"evos": []
+},
+{
+"id": 287,
+"name": "Slakoth",
+"natdex": 319,
+"evos": [
+{
+"method": 4,
+"param": 18,
+"target": 288
+}
+]
+},
+{
+"id": 288,
+"name": "Vigoroth",
+"natdex": 320,
+"evos": [
+{
+"method": 4,
+"param": 36,
+"target": 289
+}
+]
+},
+{
+"id": 289,
+"name": "Slaking",
+"natdex": 321,
+"evos": []
+},
+{
+"id": 290,
+"name": "Nincada",
+"natdex": 322,
+"evos": [
+{
+"method": 13,
+"param": 20,
+"target": 291
+},
+{
+"method": 14,
+"param": 20,
+"target": 292
+}
+]
+},
+{
+"id": 291,
+"name": "Ninjask",
+"natdex": 323,
+"evos": []
+},
+{
+"id": 292,
+"name": "Shedinja",
+"natdex": 324,
+"evos": []
+},
+{
+"id": 293,
+"name": "Whismur",
+"natdex": 325,
+"evos": [
+{
+"method": 4,
+"param": 20,
+"target": 294
+}
+]
+},
+{
+"id": 294,
+"name": "Loudred",
+"natdex": 326,
+"evos": [
+{
+"method": 4,
+"param": 40,
+"target": 295
+}
+]
+},
+{
+"id": 295,
+"name": "Exploud",
+"natdex": 327,
+"evos": []
+},
+{
+"id": 296,
+"name": "Makuhita",
+"natdex": 328,
+"evos": [
+{
+"method": 4,
+"param": 24,
+"target": 297
+}
+]
+},
+{
+"id": 297,
+"name": "Hariyama",
+"natdex": 329,
+"evos": []
+},
+{
+"id": 298,
+"name": "Azurill",
+"natdex": 213,
+"evos": [
+{
+"method": 1,
+"param": 0,
+"target": 183
+}
+]
+},
+{
+"id": 299,
+"name": "Nosepass",
+"natdex": 330,
+"evos": [
+{
+"method": 7,
+"param": 213,
+"target": 476
+}
+]
+},
+{
+"id": 300,
+"name": "Skitty",
+"natdex": 332,
+"evos": [
+{
+"method": 7,
+"param": 217,
+"target": 301
+}
+]
+},
+{
+"id": 301,
+"name": "Delcatty",
+"natdex": 333,
+"evos": []
+},
+{
+"id": 302,
+"name": "Sableye",
+"natdex": 334,
+"evos": []
+},
+{
+"id": 303,
+"name": "Mawile",
+"natdex": 335,
+"evos": []
+},
+{
+"id": 304,
+"name": "Aron",
+"natdex": 336,
+"evos": [
+{
+"method": 4,
+"param": 32,
+"target": 305
+}
+]
+},
+{
+"id": 305,
+"name": "Lairon",
+"natdex": 337,
+"evos": [
+{
+"method": 4,
+"param": 42,
+"target": 306
+}
+]
+},
+{
+"id": 306,
+"name": "Aggron",
+"natdex": 338,
+"evos": []
+},
+{
+"id": 307,
+"name": "Meditite",
+"natdex": 339,
+"evos": [
+{
+"method": 4,
+"param": 30,
+"target": 308
+}
+]
+},
+{
+"id": 308,
+"name": "Medicham",
+"natdex": 340,
+"evos": []
+},
+{
+"id": 309,
+"name": "Electrike",
+"natdex": 341,
+"evos": [
+{
+"method": 4,
+"param": 26,
+"target": 310
+}
+]
+},
+{
+"id": 310,
+"name": "Manectric",
+"natdex": 342,
+"evos": []
+},
+{
+"id": 311,
+"name": "Plusle",
+"natdex": 343,
+"evos": []
+},
+{
+"id": 312,
+"name": "Minun",
+"natdex": 344,
+"evos": []
+},
+{
+"id": 313,
+"name": "Volbeat",
+"natdex": 345,
+"evos": []
+},
+{
+"id": 314,
+"name": "Illumise",
+"natdex": 346,
+"evos": []
+},
+{
+"id": 315,
+"name": "Roselia",
+"natdex": 348,
+"evos": [
+{
+"method": 7,
+"param": 218,
+"target": 407
+}
+]
+},
+{
+"id": 316,
+"name": "Gulpin",
+"natdex": 350,
+"evos": [
+{
+"method": 4,
+"param": 26,
+"target": 317
+}
+]
+},
+{
+"id": 317,
+"name": "Swalot",
+"natdex": 351,
+"evos": []
+},
+{
+"id": 318,
+"name": "Carvanha",
+"natdex": 352,
+"evos": [
+{
+"method": 4,
+"param": 30,
+"target": 319
+}
+]
+},
+{
+"id": 319,
+"name": "Sharpedo",
+"natdex": 353,
+"evos": []
+},
+{
+"id": 320,
+"name": "Wailmer",
+"natdex": 354,
+"evos": [
+{
+"method": 4,
+"param": 40,
+"target": 321
+}
+]
+},
+{
+"id": 321,
+"name": "Wailord",
+"natdex": 355,
+"evos": []
+},
+{
+"id": 322,
+"name": "Numel",
+"natdex": 356,
+"evos": [
+{
+"method": 4,
+"param": 33,
+"target": 323
+}
+]
+},
+{
+"id": 323,
+"name": "Camerupt",
+"natdex": 357,
+"evos": []
+},
+{
+"id": 324,
+"name": "Torkoal",
+"natdex": 358,
+"evos": []
+},
+{
+"id": 325,
+"name": "Spoink",
+"natdex": 359,
+"evos": [
+{
+"method": 4,
+"param": 32,
+"target": 326
+}
+]
+},
+{
+"id": 326,
+"name": "Grumpig",
+"natdex": 360,
+"evos": []
+},
+{
+"id": 327,
+"name": "Spinda",
+"natdex": 361,
+"evos": []
+},
+{
+"id": 328,
+"name": "Trapinch",
+"natdex": 362,
+"evos": [
+{
+"method": 4,
+"param": 22,
+"target": 329
+}
+]
+},
+{
+"id": 329,
+"name": "Vibrava",
+"natdex": 363,
+"evos": [
+{
+"method": 4,
+"param": 45,
+"target": 330
+}
+]
+},
+{
+"id": 330,
+"name": "Flygon",
+"natdex": 364,
+"evos": []
+},
+{
+"id": 331,
+"name": "Cacnea",
+"natdex": 365,
+"evos": [
+{
+"method": 4,
+"param": 32,
+"target": 332
+}
+]
+},
+{
+"id": 332,
+"name": "Cacturne",
+"natdex": 366,
+"evos": []
+},
+{
+"id": 333,
+"name": "Swablu",
+"natdex": 367,
+"evos": [
+{
+"method": 4,
+"param": 35,
+"target": 334
+}
+]
+},
+{
+"id": 334,
+"name": "Altaria",
+"natdex": 368,
+"evos": []
+},
+{
+"id": 335,
+"name": "Zangoose",
+"natdex": 369,
+"evos": []
+},
+{
+"id": 336,
+"name": "Seviper",
+"natdex": 370,
+"evos": []
+},
+{
+"id": 337,
+"name": "Lunatone",
+"natdex": 371,
+"evos": []
+},
+{
+"id": 338,
+"name": "Solrock",
+"natdex": 372,
+"evos": []
+},
+{
+"id": 339,
+"name": "Barboach",
+"natdex": 373,
+"evos": [
+{
+"method": 4,
+"param": 30,
+"target": 340
+}
+]
+},
+{
+"id": 340,
+"name": "Whiscash",
+"natdex": 374,
+"evos": []
+},
+{
+"id": 341,
+"name": "Corphish",
+"natdex": 375,
+"evos": [
+{
+"method": 4,
+"param": 30,
+"target": 342
+}
+]
+},
+{
+"id": 342,
+"name": "Crawdaunt",
+"natdex": 376,
+"evos": []
+},
+{
+"id": 343,
+"name": "Baltoy",
+"natdex": 377,
+"evos": [
+{
+"method": 4,
+"param": 36,
+"target": 344
+}
+]
+},
+{
+"id": 344,
+"name": "Claydol",
+"natdex": 378,
+"evos": []
+},
+{
+"id": 345,
+"name": "Lileep",
+"natdex": 379,
+"evos": [
+{
+"method": 4,
+"param": 40,
+"target": 346
+}
+]
+},
+{
+"id": 346,
+"name": "Cradily",
+"natdex": 380,
+"evos": []
+},
+{
+"id": 347,
+"name": "Anorith",
+"natdex": 381,
+"evos": [
+{
+"method": 4,
+"param": 40,
+"target": 348
+}
+]
+},
+{
+"id": 348,
+"name": "Armaldo",
+"natdex": 382,
+"evos": []
+},
+{
+"id": 349,
+"name": "Feebas",
+"natdex": 383,
+"evos": [
+{
+"method": 15,
+"param": 140,
+"target": 350
+},
+{
+"method": 7,
+"param": 234,
+"target": 350
+}
+]
+},
+{
+"id": 350,
+"name": "Milotic",
+"natdex": 384,
+"evos": []
+},
+{
+"id": 351,
+"name": "Castform",
+"natdex": 385,
+"evos": []
+},
+{
+"id": 352,
+"name": "Kecleon",
+"natdex": 386,
+"evos": []
+},
+{
+"id": 353,
+"name": "Shuppet",
+"natdex": 387,
+"evos": [
+{
+"method": 4,
+"param": 28,
+"target": 354
+}
+]
+},
+{
+"id": 354,
+"name": "Banette",
+"natdex": 388,
+"evos": []
+},
+{
+"id": 355,
+"name": "Duskull",
+"natdex": 389,
+"evos": [
+{
+"method": 4,
+"param": 30,
+"target": 356
+}
+]
+},
+{
+"id": 356,
+"name": "Dusclops",
+"natdex": 390,
+"evos": [
+{
+"method": 7,
+"param": 233,
+"target": 477
+}
+]
+},
+{
+"id": 357,
+"name": "Tropius",
+"natdex": 392,
+"evos": []
+},
+{
+"id": 358,
+"name": "Chimecho",
+"natdex": 394,
+"evos": []
+},
+{
+"id": 359,
+"name": "Absol",
+"natdex": 395,
+"evos": []
+},
+{
+"id": 360,
+"name": "Wynaut",
+"natdex": 234,
+"evos": [
+{
+"method": 4,
+"param": 15,
+"target": 202
+}
+]
+},
+{
+"id": 361,
+"name": "Snorunt",
+"natdex": 396,
+"evos": [
+{
+"method": 4,
+"param": 32,
+"target": 362
+},
+{
+"method": 7,
+"param": 220,
+"target": 478
+}
+]
+},
+{
+"id": 362,
+"name": "Glalie",
+"natdex": 397,
+"evos": []
+},
+{
+"id": 363,
+"name": "Spheal",
+"natdex": 399,
+"evos": [
+{
+"method": 4,
+"param": 24,
+"target": 364
+}
+]
+},
+{
+"id": 364,
+"name": "Sealeo",
+"natdex": 400,
+"evos": [
+{
+"method": 4,
+"param": 44,
+"target": 365
+}
+]
+},
+{
+"id": 365,
+"name": "Walrein",
+"natdex": 401,
+"evos": []
+},
+{
+"id": 366,
+"name": "Clamperl",
+"natdex": 402,
+"evos": [
+{
+"method": 7,
+"param": 399,
+"target": 367
+},
+{
+"method": 7,
+"param": 398,
+"target": 368
+}
+]
+},
+{
+"id": 367,
+"name": "Huntail",
+"natdex": 403,
+"evos": []
+},
+{
+"id": 368,
+"name": "Gorebyss",
+"natdex": 404,
+"evos": []
+},
+{
+"id": 369,
+"name": "Relicanth",
+"natdex": 405,
+"evos": []
+},
+{
+"id": 370,
+"name": "Luvdisc",
+"natdex": 406,
+"evos": []
+},
+{
+"id": 371,
+"name": "Bagon",
+"natdex": 407,
+"evos": [
+{
+"method": 4,
+"param": 30,
+"target": 372
+}
+]
+},
+{
+"id": 372,
+"name": "Shelgon",
+"natdex": 408,
+"evos": [
+{
+"method": 4,
+"param": 50,
+"target": 373
+}
+]
+},
+{
+"id": 373,
+"name": "Salamence",
+"natdex": 409,
+"evos": []
+},
+{
+"id": 374,
+"name": "Beldum",
+"natdex": 410,
+"evos": [
+{
+"method": 4,
+"param": 20,
+"target": 375
+}
+]
+},
+{
+"id": 375,
+"name": "Metang",
+"natdex": 411,
+"evos": [
+{
+"method": 4,
+"param": 45,
+"target": 376
+}
+]
+},
+{
+"id": 376,
+"name": "Metagross",
+"natdex": 412,
+"evos": []
+},
+{
+"id": 377,
+"name": "Regirock",
+"natdex": 413,
+"evos": []
+},
+{
+"id": 378,
+"name": "Regice",
+"natdex": 414,
+"evos": []
+},
+{
+"id": 379,
+"name": "Registeel",
+"natdex": 415,
+"evos": []
+},
+{
+"id": 380,
+"name": "Latias",
+"natdex": 416,
+"evos": []
+},
+{
+"id": 381,
+"name": "Latios",
+"natdex": 417,
+"evos": []
+},
+{
+"id": 382,
+"name": "Kyogre",
+"natdex": 418,
+"evos": []
+},
+{
+"id": 383,
+"name": "Groudon",
+"natdex": 419,
+"evos": []
+},
+{
+"id": 384,
+"name": "Rayquaza",
+"natdex": 420,
+"evos": []
+},
+{
+"id": 385,
+"name": "Jirachi",
+"natdex": 421,
+"evos": []
+},
+{
+"id": 386,
+"name": "Deoxys",
+"natdex": 422,
+"evos": []
+},
+{
+"id": 387,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 388,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 389,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 390,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 391,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 392,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 393,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 394,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 395,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 396,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 397,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 398,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 399,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 400,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 401,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 402,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 403,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 404,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 405,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 406,
+"name": "Budew",
+"natdex": 347,
+"evos": [
+{
+"method": 1,
+"param": 0,
+"target": 315
+}
+]
+},
+{
+"id": 407,
+"name": "Roserade",
+"natdex": 349,
+"evos": []
+},
+{
+"id": 408,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 409,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 410,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 411,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 412,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 413,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 414,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 415,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 416,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 417,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 418,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 419,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 420,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 421,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 422,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 423,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 424,
+"name": "Ambipom",
+"natdex": 222,
+"evos": []
+},
+{
+"id": 425,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 426,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 427,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 428,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 429,
+"name": "Mismagius",
+"natdex": 232,
+"evos": []
+},
+{
+"id": 430,
+"name": "Honchkrow",
+"natdex": 230,
+"evos": []
+},
+{
+"id": 431,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 432,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 433,
+"name": "Chingling",
+"natdex": 393,
+"evos": [
+{
+"method": 4,
+"param": 20,
+"target": 358
+}
+]
+},
+{
+"id": 434,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 435,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 436,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 437,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 438,
+"name": "Bonsly",
+"natdex": 216,
+"evos": [
+{
+"method": 23,
+"param": 102,
+"target": 185
+}
+]
+},
+{
+"id": 439,
+"name": "Mime Jr.",
+"natdex": 140,
+"evos": [
+{
+"method": 23,
+"param": 102,
+"target": 122
+}
+]
+},
+{
+"id": 440,
+"name": "Happiny",
+"natdex": 127,
+"evos": [
+{
+"method": 4,
+"param": 15,
+"target": 113
+}
+]
+},
+{
+"id": 441,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 442,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 443,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 444,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 445,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 446,
+"name": "Munchlax",
+"natdex": 176,
+"evos": [
+{
+"method": 1,
+"param": 0,
+"target": 143
+}
+]
+},
+{
+"id": 447,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 448,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 449,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 450,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 451,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 452,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 453,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 454,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 455,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 456,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 457,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 458,
+"name": "Mantyke",
+"natdex": 263,
+"evos": [
+{
+"method": 29,
+"param": 223,
+"target": 226
+}
+]
+},
+{
+"id": 459,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 460,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 461,
+"name": "Weavile",
+"natdex": 250,
+"evos": []
+},
+{
+"id": 462,
+"name": "Magnezone",
+"natdex": 91,
+"evos": []
+},
+{
+"id": 463,
+"name": "Lickilicky",
+"natdex": 121,
+"evos": []
+},
+{
+"id": 464,
+"name": "Rhyperior",
+"natdex": 126,
+"evos": []
+},
+{
+"id": 465,
+"name": "Tangrowth",
+"natdex": 131,
+"evos": []
+},
+{
+"id": 466,
+"name": "Electivire",
+"natdex": 149,
+"evos": []
+},
+{
+"id": 467,
+"name": "Magmortar",
+"natdex": 152,
+"evos": []
+},
+{
+"id": 468,
+"name": "Togekiss",
+"natdex": 207,
+"evos": []
+},
+{
+"id": 469,
+"name": "Yanmega",
+"natdex": 226,
+"evos": []
+},
+{
+"id": 470,
+"name": "Leafeon",
+"natdex": 165,
+"evos": []
+},
+{
+"id": 471,
+"name": "Glaceon",
+"natdex": 166,
+"evos": []
+},
+{
+"id": 472,
+"name": "Gliscor",
+"natdex": 243,
+"evos": []
+},
+{
+"id": 473,
+"name": "Mamoswine",
+"natdex": 258,
+"evos": []
+},
+{
+"id": 474,
+"name": "Porygon-Z",
+"natdex": 170,
+"evos": []
+},
+{
+"id": 475,
+"name": "Gallade",
+"natdex": 314,
+"evos": []
+},
+{
+"id": 476,
+"name": "Probopass",
+"natdex": 331,
+"evos": []
+},
+{
+"id": 477,
+"name": "Dusknoir",
+"natdex": 391,
+"evos": []
+},
+{
+"id": 478,
+"name": "Froslass",
+"natdex": 398,
+"evos": []
+},
+{
+"id": 479,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 480,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 481,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 482,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 483,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 484,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 485,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 486,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 487,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 488,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 489,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 490,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 491,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 492,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 493,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 494,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 495,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 496,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 497,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 498,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 499,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 500,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 501,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 502,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 503,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 504,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 505,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 506,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 507,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 508,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 509,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 510,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 511,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 512,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 513,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 514,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 515,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 516,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 517,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 518,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 519,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 520,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 521,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 522,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 523,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 524,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 525,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 526,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 527,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 528,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 529,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 530,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 531,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 532,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 533,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 534,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 535,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 536,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 537,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 538,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 539,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 540,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 541,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 542,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 543,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 544,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 545,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 546,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 547,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 548,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 549,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 550,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 551,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 552,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 553,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 554,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 555,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 556,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 557,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 558,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 559,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 560,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 561,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 562,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 563,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 564,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 565,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 566,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 567,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 568,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 569,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 570,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 571,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 572,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 573,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 574,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 575,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 576,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 577,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 578,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 579,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 580,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 581,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 582,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 583,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 584,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 585,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 586,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 587,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 588,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 589,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 590,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 591,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 592,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 593,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 594,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 595,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 596,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 597,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 598,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 599,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 600,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 601,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 602,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 603,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 604,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 605,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 606,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 607,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 608,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 609,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 610,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 611,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 612,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 613,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 614,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 615,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 616,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 617,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 618,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 619,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 620,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 621,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 622,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 623,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 624,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 625,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 626,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 627,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 628,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 629,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 630,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 631,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 632,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 633,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 634,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 635,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 636,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 637,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 638,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 639,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 640,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 641,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 642,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 643,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 644,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 645,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 646,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 647,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 648,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 649,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 650,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 651,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 652,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 653,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 654,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 655,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 656,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 657,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 658,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 659,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 660,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 661,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 662,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 663,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 664,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 665,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 666,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 667,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 668,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 669,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 670,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 671,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 672,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 673,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 674,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 675,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 676,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 677,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 678,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 679,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 680,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 681,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 682,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 683,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 684,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 685,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 686,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 687,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 688,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 689,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 690,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 691,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 692,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 693,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 694,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 695,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 696,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 697,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 698,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 699,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 700,
+"name": "Sylveon",
+"natdex": 167,
+"evos": []
+},
+{
+"id": 701,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 702,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 703,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 704,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 705,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 706,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 707,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 708,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 709,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 710,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 711,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 712,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 713,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 714,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 715,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 716,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 717,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 718,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 719,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 720,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 721,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 722,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 723,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 724,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 725,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 726,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 727,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 728,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 729,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 730,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 731,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 732,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 733,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 734,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 735,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 736,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 737,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 738,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 739,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 740,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 741,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 742,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 743,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 744,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 745,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 746,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 747,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 748,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 749,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 750,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 751,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 752,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 753,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 754,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 755,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 756,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 757,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 758,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 759,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 760,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 761,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 762,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 763,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 764,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 765,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 766,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 767,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 768,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 769,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 770,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 771,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 772,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 773,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 774,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 775,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 776,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 777,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 778,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 779,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 780,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 781,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 782,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 783,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 784,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 785,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 786,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 787,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 788,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 789,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 790,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 791,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 792,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 793,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 794,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 795,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 796,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 797,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 798,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 799,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 800,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 801,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 802,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 803,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 804,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 805,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 806,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 807,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 808,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 809,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 810,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 811,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 812,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 813,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 814,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 815,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 816,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 817,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 818,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 819,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 820,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 821,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 822,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 823,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 824,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 825,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 826,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 827,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 828,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 829,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 830,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 831,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 832,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 833,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 834,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 835,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 836,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 837,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 838,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 839,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 840,
+"name": "Applin",
+"natdex": 423,
+"evos": [
+{
+"method": 7,
+"param": 222,
+"target": 841
+},
+{
+"method": 7,
+"param": 221,
+"target": 842
+},
+{
+"method": 7,
+"param": 800,
+"target": 1408
+}
+]
+},
+{
+"id": 841,
+"name": "Flapple",
+"natdex": 424,
+"evos": []
+},
+{
+"id": 842,
+"name": "Appletun",
+"natdex": 425,
+"evos": []
+},
+{
+"id": 843,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 844,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 845,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 846,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 847,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 848,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 849,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 850,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 851,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 852,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 853,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 854,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 855,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 856,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 857,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 858,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 859,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 860,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 861,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 862,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 863,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 864,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 865,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 866,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 867,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 868,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 869,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 870,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 871,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 872,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 873,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 874,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 875,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 876,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 877,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 878,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 879,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 880,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 881,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 882,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 883,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 884,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 885,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 886,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 887,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 888,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 889,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 890,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 891,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 892,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 893,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 894,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 895,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 896,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 897,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 898,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 899,
+"name": "Wyrdeer",
+"natdex": 271,
+"evos": []
+},
+{
+"id": 900,
+"name": "Kleavor",
+"natdex": 144,
+"evos": []
+},
+{
+"id": 901,
+"name": "Ursaluna",
+"natdex": 253,
+"evos": []
+},
+{
+"id": 902,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 903,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 904,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 905,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 906,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 907,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 908,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 909,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 910,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 911,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 912,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 913,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 914,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 915,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 916,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 917,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 918,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 919,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 920,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 921,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 922,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 923,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 924,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 925,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 926,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 927,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 928,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 929,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 930,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 931,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 932,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 933,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 934,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 935,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 936,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 937,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 938,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 939,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 940,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 941,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 942,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 943,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 944,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 945,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 946,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 947,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 948,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 949,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 950,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 951,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 952,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 953,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 954,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 955,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 956,
+"name": "Rattata",
+"natdex": 19,
+"evos": [
+{
+"method": 18,
+"param": 20,
+"target": 957
+},
+{
+"method": 65534,
+"param": 0,
+"target": 1476
+}
+]
+},
+{
+"id": 957,
+"name": "Raticate",
+"natdex": 20,
+"evos": []
+},
+{
+"id": 958,
+"name": "Raichu",
+"natdex": 27,
+"evos": []
+},
+{
+"id": 959,
+"name": "Sandshrew",
+"natdex": 28,
+"evos": [
+{
+"method": 7,
+"param": 215,
+"target": 960
+}
+]
+},
+{
+"id": 960,
+"name": "Sandslash",
+"natdex": 29,
+"evos": []
+},
+{
+"id": 961,
+"name": "Vulpix",
+"natdex": 39,
+"evos": [
+{
+"method": 7,
+"param": 215,
+"target": 962
+}
+]
+},
+{
+"id": 962,
+"name": "Ninetales",
+"natdex": 40,
+"evos": []
+},
+{
+"id": 963,
+"name": "Diglett",
+"natdex": 55,
+"evos": [
+{
+"method": 4,
+"param": 26,
+"target": 964
+}
+]
+},
+{
+"id": 964,
+"name": "Dugtrio",
+"natdex": 56,
+"evos": []
+},
+{
+"id": 965,
+"name": "Meowth",
+"natdex": 57,
+"evos": [
+{
+"method": 1,
+"param": 0,
+"target": 966
+}
+]
+},
+{
+"id": 966,
+"name": "Persian",
+"natdex": 58,
+"evos": []
+},
+{
+"id": 967,
+"name": "Geodude",
+"natdex": 81,
+"evos": [
+{
+"method": 4,
+"param": 25,
+"target": 968
+}
+]
+},
+{
+"id": 968,
+"name": "Graveler",
+"natdex": 82,
+"evos": [
+{
+"method": 7,
+"param": 796,
+"target": 969
+}
+]
+},
+{
+"id": 969,
+"name": "Golem",
+"natdex": 83,
+"evos": []
+},
+{
+"id": 970,
+"name": "Grimer",
+"natdex": 97,
+"evos": [
+{
+"method": 4,
+"param": 36,
+"target": 971
+}
+]
+},
+{
+"id": 971,
+"name": "Muk",
+"natdex": 98,
+"evos": []
+},
+{
+"id": 972,
+"name": "Exeggutor",
+"natdex": 113,
+"evos": []
+},
+{
+"id": 973,
+"name": "Marowak",
+"natdex": 115,
+"evos": []
+},
+{
+"id": 974,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 975,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 976,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 977,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 978,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 979,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 980,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 981,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 982,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 983,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 984,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 985,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 986,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 987,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 988,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 989,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 990,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 991,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 992,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 993,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 994,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 995,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 996,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 997,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 998,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 999,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1000,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1001,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1002,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1003,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1004,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1005,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1006,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1007,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1008,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1009,
+"name": "Pikachu",
+"natdex": 26,
+"evos": []
+},
+{
+"id": 1010,
+"name": "Pikachu",
+"natdex": 26,
+"evos": []
+},
+{
+"id": 1011,
+"name": "Pikachu",
+"natdex": 26,
+"evos": []
+},
+{
+"id": 1012,
+"name": "Pikachu",
+"natdex": 26,
+"evos": []
+},
+{
+"id": 1013,
+"name": "Pikachu",
+"natdex": 26,
+"evos": []
+},
+{
+"id": 1014,
+"name": "Pikachu",
+"natdex": 26,
+"evos": []
+},
+{
+"id": 1015,
+"name": "Pikachu",
+"natdex": 26,
+"evos": []
+},
+{
+"id": 1016,
+"name": "Pikachu",
+"natdex": 26,
+"evos": []
+},
+{
+"id": 1017,
+"name": "Pikachu",
+"natdex": 26,
+"evos": []
+},
+{
+"id": 1018,
+"name": "Pikachu",
+"natdex": 26,
+"evos": []
+},
+{
+"id": 1019,
+"name": "Pikachu",
+"natdex": 26,
+"evos": []
+},
+{
+"id": 1020,
+"name": "Pikachu",
+"natdex": 26,
+"evos": []
+},
+{
+"id": 1021,
+"name": "Pikachu",
+"natdex": 26,
+"evos": []
+},
+{
+"id": 1022,
+"name": "Pikachu",
+"natdex": 26,
+"evos": []
+},
+{
+"id": 1023,
+"name": "Pichu",
+"natdex": 25,
+"evos": []
+},
+{
+"id": 1024,
+"name": "Unown",
+"natdex": 233,
+"evos": []
+},
+{
+"id": 1025,
+"name": "Unown",
+"natdex": 233,
+"evos": []
+},
+{
+"id": 1026,
+"name": "Unown",
+"natdex": 233,
+"evos": []
+},
+{
+"id": 1027,
+"name": "Unown",
+"natdex": 233,
+"evos": []
+},
+{
+"id": 1028,
+"name": "Unown",
+"natdex": 233,
+"evos": []
+},
+{
+"id": 1029,
+"name": "Unown",
+"natdex": 233,
+"evos": []
+},
+{
+"id": 1030,
+"name": "Unown",
+"natdex": 233,
+"evos": []
+},
+{
+"id": 1031,
+"name": "Unown",
+"natdex": 233,
+"evos": []
+},
+{
+"id": 1032,
+"name": "Unown",
+"natdex": 233,
+"evos": []
+},
+{
+"id": 1033,
+"name": "Unown",
+"natdex": 233,
+"evos": []
+},
+{
+"id": 1034,
+"name": "Unown",
+"natdex": 233,
+"evos": []
+},
+{
+"id": 1035,
+"name": "Unown",
+"natdex": 233,
+"evos": []
+},
+{
+"id": 1036,
+"name": "Unown",
+"natdex": 233,
+"evos": []
+},
+{
+"id": 1037,
+"name": "Unown",
+"natdex": 233,
+"evos": []
+},
+{
+"id": 1038,
+"name": "Unown",
+"natdex": 233,
+"evos": []
+},
+{
+"id": 1039,
+"name": "Unown",
+"natdex": 233,
+"evos": []
+},
+{
+"id": 1040,
+"name": "Unown",
+"natdex": 233,
+"evos": []
+},
+{
+"id": 1041,
+"name": "Unown",
+"natdex": 233,
+"evos": []
+},
+{
+"id": 1042,
+"name": "Unown",
+"natdex": 233,
+"evos": []
+},
+{
+"id": 1043,
+"name": "Unown",
+"natdex": 233,
+"evos": []
+},
+{
+"id": 1044,
+"name": "Unown",
+"natdex": 233,
+"evos": []
+},
+{
+"id": 1045,
+"name": "Unown",
+"natdex": 233,
+"evos": []
+},
+{
+"id": 1046,
+"name": "Unown",
+"natdex": 233,
+"evos": []
+},
+{
+"id": 1047,
+"name": "Unown",
+"natdex": 233,
+"evos": []
+},
+{
+"id": 1048,
+"name": "Unown",
+"natdex": 233,
+"evos": []
+},
+{
+"id": 1049,
+"name": "Unown",
+"natdex": 233,
+"evos": []
+},
+{
+"id": 1050,
+"name": "Unown",
+"natdex": 233,
+"evos": []
+},
+{
+"id": 1051,
+"name": "Castform",
+"natdex": 385,
+"evos": []
+},
+{
+"id": 1052,
+"name": "Castform",
+"natdex": 385,
+"evos": []
+},
+{
+"id": 1053,
+"name": "Castform",
+"natdex": 385,
+"evos": []
+},
+{
+"id": 1054,
+"name": "Deoxys",
+"natdex": 422,
+"evos": []
+},
+{
+"id": 1055,
+"name": "Deoxys",
+"natdex": 422,
+"evos": []
+},
+{
+"id": 1056,
+"name": "Deoxys",
+"natdex": 422,
+"evos": []
+},
+{
+"id": 1057,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1058,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1059,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1060,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1061,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1062,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1063,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1064,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1065,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1066,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1067,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1068,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1069,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1070,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1071,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1072,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1073,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1074,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1075,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1076,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1077,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1078,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1079,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1080,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1081,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1082,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1083,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1084,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1085,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1086,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1087,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1088,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1089,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1090,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1091,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1092,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1093,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1094,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1095,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1096,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1097,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1098,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1099,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1100,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1101,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1102,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1103,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1104,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1105,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1106,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1107,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1108,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1109,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1110,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1111,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1112,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1113,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1114,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1115,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1116,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1117,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1118,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1119,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1120,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1121,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1122,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1123,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1124,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1125,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1126,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1127,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1128,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1129,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1130,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1131,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1132,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1133,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1134,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1135,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1136,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1137,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1138,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1139,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1140,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1141,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1142,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1143,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1144,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1145,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1146,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1147,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1148,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1149,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1150,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1151,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1152,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1153,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1154,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1155,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1156,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1157,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1158,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1159,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1160,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1161,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1162,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1163,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1164,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1165,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1166,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1167,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1168,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1169,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1170,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1171,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1172,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1173,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1174,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1175,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1176,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1177,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1178,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1179,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1180,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1181,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1182,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1183,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1184,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1185,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1186,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1187,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1188,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1189,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1190,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1191,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1192,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1193,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1194,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1195,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1196,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1197,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1198,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1199,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1200,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1201,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1202,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1203,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1204,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1205,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1206,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1207,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1208,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1209,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1210,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1211,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1212,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1213,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1214,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1215,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1216,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1217,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1218,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1219,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1220,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1221,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1222,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1223,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1224,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1225,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1226,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1227,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1228,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1229,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1230,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1231,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1232,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1233,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1234,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1235,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1236,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1237,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1238,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1239,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1240,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1241,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1242,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1243,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1244,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1245,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1246,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1247,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1248,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1249,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1250,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1251,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1252,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1253,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1254,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1255,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1256,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1257,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1258,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1259,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1260,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1261,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1262,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1263,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1264,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1265,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1266,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1267,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1268,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1269,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1270,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1271,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1272,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1273,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1274,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1275,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1276,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1277,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1278,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1279,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1280,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1281,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1282,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1283,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1284,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1285,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1286,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1287,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1288,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1289,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1290,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1291,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1292,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1293,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1294,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1295,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1296,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1297,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1298,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1299,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1300,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1301,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1302,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1303,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1304,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1305,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1306,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1307,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1308,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1309,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1310,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1311,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1312,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1313,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1314,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1315,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1316,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1317,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1318,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1319,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1320,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1321,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1322,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1323,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1324,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1325,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1326,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1327,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1328,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1329,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1330,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1331,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1332,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1333,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1334,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1335,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1336,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1337,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1338,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1339,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1340,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1341,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1342,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1343,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1344,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1345,
+"name": "Tinkatink",
+"natdex": 428,
+"evos": [
+{
+"method": 4,
+"param": 24,
+"target": 1346
+}
+]
+},
+{
+"id": 1346,
+"name": "Tinkatuff",
+"natdex": 429,
+"evos": [
+{
+"method": 4,
+"param": 38,
+"target": 1347
+}
+]
+},
+{
+"id": 1347,
+"name": "Tinkaton",
+"natdex": 430,
+"evos": []
+},
+{
+"id": 1348,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1349,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1350,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1351,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1352,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1353,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1354,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1355,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1356,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1357,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1358,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1359,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1360,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1361,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1362,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1363,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1364,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1365,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1366,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1367,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1368,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1369,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1370,
+"name": "Annihilape",
+"natdex": 63,
+"evos": []
+},
+{
+"id": 1371,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1372,
+"name": "Farigiraf",
+"natdex": 237,
+"evos": []
+},
+{
+"id": 1373,
+"name": "Dudunsparce",
+"natdex": 241,
+"evos": []
+},
+{
+"id": 1374,
+"name": "Dudunsparce",
+"natdex": 241,
+"evos": []
+},
+{
+"id": 1375,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1376,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1377,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1378,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1379,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1380,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1381,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1382,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1383,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1384,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1385,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1386,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1387,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1388,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1389,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1390,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1391,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1392,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1393,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1394,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1395,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1396,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1397,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1398,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1399,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1400,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1401,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1402,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1403,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1404,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1405,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1406,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1407,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1408,
+"name": "Dipplin",
+"natdex": 426,
+"evos": [
+{
+"method": 4,
+"param": 40,
+"target": 1426
+}
+]
+},
+{
+"id": 1409,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1410,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1411,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1412,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1413,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1414,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1415,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1416,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1417,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1418,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1419,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1420,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1421,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1422,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1423,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1424,
+"name": "Ursaluna",
+"natdex": 253,
+"evos": []
+},
+{
+"id": 1425,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1426,
+"name": "Hydrapple",
+"natdex": 427,
+"evos": []
+},
+{
+"id": 1427,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1428,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1429,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1430,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1431,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1432,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1433,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1434,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1435,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1436,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1437,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1438,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1439,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1440,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1441,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1442,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1443,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1444,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1445,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1446,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1447,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1448,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1449,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1450,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1451,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1452,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1453,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1454,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1455,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1456,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1457,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1458,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1459,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1460,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1461,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1462,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1463,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1464,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1465,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1466,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1467,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1468,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1469,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1470,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1471,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1472,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1473,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1474,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1475,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1476,
+"name": "Raticate",
+"natdex": 20,
+"evos": []
+},
+{
+"id": 1477,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1478,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1479,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1480,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1481,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1482,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1483,
+"name": "Marowak",
+"natdex": 115,
+"evos": []
+},
+{
+"id": 1484,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1485,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1486,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1487,
+"name": "Pikachu",
+"natdex": 26,
+"evos": []
+},
+{
+"id": 1488,
+"name": "Eevee",
+"natdex": 159,
+"evos": []
+},
+{
+"id": 1489,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1490,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1491,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1492,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1493,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1494,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1495,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1496,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1497,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1498,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1499,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1500,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1501,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1502,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1503,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1504,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1505,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1506,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1507,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1508,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1509,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1510,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1511,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1512,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1513,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1514,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1515,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1516,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1517,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1518,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1519,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1520,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1521,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1522,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1523,
+"name": "             ",
+"natdex": 0,
+"evos": []
+},
+{
+"id": 1524,
+"name": "             ",
+"natdex": 0,
+"evos": []
+}
+]
+}

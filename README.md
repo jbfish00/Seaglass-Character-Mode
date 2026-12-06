@@ -55,6 +55,14 @@ with their portrait beside it — and their signature starter.
 
 **To turn it back off:** enter the code **`CMDBGOFF`** at the same clipboard.
 
+## ▶️ Solo Mode (new, 2026-12-05)
+
+Instead of a character, play with **one Pokémon**: at the same cheat device or clipboard, enter **`SOLO`** and its
+national Pokédex number (**`SOLO25`** for Pikachu; digits are on the symbols page, SELECT twice), pick the form, and it
+replaces your starter at Lv. 5 (the Pokémon you had go to the PC). Only its family can battle or gain EXP, every wild
+catch succeeds, and gifts go to the PC. Not while Character Mode is on; one mode per save. Rules and details:
+[`docs/SOLO_MODE.md`](docs/SOLO_MODE.md); every number and form: [`docs/SOLO_DEX.md`](docs/SOLO_DEX.md).
+
 ---
 
 ## Installing
@@ -379,3 +387,5 @@ Pokémon Legacy form / Mega stats (2026-11-29): Legacy's stat changes on the hac
 
 
 Pokémon Legacy move effects (2026-12-03): the Legacy team's move-effect changes, applying the 2026-11-30 recommended verdicts (all except Dizzy Punch, Rock Slide and Egg Bomb; the hack's own custom moves stay) as 7 rows in `tools/character_mode/legacy_effects.json`, written by `tools/effectspatch.py` (same file as expansion-kit). Build 2026-12-03: `build/seaglass_cm.gba` sha1 `e60e657649ecb5702d7e2ce641e16fcbe6f12add`, `build/seaglass_cm.bps` sha1 `786abd8812b785cc7c5999aac3ed18a3ab8d197f` (round trip checked; every checker, checker guard 26/26 and run_tests (all automated layers) pass incl. `check_effects.py`; the `CM_NO_LEGACY_EFFECTS` control rebuilds the forms release). Charge-turn removal (Skull Bash, Sky Attack, Razor Wind) is data only, not watched in a live battle. Save-compatible, same steps as above.
+
+Solo Mode (2026-12-05/06): a third way to play, entered at the clipboard as `SOLO<number>` (see the section near the top and `docs/SOLO_MODE.md`). Character Mode and every earlier feature are unchanged: the `CM_NO_SOLO` build is the move-effects release byte for byte. Build 2026-12-06: `build/seaglass_cm.gba` sha1 `868f0e7a939518a28df05d6666569bde16e501a0`, `build/seaglass_cm.bps` sha1 `a18a9ff3bf024869c7d8d1d3d3ecfc1070f37d84` (round trip checked; `tools/tests/run_tests.sh` all layers green incl. 14 Solo live cases, check_solo 13 checks + 10 tampers). Save-compatible: on My Boy!, keep the old ROM and save, and load the new ROM under the same file name so the `.sav` carries over.

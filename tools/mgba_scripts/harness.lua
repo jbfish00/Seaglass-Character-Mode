@@ -270,6 +270,13 @@ function H.press(key, frames, gap)
     table.insert(pending, { key = key, frames = frames or 4, gap = gap or 6 })
 end
 
+-- Drop every queued press and release the held one (2026-12-05, Solo battle layer: a long walking route queued before a
+-- battle would otherwise keep pressing through it).
+function H.clearInput()
+    pending = {}
+    if active then emu:clearKey(active.key); active = nil end
+end
+
 -- Queue a whole sequence: {{KEY.A, 4}, {KEY.DOWN, 2}, ...}
 function H.sequence(steps)
     for _, s in ipairs(steps) do

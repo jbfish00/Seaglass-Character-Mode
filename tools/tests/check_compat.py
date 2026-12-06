@@ -43,6 +43,9 @@ def check(ctl, built, rep, rows, g, taught):
 
 def main():
     built = bytearray((ROOT / "build" / ("%s_cm.gba" % HACK)).read_bytes())
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import check_solo                          # Solo Mode (2026-12-05) is newer: the shipping ROM with Solo undone
+    built = check_solo.solo_off_view(built)
     bp_ = ROOT / "build" / ("%s_cm.gba" % HACK)
     if not legacy.CONTROL_COMPAT.exists() or legacy.CONTROL_COMPAT.stat().st_mtime < bp_.stat().st_mtime:
         # a control older than the build is another tree (2026-11-29: the form tier landed after it): rebuild it

@@ -26,6 +26,9 @@ def main():
                    env=dict(os.environ, CM_NO_LEGACY_FORMS="1"), check=True, capture_output=True)
     ctl = bytearray(legacy.CONTROL_FORMS.read_bytes())
     built = bytearray((ROOT / "build" / ("%s_cm.gba" % HACK)).read_bytes())
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import check_solo                          # Solo Mode (2026-12-05) is newer: the shipping ROM with Solo undone
+    built = check_solo.solo_off_view(built)
     rows = legacy.forms_rows()
     g = legacy.geom(bytes(ctl))
     own = {o + k for o in LP._form_offsets(rows, g) for k in range(g["stats_width"])}

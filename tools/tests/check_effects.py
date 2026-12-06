@@ -32,6 +32,9 @@ def main():
                    env=dict(os.environ, CM_NO_LEGACY_EFFECTS="1"), check=True, capture_output=True)
     ctl = bytearray((ROOT / "build" / ("%s_cm_noeffects.gba" % HACK)).read_bytes())
     built = bytearray((ROOT / "build" / ("%s_cm.gba" % HACK)).read_bytes())
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import check_solo                          # Solo Mode (2026-12-05) is newer: the shipping ROM with Solo undone
+    built = check_solo.solo_off_view(built)
     nb, nbit = G["neff"]
 
     def check(b):

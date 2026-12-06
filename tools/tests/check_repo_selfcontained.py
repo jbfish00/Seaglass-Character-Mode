@@ -71,6 +71,11 @@ ALLOWED_SIBLING = {
     "tools/character_mode/port_sibling_additions.py":
         "cross-repo DONOR tool by design: imports Radical Red's "
         "roster_additions.json. Never on the build or verify path.",
+    "tools/character_mode/emit_solo_tables.py":
+        "cross-repo DONOR tool by design (Solo Mode, 2026-12-05): reads Radical "
+        "Red's donor dex for the real national numbers and the shared kits' "
+        "table builders; writes data/solo_tables.json + docs/SOLO_DEX.md, which "
+        "the build reads. Never on the build or verify path.",
     "tools/character_mode/sprite_coverage_survey.py":
         "COMMENT only -- names Radical Red's SPRITE_COVERAGE.md as the output "
         "format it mirrors. No path is opened.",
