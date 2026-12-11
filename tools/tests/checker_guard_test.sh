@@ -32,13 +32,14 @@ sys.exit(assert_tally(int(sys.argv[1]), int(sys.argv[1]), "unit"))
     else printf '  FAIL  %-46s got %s want %s\n' "$label" "$got" "$want"; fail=1; fi
 }
 
+# Per-case limit: CM_GUARD_TIMEOUT seconds (default 1800); raise it on a loaded host (2026-12-11: 1800 s expired at load ~25).
 layer() { # <label> <script> <CM_EXPECT_CHECKS or ""> <want-exit>
     local label=$1 script=$2 expect=$3 want=$4 got
     [ -f "$script" ] || { printf '  skip  %-46s (absent)\n' "$label"; return; }
     if [ -n "$expect" ]; then
-        CM_EXPECT_CHECKS="$expect" timeout 1800 python3 "$script" >/dev/null 2>&1
+        CM_EXPECT_CHECKS="$expect" timeout "${CM_GUARD_TIMEOUT:-1800}" python3 "$script" >/dev/null 2>&1
     else
-        timeout 1800 python3 "$script" >/dev/null 2>&1
+        timeout "${CM_GUARD_TIMEOUT:-1800}" python3 "$script" >/dev/null 2>&1
     fi
     got=$?
     if [ "$got" = "$want" ]; then printf '  ok    %-46s exit=%s\n' "$label" "$got"; pass=$((pass+1))
@@ -57,9 +58,9 @@ negcase() { # <label> <script> <CM_EXPECT_CASES or ""> <want-exit>
     local label=$1 script=$2 expect=$3 want=$4 got
     [ -f "$script" ] || { printf '  skip  %-46s (absent)\n' "$label"; return; }
     if [ -n "$expect" ]; then
-        CM_EXPECT_CASES="$expect" timeout 1800 python3 "$script" >/dev/null 2>&1
+        CM_EXPECT_CASES="$expect" timeout "${CM_GUARD_TIMEOUT:-1800}" python3 "$script" >/dev/null 2>&1
     else
-        timeout 1800 python3 "$script" >/dev/null 2>&1
+        timeout "${CM_GUARD_TIMEOUT:-1800}" python3 "$script" >/dev/null 2>&1
     fi
     got=$?
     if [ "$got" = "$want" ]; then printf '  ok    %-46s exit=%s\n' "$label" "$got"; pass=$((pass+1))
