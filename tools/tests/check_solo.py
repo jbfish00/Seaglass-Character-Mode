@@ -23,7 +23,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "tools"))
 import inject_character_mode as inj  # noqa: E402
 
-EXPECT = 13
+EXPECT = 14     # +1 Solo gifts (2026-12-11): the Daycare egg special + the 4 trade wrappers
 CONTROL_SHA1 = "e60e6576"          # the move-effects release (1e7e631, 2026-12-03)
 GBA = 0x08000000
 BUILD = ROOT / "build"
@@ -48,7 +48,7 @@ def regions(rep):
     """[start, end) of Solo's own bytes: code, tables, pre-script."""
     s = int(rep["code_addr"], 16)
     return [(s, s + rep["code"]), (inj.SOLO_DATA_ADDR, int(rep["data_end"], 16)),
-            (int(rep["script"], 16), int(rep["script"], 16) + rep["script_len"])]
+            (int(rep["script"], 16), int(rep.get("stubs_end", "0"), 16) or int(rep["script"], 16) + rep["script_len"])]
 
 
 def hook_words(rep):
@@ -62,6 +62,9 @@ def hook_words(rep):
     w += [(int(a, 16), s["CM_SoloGiveNative"], sh["native"]) for a in rep["native_sites"]]
     w += [(a, s["CM_CB2_InitBattle"], CB2) for a in inj.SOLO_INIT_REFS]
     w += [(a, s["CM_SoloFinishBattle"], FREERESET) for a in inj.SOLO_FINISH_LITS]
+    if "egg_special" in rep:          # Solo gifts (2026-12-11)
+        w += [(int(rep["egg_special"][0], 16), s["CM_SoloGiveEgg"], int(rep["egg_special"][1], 16))]
+        w += [(int(a, 16), int(b, 16), int(c, 16)) for a, b, c in rep["trade_words"]]
     return w
 
 
@@ -130,6 +133,15 @@ def checks(rom, base, ctl, rep):
        and lit(sh["native"]) in code("CM_SoloGiveNative", 0x60)
        and not [i for i in range(0, len(rom) - 3) if rom[i] == 0x23 and struct.unpack_from("<I", rom, i + 1)[0] == sh["native"]
                 and not inj.SCRIPT_ADDR <= i + GBA < inj.TRADE_SCRIPT_ADDR])
+    tw = [[int(x, 16) for x in t] for t in rep.get("trade_words", [])]
+    ok("gifts: gSpecials[0xBB] GiveEggFromDaycare (%#x) -> CM_SoloGiveEgg, which calls it; the 4 trade wrappers' resume "
+       "words -> Solo stubs `callnative CM_SoloTradeToPC; goto <resume>` (the junctions' own resumes)" % inj.SOLO_GIVE_EGG,
+       u32(base, GBA + inj.SOLO_SPECIAL_EGG_OFF) == inj.SOLO_GIVE_EGG and u32(ctl, GBA + inj.SOLO_SPECIAL_EGG_OFF) == inj.SOLO_GIVE_EGG
+       and u32(rom, GBA + inj.SOLO_SPECIAL_EGG_OFF) == s["CM_SoloGiveEgg"] and lit(inj.SOLO_GIVE_EGG) in code("CM_SoloGiveEgg")
+       and len(tw) == len(inj.TRADE_JUNCTIONS)
+       and sorted(r for _, _, r in tw) == sorted(GBA + j + len(inj.TRADE_JUNCTION_BYTES) for j in inj.TRADE_JUNCTIONS)
+       and all(u32(rom, a) == st and u32(ctl, a) == r and rom[o(a) - 1] == 0x05
+               and bytes(rom[o(st):o(st) + 10]) == inj.op_callnative(s["CM_SoloTradeToPC"]) + inj.op_goto(r) for a, st, r in tw))
     sc = int(rep["script"], 16)
     pre = bytes(rom[o(sc):o(sc) + rep["script_len"]])
     cmpr = lambda v: inj.op_compare(0x800D, v)
@@ -203,6 +215,10 @@ def main():
         "Raichu-Alola cut off Pichu's family": lambda r: struct.pack_into("<H", r, o(d["family"]) + 2 * 958, 958),
         "two numbers swapped": lambda r: r.__setitem__(slice(o(d["nums"]), o(d["nums"]) + 4),
                                                        bytes(r[o(d["nums"]) + 2:o(d["nums"]) + 4]) + bytes(r[o(d["nums"]):o(d["nums"]) + 2])),
+        "the Daycare egg special back to GiveEggFromDaycare": lambda r: struct.pack_into(
+            "<I", r, inj.SOLO_SPECIAL_EGG_OFF, inj.SOLO_GIVE_EGG),
+        "a trade wrapper's resume word back to the junction": lambda r: struct.pack_into(
+            "<I", r, o(int(rep["trade_words"][2][0], 16)), int(rep["trade_words"][2][2], 16)),
         "a stray byte outside Solo (base ROM data 0x08100000)": lambda r: r.__setitem__(0x100000, r[0x100000] ^ 1),
         "a Solo function's first byte": lambda r: r.__setitem__(o(s["CM_SoloGiveGate"] & ~1),
                                                                  r[o(s["CM_SoloGiveGate"] & ~1)] ^ 0xFF),

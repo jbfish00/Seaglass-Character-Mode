@@ -7,9 +7,14 @@
 --            set; Pikachu is the mon sent out (gBattleMons[0]); afterwards the party is [X, Pikachu] again, same order,
 --            and the copy pointer is cleared.
 --   SOLO=0:  control: the battle party is the whole party (count 2) and X (slot 0) is sent out.
--- Env: SOLO, CM_EXPECT_CHECKS, CM_SHOT (png prefix). Needs MGBA_HEADLESS_DEBUGGER=1 (a breakpoint on CM_CB2_InitBattle).
+--   TWO=1:   1-vs-2 (2026-12-11; ruling 2026-12-08; as Lazarus's layer): BATTLE_TYPE_TWO_OPPONENTS is ORed into
+--            gBattleTypeFlags right after CM_CB2_InitBattle's call of the engine's CB2_InitBattle (its first BL) and
+--            cleared again at the end of that frame, so only Solo's decision sees two trainers. With one family member
+--            the copy is still made (the SOLO=25 assertions); the CM_SOLO_OLD_TWO build keeps the whole party there and
+--            FAILS them.
+-- Env: SOLO, TWO, CM_EXPECT_CHECKS, CM_SHOT (png prefix). Needs MGBA_HEADLESS_DEBUGGER=1 (a breakpoint on CM_CB2_InitBattle).
 local H = dofile("tools/mgba_scripts/harness.lua")
-local L = dofile("build/solo_layout.lua")
+local L = dofile(os.getenv("SOLO_LAYOUT") or "build/solo_layout.lua")   -- a control build: its own layout
 local D = dofile("tools/mgba_scripts/mon_decrypt.lua")
 local K = H.KEY
 local FLAG_CM, VAR_SOLO, VAR_HI, VAR_LO = 0x2B0, 0x40E0, 0x40E1, 0x40E3
@@ -29,6 +34,29 @@ end
 local function ptr() return (H.getVar(VAR_HI) << 16) | H.getVar(VAR_LO) end
 
 H.breakpoint("CM_CB2_InitBattle", L.CM_CB2_InitBattle, function() hits = hits + 1 end)
+
+local FLAGS, TWO_OPP, twoSet, twoCleared = 0x020002C0, 1 << 15, nil, false
+if os.getenv("TWO") == "1" then
+    local fn = L.CM_CB2_InitBattle & ~1
+    local at
+    for a = fn, fn + 0x20, 2 do
+        if (emu:read16(a) >> 11) == 0x1E and (emu:read16(a + 2) >> 11) == 0x1F then at = a + 4 break end
+    end
+    assert(at, "no BL in CM_CB2_InitBattle")
+    H.log(string.format("TWO: CM_CB2_InitBattle %08X, flags set at %08X", fn, at))
+    H.breakpoint("TWO flags", at, function()
+        if twoSet then return end
+        twoSet = H.frame()
+        emu:write32(FLAGS, emu:read32(FLAGS) | TWO_OPP)
+    end)
+    H.onFrame(function(f)
+        if twoSet and not twoCleared and f >= twoSet then
+            twoCleared = true
+            emu:write32(FLAGS, emu:read32(FLAGS) & ~TWO_OPP)
+            H.log(string.format("TWO: flag cleared, party count now %d", emu:read8(H.gPlayerPartyCount)))
+        end
+    end)
+end
 
 H.onFrame(function(f)
     if f == 5 then

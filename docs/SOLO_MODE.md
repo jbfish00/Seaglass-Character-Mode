@@ -27,6 +27,11 @@ not have (its dex is curated: 430 numbers, e.g. no Gen 4 species) gets the game'
   a Pokémon that levelled up evolves in its own slot.
 - **Every wild catch is guaranteed**, any species, any ball, any HP. A catch joins the party (the PC when it is full).
 - **Gifts go straight to the PC** (withdraw them later). The first Pokémon, into an empty party, still goes to the party.
+  This includes **Daycare eggs** and the Pokémon you receive in an **in-game trade** (2026-12-11, ruling 2026-12-08); a
+  party left with only one Pokémon keeps it.
+- **Double battles:** a one-trainer double with fewer than two family members able to fight is fought as a single
+  against the same team. When **two trainers spot you at once**, the family still fights alone, **one against two**
+  (2026-12-11, ruling 2026-12-08: the Unbound / Radical Red rule for every GBA hack).
 - Link and recorded battles, the Safari Zone, the Battle Frontier facilities, Trainer Hill, the secret bases, Wally's
   and the e-Reader battles keep the whole party. If no family member in the party can fight, a battle uses the whole
   party rather than starting with nothing to send out.
@@ -34,8 +39,8 @@ not have (its dex is curated: 430 numbers, e.g. no Gen 4 species) gets the game'
 - Character Mode is off in a Solo save: no roster, roster screen, wild-intro roster line or roster encounters.
   Everything that applies to every save still does (EXP rate, Extras, free tutors, HMs).
 
-Not done: eggs (the Daycare's) and in-game trades still put their Pokémon in the party, not the PC.
-Not seen live: a trainer double, a whiteout, an evolution after a Solo battle, a hack-specific multi battle.
+Not seen live: a real two-trainer encounter on the map (the 1-vs-2 layer forces the flag on a wild battle), a whiteout,
+an evolution after a Solo battle, a hack-specific multi battle.
 
 ## Code
 
@@ -50,14 +55,19 @@ Not seen live: a trainer double, a whiteout, an evolution after a Solo battle, a
 | battle end | `HandleEndTurn_FinishBattle`'s `FreeResetData_ReturnToOvOrDoEvolutions` pool word (0x08086414, the only literal) -> `CM_SoloFinishBattle` |
 | catch | the catch-odds veneer's word -> `CM_SoloCatchOddsStub` (r9 = r3 = 255 and the replaced `cmp r3,#254` re-run, else CM's stub) |
 | gifts | the catch / gift trampoline's word -> `CM_SoloGiveGate`; the 49 native-give `callnative` operands -> `CM_SoloGiveNative` |
+| Daycare egg | `gSpecials[0xBB]` (table 0x0826DD68; EggHatch is 0xC5, the reference's -10 rule) GiveEggFromDaycare 0x080F5121 (a thunk to `_GiveEggFromDaycare(sb1 + 0x2700)`) -> `CM_SoloGiveEgg`: the original, then the new last slot to the PC |
+| in-game trades | each of CM's 4 trade wrappers ends `special 0x100; special 0x101; waitstate; goto <resume>`: that goto's word -> a Solo stub `callnative CM_SoloTradeToPC; goto <resume>`, which boxes party slot `gSpecialVar_0x8005` (0x020055E2, the traded slot) |
+| 1-vs-2 | `CM_CB2_InitBattle` no longer keeps the whole party for a two-trainer battle with one family member; the engine's SetBattlePartyIds gives player battler 2 the copy's empty slot 1 (absent) |
 
 Controls: `CM_NO_SOLO=1` builds `build/seaglass_cm_nosolo.gba`, the previous release byte for byte (`e60e6576`). Solo is
 the newest tier: every older tier's control (`CM_NO_LEGACY_EFFECTS`, `CM_NO_LEGACY_FORMS`, `CM_NO_COMPAT`, `CM_NO_LEGACY`,
-`CM_NO_BEHAVIOUR`, `CM_NO_MOVEBEST`) drops it too, so each still equals its own previous release.
+`CM_NO_BEHAVIOUR`, `CM_NO_MOVEBEST`) drops it too, so each still equals its own previous release. Live-layer controls
+(never shipped, own ROM / report names): `CM_SOLO_OLD_GIFTS=1` -> `seaglass_cm_oldgifts.gba` (the egg / trade wrappers do
+nothing extra), `CM_SOLO_OLD_TWO=1` -> `seaglass_cm_oldtwo.gba` (two trainers keep the whole party).
 
 ## Verified
 
-- Static: `tools/tests/check_solo.py`, 13 checks and 10 tampers, plus `solo_off_view(shipping ROM)` equal to the
+- Static: `tools/tests/check_solo.py`, 14 checks and 12 tampers, plus `solo_off_view(shipping ROM)` equal to the
   `CM_NO_SOLO` build byte for byte. `verify_artifacts.py`, `check_legacy`, `check_compat`, `check_forms`,
   `check_effects` and `check_behaviour` read the shipping ROM through that view (each negative-tested: a stray byte
   fails them all).
@@ -71,3 +81,9 @@ the newest tier: every older tier's control (`CM_NO_LEGACY_EFFECTS`, `CM_NO_LEGA
     out, and after running the party is [Torchic, Pikachu] again (control, Solo off: Torchic is sent out)
   - catch: Character Mode off, a full-HP wild Zigzagoon on a seed that breaks out: odds 255, caught on the first throw
   - gifts: a native give through a real give site's word sends the Hoppip to the PC (Solo off: it joins the party)
+  - Daycare egg (2026-12-11): both Daycare slots filled, the clipboard runs `special 0xBB`: the egg goes to the PC (Solo
+    off: it joins the party; the `CM_SOLO_OLD_GIFTS` build fails)
+  - in-game trade (2026-12-11): party [Pikachu, Pikachu], `setvar 0x8005, 1` + the function the wrappers' stub calls:
+    slot 1 goes to the PC; a lone Pokémon is never moved; the `CM_SOLO_OLD_GIFTS` build fails
+  - 1-vs-2 (2026-12-11): the battle layer with BATTLE_TYPE_TWO_OPPONENTS set while Solo decides: Pikachu alone is still
+    fielded; the `CM_SOLO_OLD_TWO` build keeps the whole party and fails

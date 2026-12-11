@@ -654,16 +654,16 @@ for c in "seaglass_cm heal DA 1 0 0 0 PASS" "seaglass_cm pc DDA 0 1 0 0 PASS" "s
         || { echo "  FAIL Extras: $1 $2 (keys $3) want $8 (see /tmp/sg_extras_$1_$2.log)"; exit 1; }
 done
 
-echo "=== Layer 15: Solo Mode (2026-12-05): pick at the real code screen, refused (CM on), invalid, battle family-only + merge, sure catch, gift to the PC ==="
+echo "=== Layer 15: Solo Mode (2026-12-05): pick at the real code screen, refused (CM on), invalid, battle family-only + merge, sure catch, gift to the PC, Daycare egg + in-game trade to the PC, 1-vs-2 (2026-12-11) ==="
 # tools/tests/run_solo_live.sh (bash) runs each layer on the shipping ROM and on the CM_NO_SOLO build, where it must FAIL;
 # every layer asserts a Solo function was reached (breakpoints) so "nothing changed" cannot pass. docs/SOLO_MODE.md.
-python3 tools/tests/check_solo.py > /tmp/sg_solo_static.log 2>&1; grep -aq "^solo checks: 13/13" /tmp/sg_solo_static.log \
-    && grep -aq "negative controls: 10/10" /tmp/sg_solo_static.log && grep -aq "^PASS solo_off_view" /tmp/sg_solo_static.log \
-    && echo "  PASS Solo static checks (13 + 10 tampers + off-view)" || { echo "  FAIL Solo static checks (see /tmp/sg_solo_static.log)"; exit 1; }
+python3 tools/tests/check_solo.py > /tmp/sg_solo_static.log 2>&1; grep -aq "^solo checks: 14/14" /tmp/sg_solo_static.log \
+    && grep -aq "negative controls: 12/12" /tmp/sg_solo_static.log && grep -aq "^PASS solo_off_view" /tmp/sg_solo_static.log \
+    && echo "  PASS Solo static checks (14 + 12 tampers + off-view)" || { echo "  FAIL Solo static checks (see /tmp/sg_solo_static.log)"; exit 1; }
 bash tools/tests/run_solo_live.sh > /tmp/sg_solo_live.log 2>&1 || true
 grep -a "^\[" /tmp/sg_solo_live.log
-grep -aq "^SOLO LIVE: ALL PASS" /tmp/sg_solo_live.log && [ "$(grep -ac '^\[PASS\]' /tmp/sg_solo_live.log)" = "14" ] \
-    && echo "  PASS Solo live layers (14 cases)" || { echo "  FAIL Solo live layers (see /tmp/sg_solo_live.log)"; exit 1; }
+grep -aq "^SOLO LIVE: ALL PASS" /tmp/sg_solo_live.log && [ "$(grep -ac '^\[PASS\]' /tmp/sg_solo_live.log)" = "22" ] \
+    && echo "  PASS Solo live layers (22 cases: +6 gifts 2 egg / trade, +2 1-vs-2, 2026-12-11)" || { echo "  FAIL Solo live layers (see /tmp/sg_solo_live.log)"; exit 1; }
 
 echo
 echo "ALL AUTOMATED LAYERS GREEN (incl. real-UI activation + in-situ trade e2e + wild override + live egg hatch + live PC exit)."

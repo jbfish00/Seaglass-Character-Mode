@@ -463,6 +463,15 @@ SOLO_INIT_REFS = (0x0808072C, 0x080AA134, 0x080AA1CC, 0x080AB0A8, 0x080AEE7C, 0x
                   0x08223794)   # every aligned literal of CB2_InitBattle in the base ROM (pinned)
 SOLO_FREERESET = 0x0808642D
 SOLO_FINISH_LITS = (0x08086414,)  # HandleEndTurn_FinishBattle's pool word (the ROM's only literal of it)
+# Solo gifts (2026-12-08 ruling): gSpecials[0xBB] GiveEggFromDaycare (gSpecialsTable 0x0826DD68, docs/ROUTINE_MAP.md;
+# EggHatch is 0xC5 (egg_hook.py), the reference's -10 rule; the entry 0x080F5121 is a thunk to
+# _GiveEggFromDaycare(sb1 + 0x2700) 0x080F4F50) -> CM_SoloGiveEgg; each in-game trade wrapper's final `goto <resume>`
+# operand -> a Solo stub (callnative CM_SoloTradeToPC; goto <resume>).
+SOLO_SPECIAL_EGG_OFF, SOLO_GIVE_EGG = 0x26DD68 + 4 * 0xBB, 0x080F5121
+SOLO_STUBS_END = 0x08F4B800       # tools/tests/build_solo_gift_testrom.py's test script starts here
+# the live layers' negative controls (2026-12-11): own ROM + report names, so they never overwrite the shipping build's
+SOLO_CTL_SUFFIX = ("_oldgifts" if os.environ.get("CM_SOLO_OLD_GIFTS") == "1" else "") + \
+    ("_oldtwo" if os.environ.get("CM_SOLO_OLD_TWO") == "1" else "")
 SOLO_TIER_CONTROLS = ("CM_NO_SOLO", "CM_NO_MOVEBEST", "CM_NO_BEHAVIOUR", "CM_NO_LEGACY", "CM_NO_COMPAT",
                       "CM_NO_LEGACY_FORMS", "CM_NO_LEGACY_EFFECTS")
 
@@ -485,7 +494,7 @@ def solo_mode(data, syms, splice, cm, native_sites, hooks):
         addr[k] = at
         at += len(b)
     assert at <= SOLO_SCRIPT_ADDR, "Solo tables overrun the pre-script"
-    obj, elf, binf = (BUILD / ("solo_mode" + e) for e in (".o", ".elf", ".bin"))
+    obj, elf, binf = (BUILD / ("solo_mode" + SOLO_CTL_SUFFIX + e) for e in (".o", ".elf", ".bin"))
     subprocess.run(["arm-none-eabi-gcc", "-c", "-mthumb", "-mcpu=arm7tdmi", "-O2", "-ffreestanding", "-fno-builtin",
                     "-fno-jump-tables", "-Wall", "-Werror",
                     f"-DVAR_SOLO={VAR_SOLO:#x}", f"-DVAR_SOLO_HI={VAR_SOLO_HI:#x}", f"-DVAR_SOLO_LO={VAR_SOLO_LO:#x}",
@@ -496,6 +505,8 @@ def solo_mode(data, syms, splice, cm, native_sites, hooks):
                     f"-DSHIM_MATCH={hooks['match']:#x}", f"-DSHIM_GIVE_GATE={hooks['gate']:#x}",
                     f"-DSHIM_GIVE_NATIVE={hooks['native']:#x}", f"-DSHIM_CATCH_STUB={syms['CM_CatchOddsStub'] | 1:#x}",
                     *(["-DCM_SOLO_OLD_EVO"] if os.environ.get("CM_SOLO_OLD_EVO") == "1" else []),   # negative control
+                    *(["-DCM_SOLO_OLD_GIFTS"] if os.environ.get("CM_SOLO_OLD_GIFTS") == "1" else []),   # negative control
+                    *(["-DCM_SOLO_OLD_TWO"] if os.environ.get("CM_SOLO_OLD_TWO") == "1" else []),       # negative control
                     "-o", str(obj), str(ROOT / "src" / "solo_mode.c")], check=True)
     libgcc = subprocess.run(["arm-none-eabi-gcc", "-mthumb", "-mcpu=arm7tdmi", "-print-libgcc-file-name"],
                             check=True, capture_output=True, text=True).stdout.strip()
@@ -507,7 +518,8 @@ def solo_mode(data, syms, splice, cm, native_sites, hooks):
     nm = subprocess.run(["arm-none-eabi-nm", str(elf)], check=True, capture_output=True, text=True).stdout
     s = {m.group(2): int(m.group(1), 16) | 1 for m in re.finditer(r"^([0-9a-f]+) [Tt] (\w+)$", nm, re.M)}
     for need in ("CM_SoloMatch", "CM_SoloCatchOddsStub", "CM_SoloGiveGate", "CM_SoloGiveNative", "CM_CB2_InitBattle",
-                 "CM_SoloFinishBattle", "CM_SoloPushForms", "CM_SoloCommit", "CM_SoloStash", "CM_SoloSpecies"):
+                 "CM_SoloFinishBattle", "CM_SoloPushForms", "CM_SoloCommit", "CM_SoloStash", "CM_SoloSpecies",
+                 "CM_SoloGiveEgg", "CM_SoloTradeToPC"):
         assert need in s, f"missing Solo symbol {need}"
     splice(SOLO_ADDR, code, "Solo code")
     for k, b in blobs:
@@ -586,6 +598,23 @@ def solo_mode(data, syms, splice, cm, native_sites, hooks):
     assert SOLO_SCRIPT_ADDR + len(sc) <= SOLO_END
     splice(SOLO_SCRIPT_ADDR, sc, "Solo pre-script")
     retarget(goto_op, tail, SOLO_SCRIPT_ADDR, "entry script's goto <tail>")
+    retarget(SOLO_SPECIAL_EGG_OFF, SOLO_GIVE_EGG, s["CM_SoloGiveEgg"], "special 0xBB (GiveEggFromDaycare)")
+    # the trade wrappers (CM's blob at TRADE_SCRIPT_ADDR): each ends `special 0x100; special 0x101; waitstate; goto resume`
+    ttail = bytes([0x25, 0x00, 0x01, 0x25, 0x01, 0x01, 0x27, 0x05])
+    blob_off = TRADE_SCRIPT_ADDR - 0x08000000
+    blob = bytes(data[blob_off:blob_off + 0x400])
+    trade_words, stub_at = [], (SOLO_SCRIPT_ADDR + len(sc) + 3) & ~3
+    for j in TRADE_JUNCTIONS:
+        resume = 0x08000000 + j + len(TRADE_JUNCTION_BYTES)
+        k = blob.find(ttail + struct.pack("<I", resume))
+        assert k >= 0 and blob.count(ttail + struct.pack("<I", resume)) == 1, f"trade wrapper for {j:#x} not found"
+        word = blob_off + k + len(ttail)
+        stub = op_callnative(s["CM_SoloTradeToPC"]) + op_goto(resume)
+        assert stub_at + len(stub) <= SOLO_STUBS_END
+        splice(stub_at, stub, f"Solo trade stub {j:#x}")
+        retarget(word, resume, stub_at, f"trade wrapper resume {j:#x}")
+        trade_words.append((word + 0x08000000, stub_at, resume))
+        stub_at += (len(stub) + 3) & ~3
     rep = dict(code=len(code), code_addr=hex(SOLO_ADDR), script=hex(SOLO_SCRIPT_ADDR), script_len=len(sc),
                data={k: hex(v) for k, v in addr.items()}, data_end=hex(at), numbers=t["count"], entries=t["entries"],
                vars=[hex(VAR_SOLO), hex(VAR_SOLO_HI), hex(VAR_SOLO_LO)],
@@ -593,11 +622,14 @@ def solo_mode(data, syms, splice, cm, native_sites, hooks):
                shim={"match": hex(hooks["match"]), "gate": hex(hooks["gate"]), "native": hex(hooks["native"]),
                      "catch_stub": hex(syms["CM_CatchOddsStub"] | 1)},
                match_op=hex(match_op + 0x08000000), goto_op=hex(goto_op + 0x08000000), tail=hex(tail),
-               native_sites=[hex(x + 0x08000000) for x in native_sites])
-    (BUILD / "solo_report.json").write_text(json.dumps(rep, indent=1))
+               native_sites=[hex(x + 0x08000000) for x in native_sites],
+               egg_special=[hex(SOLO_SPECIAL_EGG_OFF + 0x08000000), hex(SOLO_GIVE_EGG)],
+               trade_words=[[hex(a), hex(b), hex(c)] for a, b, c in trade_words], stubs_end=hex(stub_at))
+    (BUILD / ("solo_report%s.json" % SOLO_CTL_SUFFIX)).write_text(json.dumps(rep, indent=1))
     print(f"Solo Mode: {len(code)} B code @ {SOLO_ADDR:#x}, {t['count']} numbers / {t['entries']} entries, "
           f"pre-script {len(sc)} B @ {SOLO_SCRIPT_ADDR:#x}; hooks: entry matcher + tail goto, catch veneer, gift "
-          f"trampoline, {len(native_sites)} native gives, {len(refs)} CB2_InitBattle words, {len(fl)} battle-end words")
+          f"trampoline, {len(native_sites)} native gives, {len(refs)} CB2_InitBattle words, {len(fl)} battle-end words, "
+          f"egg special, {len(trade_words)} trade wrappers")
     return rep
 
 
@@ -1711,6 +1743,8 @@ def main():
     out_rom = BUILD / "seaglass_cm.gba"
     if os.environ.get("CM_NO_SOLO") == "1":            # Solo control = the previous release (the shipped BPS is left alone)
         out_rom = BUILD / "seaglass_cm_nosolo.gba"
+    elif SOLO_CTL_SUFFIX:                               # live-layer controls (never shipped)
+        out_rom = BUILD / ("seaglass_cm%s.gba" % SOLO_CTL_SUFFIX)
     free = free_tutors(data, cm, FREE_TUTOR_GATE, FREE_TUTOR_BP_CONFIRM, FREE_TUTOR_TEXT)
     print("free tutors:", free)
     print("egg moves in the relearner:", egg_relearner(data, syms, EGG_COUNT_FN, EGG_LIST_SITE, EGG_GMRM))

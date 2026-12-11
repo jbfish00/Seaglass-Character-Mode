@@ -66,5 +66,29 @@ if run_layer gift; then
   solo_case gift_off PASS seaglass_cm_sologift tools/savestates/solo_active.ss tools/mgba_scripts/cm_solo_gift_test.lua 4 WANT=party SOLO_OFF=1
   solo_case gift_ctl FAIL seaglass_cm_sologift_ctl tools/savestates/solo_active.ss tools/mgba_scripts/cm_solo_gift_test.lua 4 WANT=pc
 fi
+if run_layer gifts2; then
+  # Solo gifts tier 2 (2026-12-11; ruling 2026-12-08): the Daycare egg and an in-game trade's Pokemon go to the PC; the
+  # CM_SOLO_OLD_GIFTS build (the wrappers' moves dropped) must FAIL. A lone mon is never moved. Needs solo_active.ss.
+  CM_SOLO_OLD_GIFTS=1 python3 tools/inject_character_mode.py > build/solo_oldgifts_build.log 2>&1 \
+    && for m in egg trade; do python3 -I tools/tests/build_solo_gifts2_testrom.py $m seaglass_cm.gba seaglass_cm_solo$m.gba \
+       && python3 -I tools/tests/build_solo_gifts2_testrom.py $m seaglass_cm_oldgifts.gba seaglass_cm_solo${m}_ctl.gba; done \
+       > build/solo_gifts2_build.log 2>&1 || { echo "[FAIL] Solo gifts 2 test ROMs"; fail=1; }
+  solo_case egg PASS seaglass_cm_soloegg tools/savestates/solo_active.ss tools/mgba_scripts/cm_solo_gifts2_test.lua 2 MODE=egg WANT=pc
+  solo_case egg_off PASS seaglass_cm_soloegg tools/savestates/solo_active.ss tools/mgba_scripts/cm_solo_gifts2_test.lua 2 \
+      MODE=egg WANT=party SOLO_OFF=1
+  solo_case egg_ctl FAIL seaglass_cm_soloegg_ctl tools/savestates/solo_active.ss tools/mgba_scripts/cm_solo_gifts2_test.lua 2 MODE=egg WANT=pc
+  solo_case trade PASS seaglass_cm_solotrade tools/savestates/solo_active.ss tools/mgba_scripts/cm_solo_gifts2_test.lua 2 MODE=trade WANT=pc
+  solo_case trade_lone PASS seaglass_cm_solotrade tools/savestates/solo_active.ss tools/mgba_scripts/cm_solo_gifts2_test.lua 2 \
+      MODE=trade LONE=1
+  solo_case trade_ctl FAIL seaglass_cm_solotrade_ctl tools/savestates/solo_active.ss tools/mgba_scripts/cm_solo_gifts2_test.lua 2 MODE=trade WANT=pc
+fi
+if run_layer two; then
+  # 1-vs-2 (2026-12-11; ruling 2026-12-08): two trainers vs one family member still get the family copy; CM_SOLO_OLD_TWO FAILS
+  CM_SOLO_OLD_TWO=1 python3 tools/inject_character_mode.py > build/solo_oldtwo_build.log 2>&1 \
+    && python3 tools/tests/solo_layout.py _oldtwo > /dev/null || { echo "[FAIL] Solo oldtwo control build"; fail=1; }
+  solo_case two PASS seaglass_cm tools/savestates/at_8_8.ss tools/mgba_scripts/cm_solo_battle_test.lua 9 SOLO=25 TWO=1
+  solo_case two_ctl FAIL seaglass_cm_oldtwo tools/savestates/at_8_8.ss tools/mgba_scripts/cm_solo_battle_test.lua 9 \
+      SOLO=25 TWO=1 SOLO_LAYOUT=build/solo_layout_oldtwo.lua
+fi
 [ $fail -eq 0 ] && echo "SOLO LIVE: ALL PASS" || echo "SOLO LIVE: FAILURES"
 exit $fail
