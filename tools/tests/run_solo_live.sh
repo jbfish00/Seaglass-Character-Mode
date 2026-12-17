@@ -90,5 +90,12 @@ if run_layer two; then
   solo_case two_ctl FAIL seaglass_cm_oldtwo tools/savestates/at_8_8.ss tools/mgba_scripts/cm_solo_battle_test.lua 9 \
       SOLO=25 TWO=1 SOLO_LAYOUT=build/solo_layout_oldtwo.lua
 fi
+if run_layer beh3; then
+  # Behaviour round 3 (2026-12-11): Disable 4-7 / Encore 4-8 / Taunt 3-5 stubs and Flail's 64ths, run on the emulated CPU from
+  # the real hook sites (cm_beh3_test.lua); the CM_NO_BEH3 build (the previous release) must FAIL.
+  CM_NO_BEH3=1 python3 tools/inject_character_mode.py > build/beh3_ctl_build.log 2>&1 || { echo "[FAIL] CM_NO_BEH3 build"; fail=1; }
+  solo_case beh3 PASS seaglass_cm tools/savestates/at_8_8.ss tools/mgba_scripts/cm_beh3_test.lua 5
+  solo_case beh3_ctl FAIL seaglass_cm_nobeh3 tools/savestates/at_8_8.ss tools/mgba_scripts/cm_beh3_test.lua 5
+fi
 [ $fail -eq 0 ] && echo "SOLO LIVE: ALL PASS" || echo "SOLO LIVE: FAILURES"
 exit $fail

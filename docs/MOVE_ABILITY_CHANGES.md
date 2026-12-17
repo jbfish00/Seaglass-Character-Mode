@@ -502,8 +502,12 @@ Every move the hack changed is raised to the best value any generation gave it (
 | Heal Bell / Soundproof (Gen V) | mixed | Soundproof Pokemon are not cured in Gen III-IV and VI-VII; cured in Gen V. Gen VIII onward: Soundproof party members are skipped but the user is always cured. Gen II and V cure everyone. Whether the holder is cured by an ally's Heal Bell: no in Gen III-IV and VI-VII, yes in Gen V, and Gen VIII onward cured only if it used the move itself. Gen V helps the holder most. |
 | Protean / Libero (Gen VI-VIII) | ability | Gen VI-VIII: changes type before every move. Gen IX: only once per switch-in. Gen VI-VIII is far stronger. Gen VIII: changes type before every move. Gen IX: only once per switch-in. |
 | Disguise (Gen VII) | ability | Gen VIII onward: breaking the disguise also costs Mimikyu 1/8 HP. Gen VII doesn't. |
+| Disable (Gen IV) | move | Gen IV: lasts 4-7 turns at random. Gen V onward: always 4 turns. (round 3, 2026-12-11) |
+| Encore (Gen IV) | move | Gen IV: lasts 4-8 turns at random. Gen V onward: 3 turns (4 if the target hasn't moved yet). (round 3) |
+| Taunt (Gen IV) | move | Gen IV: lasts 3-5 turns at random. Gen V onward: 3 turns (4 if the target hasn't moved yet). (round 3) |
+| Flail / Reversal (Gen IV) | move | Gen IV: power bands in 64ths of max HP (200 at 1/64 or less, 150 to 5/64, 100 to 12/64, 80 to 21/64, 40 to 42/64, else 20). Gen V onward: 48ths, slightly different cut-offs. (round 3) |
 
-**Not done yet in this engine:** round 3: Disable 4-7, Taunt 3-5, Encore 4-8, Flail / Reversal Gen IV bands, Explosion / Self-Destruct Defense halving, Moonlight / Morning Sun / Synthesis Gen II, Thrash, Swallow, Arena Trap / Magnet Pull / Shadow Tag (Gen III), Anger Point, Magic Guard, Moody, Battle Bond, Snow -> Hail outside Snow Warning, Dauntless / Intrepid (Seaglass, Lazarus), Protect 5th+ use (Spirits, Dreamstone). (EXPANSION_BINARIES.md bottom)
+**Not done yet in this engine:** round 3: Explosion / Self-Destruct Defense halving, Moonlight / Morning Sun / Synthesis Gen II, Thrash, Swallow, Arena Trap / Magnet Pull / Shadow Tag (Gen III), Anger Point, Magic Guard, Moody, Battle Bond, Snow -> Hail outside Snow Warning, Dauntless / Intrepid (Seaglass, Lazarus), Protect 5th+ use (Spirits, Dreamstone). (EXPANSION_BINARIES.md bottom)
 
 ## 4. Pokémon Legacy balance pass (in the release)
 

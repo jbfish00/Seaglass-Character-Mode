@@ -18,7 +18,7 @@ import json, struct, sys
 from pathlib import Path
 
 GBA = 0x08000000
-EXPECT = {"seaglass": 60, "lazarus": 60, "spirits": 61, "dreamstone": 60}      # pinned 2026-11-25 (round 2)
+EXPECT = {"seaglass": 72, "lazarus": 72, "spirits": 61, "dreamstone": 60}      # pinned 2026-11-25 (round 2); SG/LZ +12 round 3 (2026-12-11)
 # move table (address, stride) and move ids (same ids in all four)
 MT = {"seaglass": (0x086D29E0, 56), "lazarus": (0x088CFAC8, 52), "spirits": (0x0866F270, 48), "dreamstone": (0x08759858, 48)}
 MID = dict(doubleedge=38, takedown=36, astonish=310, extrasensory=326, needlearm=302, phantomforce=566, stomp=23, tackle=33,
@@ -47,6 +47,21 @@ SITES2 = {
     "lazarus": {"crash": [0x080A1722], "transistor": [0x080CE2DC, 0x080CE13E], "brick_break": [0x080A719C], "payback": [0x080CC800], "gale_wings": [0x08086088], "intimidate": [0x08289F86], "leaf_guard": [0x08286A2C], "parting_shot": [0x08284ECF], "heal_bell": [0x080A4822, 0x080A4832], "protean": [0x0809053C], "disguise": [0x0828975E]},
     "spirits": {"crash": [0x080978B6], "transistor": [0x080C6860, 0x080C6856], "brick_break": [0x0808662C], "destiny_bond": [0x080BCCEC], "payback": [0x080C6DA4], "gale_wings": [0x0807B822, 0x0807B8B0], "intimidate": [0x0809FAD6, 0x0809FB08], "leaf_guard": [0x08255438], "parting_shot": [0x08253C3C], "heal_bell": [0x0808DEDE, 0x0808DF22], "dauntless_intrepid": [0x080C4602, 0x080C3DEC], "protean": [0x080B741A], "disguise": [0x08257C69]},
     "dreamstone": {"crash": [0x08099C80], "transistor": [0x080C8BF4, 0x080C8C0C], "brick_break": [0x080852E2], "destiny_bond": [0x080C0D8C], "payback": [0x080BBB22], "gale_wings": [0x08079E6C], "intimidate": [0x080A2802, 0x080A2834], "leaf_guard": [0x08266FBB], "parting_shot": [0x082654A4], "heal_bell": [0x0808D1BC, 0x0808D200], "dauntless_intrepid": [0x080C395E, 0x080C3E52], "protean": [0x080B74C2], "disguise": [0x08269B69]},
+}
+
+
+# round 3 (2026-12-11): Random-turn stubs in a dead function + Flail / Reversal band immediates
+SITES3 = {
+    "seaglass": dict(random32=0x081D931C, disable=(0x080A2B5A, 0x0805DE18, 0xB50E, (10, 0x4008), (12, 0x3004), (16, 0x4302)),
+                     encore=(0x080A2C6C, 0x0805DE2C, 0x080A2CC2), taunt=(0x080A4AD0, 0x0805DE40, 0x080A4B20),
+                     flail_scale=0x080CB1B4,
+                     flail_cmp=[(0x080CB1BE, 1), (0x080CB1C4, 5), (0x080CB1CA, 12), (0x080CB1D0, 21), (0x080CB1D6, 42),
+                                (0x080CB1DE, 64)]),
+    "lazarus": dict(random32=0x081F59FC, disable=(0x080A3C1A, 0x081790E8, 0xB50B, (10, 0x4008), (12, 0x3004), (18, 0x4313)),
+                    encore=(0x080A3D62, 0x08179100, 0x080A3D7C), taunt=(0x080A5B34, 0x08179114, 0x080A5B88),
+                    flail_scale=0x080CC1A4,
+                    flail_cmp=[(0x080CC1AE, 1), (0x080CC1B4, 5), (0x080CC1BA, 12), (0x080CC1C0, 21), (0x080CC1C6, 42),
+                               (0x080CC1CE, 64)]),
 }
 
 
@@ -134,6 +149,20 @@ def meaning(h, r):
     out["Heal Bell cures Soundproof"] = u16(r, lp) >> 11 == 0b11100 and nop(pt)
     out["Protean / Libero every move"] = nop(S2["protean"][0])
     out["Disguise no HP loss"] = p32(S2["disguise"][0] + 4) == S2["disguise"][0] + 8
+    # ---- round 3
+    if h in SITES3:
+        S3 = SITES3[h]
+        rnd = lambda stub, push: u16(r, stub) == push and bl(r, stub + 2) == S3["random32"]
+        site, stub, push, *ops = S3["disable"]
+        out["Disable 4-7"] = bl(r, site) == stub and rnd(stub, push) and all(u16(r, stub + d) == v for d, v in ops)
+        site, stub, fb = S3["encore"]
+        out["Encore 4-8"] = bl(r, site) == stub and rnd(stub, 0xB507) and u16(r, stub + 8) == 0x2305 \
+            and u16(r, stub + 14) == 0x3304 and bt(fb) == site
+        site, stub, fb = S3["taunt"]
+        out["Taunt 3-5"] = bl(r, site) == stub and rnd(stub, 0xB50D) and u16(r, stub + 8) == 0x2103 \
+            and u16(r, stub + 14) == 0x3103 and bt(fb) == site
+        out["Flail / Reversal Gen IV bands"] = u16(r, S3["flail_scale"]) == 0x2240 and all(
+            u16(r, a) == 0x2800 | v for a, v in S3["flail_cmp"])
     return out
 
 
@@ -155,7 +184,11 @@ def main():
         sys.path.insert(0, str(Path(__file__).resolve().parent))
         import check_solo
         if root.resolve() == check_solo.ROOT:
+            # round 3 is checked here: the view undoes it, so put back exactly the edits the ROM really had
+            had = [(ad, t) for ad, f, t in check_solo.beh3_edits() if bytes(shipped[ad - GBA:ad - GBA + len(t)]) == t]
             shipped = check_solo.solo_off_view(shipped)
+            for ad, t in had:
+                shipped[ad - GBA:ad - GBA + len(t)] = t
     except ImportError:                        # a repo copy without Solo
         pass
     shipped = legacy.legacy_off_view(shipped)

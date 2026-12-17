@@ -68,8 +68,24 @@ def hook_words(rep):
     return w
 
 
-def solo_off_view(rom, base=None):
+def beh3_edits():
+    """Behaviour round 3 (2026-12-11), the newest tier: its edits from tools/character_mode/behaviour_cards.json."""
+    cards = json.loads((ROOT / "tools" / "character_mode" / "behaviour_cards.json").read_text())
+    return [(int(e["addr"], 16), bytes.fromhex(e["from"]), bytes.fromhex(e["to"])) for e in cards["edits"] if e.get("round") == 3]
+
+
+def beh3_off_view(rom):
+    """The ROM with behaviour round 3 undone where its bytes are present (every older tier's control leaves it out);
+    check_behaviour.py checks round 3 itself, against the CM_NO_BEH3 control."""
     b = bytearray(rom)
+    for a, f, t in beh3_edits():
+        if bytes(b[o(a):o(a) + len(t)]) == t:
+            b[o(a):o(a) + len(f)] = f
+    return b
+
+
+def solo_off_view(rom, base=None):
+    b = beh3_off_view(rom)
     if not (BUILD / "solo_report.json").exists():
         return b
     rep = report()
@@ -172,7 +188,8 @@ def checks(rom, base, ctl, rep):
        all(struct.pack("<H", int(v, 16)) in bytes(rom[o(lo):o(hi)]) for v in rep["vars"]))
     regs = regions(rep)
     words = {a + k for a, _, _ in hook_words(rep) for k in range(4)}     # byte ranges: callnative operands are unaligned
-    stray = [hex(i + GBA) for i in range(len(rom)) if rom[i] != ctl[i]
+    rv = beh3_off_view(rom)       # behaviour round 3 is newer than Solo (CM_NO_SOLO leaves it out); checked by check_behaviour
+    stray = [hex(i + GBA) for i in range(len(rom)) if rv[i] != ctl[i]
              and not any(a <= i + GBA < b for a, b in regs) and i + GBA not in words][:5]
     ok("the shipping ROM differs from the CM_NO_SOLO build only in Solo's code / tables / pre-script and its %d hook words "
        "(%s)" % (len(words), stray), len(rom) == len(ctl) and not stray)
