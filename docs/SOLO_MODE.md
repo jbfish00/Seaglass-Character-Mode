@@ -43,8 +43,15 @@ not have (its dex is curated: 430 numbers, e.g. no Gen 4 species) gets the game'
   family faints the battle ends as a loss. The other party members are never sent out, everyone is back in their own
   slot and the party is healed. With Solo off the same party sends out the next Pokémon instead.
 
-Not seen live: a real two-trainer encounter on the map (the 1-vs-2 layer forces the flag on a wild battle), an
-evolution after a Solo battle, a hack-specific multi battle.
+- **Evolving after a Solo battle** (seen live 2026-12-20, `run_solo_live.sh` evo / evo_off / evo_ctl): a Caterpie in party
+  slot 1, one EXP point short of Lv7, wins a wild battle as the only family member (it is slot 0 of the battle's party).
+  After the battle the real slot 1 evolves into Metapod and the lead (slot 0) is untouched: `CM_SoloFinishBattle` moves the
+  level-up bits from battle slots to real slots. The `CM_SOLO_OLD_EVO` build leaves the bits on battle slots, so the
+  game checks slot 0 instead and Caterpie stays Caterpie (the control fails). With Solo off, slot 1 is Metapod exactly
+  when it reached Lv7. The test re-encodes the party mon with `mon_decrypt.lua`'s `M.edit` (decrypt, edit, checksum,
+  re-encrypt).
+
+Not seen live: a real two-trainer encounter on the map (the 1-vs-2 layer forces the flag on a wild battle), a hack-specific multi battle.
 
 ## Code
 

@@ -60,6 +60,18 @@ if run_layer white; then
   solo_case white_off PASS seaglass_cm tools/savestates/at_8_8.ss tools/mgba_scripts/cm_solo_battle_test.lua 3 SOLO=0 WHITE=1
   solo_case white_ctl FAIL seaglass_cm_nosolo tools/savestates/at_8_8.ss tools/mgba_scripts/cm_solo_battle_test.lua 9 SOLO=25 WHITE=1
 fi
+if run_layer evo; then
+  # evolution (2026-12-20): slot 1 re-encoded as Caterpie Lv6, 1 EXP short of Lv7; Solo Caterpie wins a wild battle alone and
+  # the REAL slot 1 evolves into Metapod, X (slot 0) untouched (gLeveledUpInBattle remapped from battle to real slots).
+  # Solo off: X fights, slot 1 is Metapod exactly when it reached Lv7. The CM_SOLO_OLD_EVO build (bits left on battle
+  # slots) checks X instead: Caterpie stays Caterpie, FAILS.
+  CM_SOLO_OLD_EVO=1 python3 tools/inject_character_mode.py > build/solo_oldevo_build.log 2>&1 \
+    && python3 tools/tests/solo_layout.py _oldevo > /dev/null || { echo "[FAIL] Solo oldevo control build"; fail=1; }
+  solo_case evo PASS seaglass_cm tools/savestates/at_8_8.ss tools/mgba_scripts/cm_solo_battle_test.lua 8 SOLO=10 EVO=1
+  solo_case evo_off PASS seaglass_cm tools/savestates/at_8_8.ss tools/mgba_scripts/cm_solo_battle_test.lua 4 SOLO=0 EVO=1
+  solo_case evo_ctl FAIL seaglass_cm_oldevo tools/savestates/at_8_8.ss tools/mgba_scripts/cm_solo_battle_test.lua 8 \
+      SOLO=10 EVO=1 SOLO_LAYOUT=build/solo_layout_oldevo.lua
+fi
 if run_layer catch; then
   # catching: CM off, VAR_SOLO set, wild Zigzagoon at full HP, seed 2 (its vanilla roll breaks out without the guarantee)
   solo_case catch PASS seaglass_cm tools/savestates/battle_menu2.ss tools/mgba_scripts/cm_sure_catch_test.lua 2 CM_ON=0 SOLO=25 SEED=2 EXPECT=sure

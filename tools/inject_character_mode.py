@@ -471,7 +471,8 @@ SOLO_SPECIAL_EGG_OFF, SOLO_GIVE_EGG = 0x26DD68 + 4 * 0xBB, 0x080F5121
 SOLO_STUBS_END = 0x08F4B800       # tools/tests/build_solo_gift_testrom.py's test script starts here
 # the live layers' negative controls (2026-12-11): own ROM + report names, so they never overwrite the shipping build's
 SOLO_CTL_SUFFIX = ("_oldgifts" if os.environ.get("CM_SOLO_OLD_GIFTS") == "1" else "") + \
-    ("_oldtwo" if os.environ.get("CM_SOLO_OLD_TWO") == "1" else "")
+    ("_oldtwo" if os.environ.get("CM_SOLO_OLD_TWO") == "1" else "") + \
+    ("_oldevo" if os.environ.get("CM_SOLO_OLD_EVO") == "1" else "")   # Solo evolution layer's control (2026-12-20)
 SOLO_TIER_CONTROLS = ("CM_NO_SOLO", "CM_NO_MOVEBEST", "CM_NO_BEHAVIOUR", "CM_NO_LEGACY", "CM_NO_COMPAT",
                       "CM_NO_LEGACY_FORMS", "CM_NO_LEGACY_EFFECTS")
 

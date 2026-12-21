@@ -662,8 +662,8 @@ python3 tools/tests/check_solo.py > /tmp/sg_solo_static.log 2>&1; grep -aq "^sol
     && echo "  PASS Solo static checks (14 + 12 tampers + off-view)" || { echo "  FAIL Solo static checks (see /tmp/sg_solo_static.log)"; exit 1; }
 bash tools/tests/run_solo_live.sh > /tmp/sg_solo_live.log 2>&1 || true
 grep -a "^\[" /tmp/sg_solo_live.log
-grep -aq "^SOLO LIVE: ALL PASS" /tmp/sg_solo_live.log && [ "$(grep -ac '^\[PASS\]' /tmp/sg_solo_live.log)" = "27" ] \
-    && echo "  PASS Solo live layers (27 cases: +3 blackout 2026-12-20, +6 gifts 2 egg / trade, +2 1-vs-2, +2 behaviour round 3, 2026-12-11)" || { echo "  FAIL Solo live layers (see /tmp/sg_solo_live.log)"; exit 1; }
+grep -aq "^SOLO LIVE: ALL PASS" /tmp/sg_solo_live.log && [ "$(grep -ac '^\[PASS\]' /tmp/sg_solo_live.log)" = "30" ] \
+    && echo "  PASS Solo live layers (30 cases: +3 evolution, +3 blackout 2026-12-20, +6 gifts 2 egg / trade, +2 1-vs-2, +2 behaviour round 3, 2026-12-11)" || { echo "  FAIL Solo live layers (see /tmp/sg_solo_live.log)"; exit 1; }
 
 echo
 echo "ALL AUTOMATED LAYERS GREEN (incl. real-UI activation + in-situ trade e2e + wild override + live egg hatch + live PC exit)."
