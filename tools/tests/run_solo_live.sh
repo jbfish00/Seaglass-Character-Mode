@@ -52,6 +52,14 @@ if run_layer battle; then
   solo_case battle_off PASS seaglass_cm tools/savestates/at_8_8.ss tools/mgba_scripts/cm_solo_battle_test.lua 4 SOLO=0
   solo_case battle_ctl FAIL seaglass_cm_nosolo tools/savestates/at_8_8.ss tools/mgba_scripts/cm_solo_battle_test.lua 9 SOLO=25
 fi
+if run_layer white; then
+  # blackout (2026-12-20): the battler at 1 HP, the foe made to hit first. Solo: the family (Pikachu) faints with X alive ->
+  # a lost battle (gBattleOutcome 2), X never sent out, [X, Pikachu] back with Pikachu healed. Solo off: X faints, the
+  # battle goes on (outcome 0). The CM_NO_SOLO build has no battle wrapper: FAILS.
+  solo_case white PASS seaglass_cm tools/savestates/at_8_8.ss tools/mgba_scripts/cm_solo_battle_test.lua 9 SOLO=25 WHITE=1
+  solo_case white_off PASS seaglass_cm tools/savestates/at_8_8.ss tools/mgba_scripts/cm_solo_battle_test.lua 3 SOLO=0 WHITE=1
+  solo_case white_ctl FAIL seaglass_cm_nosolo tools/savestates/at_8_8.ss tools/mgba_scripts/cm_solo_battle_test.lua 9 SOLO=25 WHITE=1
+fi
 if run_layer catch; then
   # catching: CM off, VAR_SOLO set, wild Zigzagoon at full HP, seed 2 (its vanilla roll breaks out without the guarantee)
   solo_case catch PASS seaglass_cm tools/savestates/battle_menu2.ss tools/mgba_scripts/cm_sure_catch_test.lua 2 CM_ON=0 SOLO=25 SEED=2 EXPECT=sure

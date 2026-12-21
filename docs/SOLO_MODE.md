@@ -39,8 +39,12 @@ not have (its dex is curated: 430 numbers, e.g. no Gen 4 species) gets the game'
 - Character Mode is off in a Solo save: no roster, roster screen, wild-intro roster line or roster encounters.
   Everything that applies to every save still does (EXP rate, Extras, free tutors, HMs).
 
-Not seen live: a real two-trainer encounter on the map (the 1-vs-2 layer forces the flag on a wild battle), a whiteout,
-an evolution after a Solo battle, a hack-specific multi battle.
+- **Blacking out** in a Solo battle (seen live 2026-12-20, `run_solo_live.sh` white / white_off / white_ctl): when the
+  family faints the battle ends as a loss. The other party members are never sent out, everyone is back in their own
+  slot and the party is healed. With Solo off the same party sends out the next Pokémon instead.
+
+Not seen live: a real two-trainer encounter on the map (the 1-vs-2 layer forces the flag on a wild battle), an
+evolution after a Solo battle, a hack-specific multi battle.
 
 ## Code
 

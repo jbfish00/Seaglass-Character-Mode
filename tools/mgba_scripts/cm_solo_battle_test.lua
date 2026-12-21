@@ -12,7 +12,11 @@
 --            cleared again at the end of that frame, so only Solo's decision sees two trainers. With one family member
 --            the copy is still made (the SOLO=25 assertions); the CM_SOLO_OLD_TWO build keeps the whole party there and
 --            FAILS them.
--- Env: SOLO, TWO, CM_EXPECT_CHECKS, CM_SHOT (png prefix). Needs MGBA_HEADLESS_DEBUGGER=1 (a breakpoint on CM_CB2_InitBattle).
+--   WHITE=1: blackout (2026-12-20): at the action menu the battler's HP is set to 1 (once) and the foe made fast, strong
+--            and bulky; FIGHT until the foe's hit lands. SOLO=25: the family (Pikachu) faints with X alive -> a lost
+--            battle (gBattleOutcome 2, 800 frames after the faint), X never sent out, afterwards [X, Pikachu] with
+--            Pikachu healed by the whiteout. SOLO=0: X leads and faints; the battle goes on (outcome 0).
+-- Env: SOLO, TWO, WHITE, CM_EXPECT_CHECKS, CM_SHOT (png prefix). Needs MGBA_HEADLESS_DEBUGGER=1 (a breakpoint on CM_CB2_InitBattle).
 local H = dofile("tools/mgba_scripts/harness.lua")
 local L = dofile(os.getenv("SOLO_LAYOUT") or "build/solo_layout.lua")   -- a control build: its own layout
 local D = dofile("tools/mgba_scripts/mon_decrypt.lua")
@@ -24,6 +28,9 @@ local GBATTLEMONS = 0x02000360
 local PIKACHU = "88f27b1b6b49c93cbbd5d5d5d5d5d5d5d5d50202bbd5d5d5d5d5d500959b0000fabbb2279ebb5238e3897318c4bbe627cebb"
     .. "b227fda59a27e3bbb227e3bbb227e3bbb227e3e1372627e9951be3bbb2270000000005ff120012000b000a000e0009000c00"
 local hits, inBattle, done = 0, nil, false
+local WHITE = os.getenv("WHITE") == "1"
+local OUTCOME = 0x02000698                 -- gBattleOutcome (intake/data/seaglass.symmatch.json; WHITE asserts it both ways)
+local weakened, faintAt, outcomeAfter, xSent = false, nil, nil, false
 local introAt, origS0, endedAt
 
 local function party()
@@ -95,15 +102,37 @@ H.onFrame(function(f)
         if SOLO ~= 0 and inBattle.ptr ~= 0 and ptr() == 0 and f > introAt + 420 then endedAt = f; H.log("battle ended at f=" .. f) end
         if SOLO == 0 and f == introAt + 1800 then endedAt = f - 90 end
     end
+    if WHITE and introAt and inBattle and f >= introAt + 420 then
+        if not weakened then
+            weakened = true
+            emu:write16(GBATTLEMONS + 0x2A, 1); emu:write16(GBATTLEMONS + 0x02, 1); emu:write16(GBATTLEMONS + 0x08, 1)   -- ours: 1 HP, attack + sp. atk 1
+            H.log("WHITE: battler 0 (species " .. emu:read16(GBATTLEMONS) .. ") at 1 HP")
+        end
+        if not faintAt then
+            emu:write16(GBATTLEMONS + 0x60 + 0x2A, 500); emu:write16(GBATTLEMONS + 0x60 + 0x06, 999)
+            emu:write16(GBATTLEMONS + 0x60 + 0x02, 999); emu:write16(GBATTLEMONS + 0x60 + 0x08, 999)   -- foe: bulky, first, strong
+            if emu:read16(GBATTLEMONS + 0x2A) == 0 then faintAt = f; H.log("WHITE: battler 0 fainted at f=" .. f) end
+        end
+        if SOLO ~= 0 and emu:read16(GBATTLEMONS) == origS0 and origS0 ~= 25 then xSent = true end
+        if faintAt and f == faintAt + 800 then outcomeAfter = emu:read8(OUTCOME); H.log("WHITE: gBattleOutcome 800 frames after the faint: " .. outcomeAfter) end
+        if SOLO == 0 and faintAt and f == faintAt + 900 then endedAt = f end
+    end
+    -- WHITE: FIGHT + the first move, B through the texts, until the faint
+    if WHITE and introAt and f > introAt + 440 and not faintAt and f < introAt + 6000 then
+        local k = (f - introAt) % 120
+        if k == 0 then H.press(K.A, 4) elseif k == 40 then H.press(K.A, 4) elseif k == 80 then H.press(K.B, 4) end
+    end
+    if WHITE and faintAt and SOLO ~= 0 and not endedAt and (f - faintAt) % 60 == 0 then H.press(K.B, 4) end
     -- run: the action menu's Run is bottom-right; B clears text, the cycle repeats until the battle is over
-    if introAt and f > introAt + 440 and f < introAt + 3000 and not endedAt then
+    if not WHITE and introAt and f > introAt + 440 and f < introAt + 3000 and not endedAt then
         local k = (f - introAt) % 120
         if k == 0 then H.press(K.RIGHT, 4) elseif k == 20 then H.press(K.DOWN, 4)
         elseif k == 40 then H.press(K.A, 4) elseif k == 80 then H.press(K.B, 4) end
     end
     if endedAt and f == endedAt + 1 then H.clearInput() end
     if done then return end
-    if (endedAt and f == endedAt + 90) or f == 9000 then
+    if WHITE and endedAt and SOLO ~= 0 and f > endedAt and f < endedAt + 1500 and (f - endedAt) % 60 == 0 then H.press(K.A, 4) end
+    if (endedAt and f == endedAt + (WHITE and SOLO ~= 0 and 1600 or 90)) or f == 12000 then
         done = true
         local p = party()
         local after = { count = emu:read8(H.gPlayerPartyCount), s0 = p[1], s1 = p[2], ptr = ptr() }
@@ -111,6 +140,21 @@ H.onFrame(function(f)
         if SHOT then emu:screenshot(SHOT .. "_after.png") end
         H.assertTrue("a wild battle started (Solo's battle wrapper ran)", introAt ~= nil)
         if not introAt or not inBattle then H.finish() return end
+        if WHITE then
+            H.assertTrue("WHITE: battler 0 fainted", faintAt ~= nil)
+            H.assertEq("WHITE: gBattleOutcome 800 frames after the faint", outcomeAfter or -1, SOLO ~= 0 and 2 or 0)
+            if SOLO ~= 0 then
+                H.assertEq("WHITE: battle party = the family only (count)", inBattle.count, 1)
+                H.assertEq("WHITE: the mon sent out is Pikachu", inBattle.sent, 25)
+                H.assertEq("WHITE: X (not family) never sent out", xSent and 1 or 0, 0)
+                H.assertTrue("WHITE: after, [X, Pikachu] in their own slots", after.count == 2 and after.s0 == origS0 and after.s1 == 25)
+                local hp, mx = emu:read16(H.gPlayerParty + 100 + 0x56), emu:read16(H.gPlayerParty + 100 + 0x58)
+                H.log("WHITE: Pikachu hp " .. hp .. "/" .. mx)
+                H.assertTrue("WHITE: the whiteout healed Pikachu (HP = max)", hp == mx and hp > 0)
+                H.assertEq("WHITE: the copy pointer is cleared", after.ptr, 0)
+            end
+            H.finish() return
+        end
         if SOLO ~= 0 then
             H.assertEq("battle party = the family only (count)", inBattle.count, 1)
             H.assertTrue("the battle ended (the copy was merged back)", endedAt ~= nil)
