@@ -1788,7 +1788,7 @@ def main():
         sys.path.insert(0, str(HERE))
         import bpatch
         _cards = bpatch.load(ROOT / "tools/character_mode/behaviour_cards.json")
-        # Round 3 (2026-12-11: Disable 4-7, Encore 4-8, Taunt 3-5, Flail / Reversal Gen IV bands; edits tagged "round": 3,
+        # Round 3 (2026-12-11: Disable 4-7, Encore 4-8, Taunt 3-5; edits tagged "round": 3,
         # made by tools/character_mode/round3/make_beh3.py). Newest tier: CM_NO_BEH3=1 builds build/seaglass_cm_nobeh3.gba =
         # the previous release byte for byte, and every older tier's control (SOLO_TIER_CONTROLS) leaves round 3 out too.
         if beh3_off():

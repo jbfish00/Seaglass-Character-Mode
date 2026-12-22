@@ -18,7 +18,7 @@ import json, struct, sys
 from pathlib import Path
 
 GBA = 0x08000000
-EXPECT = {"seaglass": 72, "lazarus": 72, "spirits": 61, "dreamstone": 60}      # pinned 2026-11-25 (round 2); SG/LZ +12 round 3 (2026-12-11)
+EXPECT = {"seaglass": 66, "lazarus": 66, "spirits": 61, "dreamstone": 60}      # pinned 2026-11-25 (round 2); SG/LZ +12 round 3 (2026-12-11); -6 Flail / Reversal undone (2026-12-21)
 # move table (address, stride) and move ids (same ids in all four)
 MT = {"seaglass": (0x086D29E0, 56), "lazarus": (0x088CFAC8, 52), "spirits": (0x0866F270, 48), "dreamstone": (0x08759858, 48)}
 MID = dict(doubleedge=38, takedown=36, astonish=310, extrasensory=326, needlearm=302, phantomforce=566, stomp=23, tackle=33,
@@ -50,18 +50,18 @@ SITES2 = {
 }
 
 
-# round 3 (2026-12-11): Random-turn stubs in a dead function + Flail / Reversal band immediates
+# round 3 (2026-12-11): Random-turn stubs in a dead function; Flail / Reversal band sites (own-bands pin)
 SITES3 = {
     "seaglass": dict(random32=0x081D931C, disable=(0x080A2B5A, 0x0805DE18, 0xB50E, (10, 0x4008), (12, 0x3004), (16, 0x4302)),
                      encore=(0x080A2C6C, 0x0805DE2C, 0x080A2CC2), taunt=(0x080A4AD0, 0x0805DE40, 0x080A4B20),
                      flail_scale=0x080CB1B4,
-                     flail_cmp=[(0x080CB1BE, 1), (0x080CB1C4, 5), (0x080CB1CA, 12), (0x080CB1D0, 21), (0x080CB1D6, 42),
-                                (0x080CB1DE, 64)]),
+                     flail_cmp=[(0x080CB1BE, 1), (0x080CB1C4, 4), (0x080CB1CA, 9), (0x080CB1D0, 16), (0x080CB1D6, 32),
+                                (0x080CB1DE, 48)]),
     "lazarus": dict(random32=0x081F59FC, disable=(0x080A3C1A, 0x081790E8, 0xB50B, (10, 0x4008), (12, 0x3004), (18, 0x4313)),
                     encore=(0x080A3D62, 0x08179100, 0x080A3D7C), taunt=(0x080A5B34, 0x08179114, 0x080A5B88),
                     flail_scale=0x080CC1A4,
-                    flail_cmp=[(0x080CC1AE, 1), (0x080CC1B4, 5), (0x080CC1BA, 12), (0x080CC1C0, 21), (0x080CC1C6, 42),
-                               (0x080CC1CE, 64)]),
+                    flail_cmp=[(0x080CC1AE, 1), (0x080CC1B4, 4), (0x080CC1BA, 9), (0x080CC1C0, 16), (0x080CC1C6, 32),
+                               (0x080CC1CE, 48)]),
 }
 
 
@@ -161,9 +161,14 @@ def meaning(h, r):
         site, stub, fb = S3["taunt"]
         out["Taunt 3-5"] = bl(r, site) == stub and rnd(stub, 0xB50D) and u16(r, stub + 8) == 0x2103 \
             and u16(r, stub + 14) == 0x3103 and bt(fb) == site
-        out["Flail / Reversal Gen IV bands"] = u16(r, S3["flail_scale"]) == 0x2240 and all(
-            u16(r, a) == 0x2800 | v for a, v in S3["flail_cmp"])
     return out
+
+
+def flail_own(h, r):
+    """True = Flail / Reversal still use the hack's own HP bands: GetScaledHPFraction(.., 48), edges 1/4/9/16/32/48. The Gen IV
+    bands (64ths, 2026-12-11) were undone on the user's word 2026-12-21; no card may touch these halfwords."""
+    S3 = SITES3[h]
+    return u16(r, S3["flail_scale"]) == 0x2230 and all(u16(r, a) == 0x2800 | v for a, v in S3["flail_cmp"])
 
 
 DEFAULT = "seaglass"         # repo copies set their hack here, so `python3 tools/tests/check_behaviour.py` runs with no args
@@ -208,6 +213,10 @@ def main():
         print("%s %s" % ("PASS" if v else "FAIL", k))
     rc |= not all(m.values())
     print("meaning layer: %d/%d cards present" % (sum(m.values()), len(m)))
+    if h in SITES3:
+        own = flail_own(h, shipped)
+        print("%s Flail / Reversal keep the hack's own HP bands (48ths)" % ("PASS" if own else "FAIL"))
+        rc |= not own
     # ---- controls (each must fail) ----
     ok = 0; want = 0
     mc = meaning(h, control)
@@ -235,6 +244,13 @@ def main():
     else:
         print("CONTROL FAIL: wrong pin not caught")
     SITES[h] = s0
+    if h in SITES3:                            # Flail / Reversal: one tamper per halfword, each must be caught
+        for a_, to in [(SITES3[h]["flail_scale"], 0x2240)] + [(a, 0x2800 | v + 1) for a, v in SITES3[h]["flail_cmp"]]:
+            t = bytearray(shipped); struct.pack_into("<H", t, a_ - GBA, to); want += 1
+            if not flail_own(h, t):
+                ok += 1
+            else:
+                print("CONTROL FAIL: changed Flail / Reversal band not caught", hex(a_))
     print("negative controls: %d/%d" % (ok, want))
     rc |= ok != want
     print("ALL PASS" if not rc else "FAILED")

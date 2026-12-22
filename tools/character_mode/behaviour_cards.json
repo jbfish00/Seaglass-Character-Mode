@@ -537,60 +537,6 @@
    "to": "d6e7",
    "why": "fallback 4 -> the same stub",
    "round": 3
-  },
-  {
-   "card": "Flail / Reversal Gen IV bands",
-   "kind": "imm",
-   "addr": "0x080cb1b4",
-   "from": "3022",
-   "to": "4022",
-   "why": "HP scale 48 -> 64",
-   "round": 3
-  },
-  {
-   "card": "Flail / Reversal Gen IV bands",
-   "kind": "imm",
-   "addr": "0x080cb1c4",
-   "from": "0428",
-   "to": "0528",
-   "why": "band edge in 64ths (Gen IV 1/5/12/21/42/64)",
-   "round": 3
-  },
-  {
-   "card": "Flail / Reversal Gen IV bands",
-   "kind": "imm",
-   "addr": "0x080cb1ca",
-   "from": "0928",
-   "to": "0c28",
-   "why": "band edge in 64ths (Gen IV 1/5/12/21/42/64)",
-   "round": 3
-  },
-  {
-   "card": "Flail / Reversal Gen IV bands",
-   "kind": "imm",
-   "addr": "0x080cb1d0",
-   "from": "1028",
-   "to": "1528",
-   "why": "band edge in 64ths (Gen IV 1/5/12/21/42/64)",
-   "round": 3
-  },
-  {
-   "card": "Flail / Reversal Gen IV bands",
-   "kind": "imm",
-   "addr": "0x080cb1d6",
-   "from": "2028",
-   "to": "2a28",
-   "why": "band edge in 64ths (Gen IV 1/5/12/21/42/64)",
-   "round": 3
-  },
-  {
-   "card": "Flail / Reversal Gen IV bands",
-   "kind": "imm",
-   "addr": "0x080cb1de",
-   "from": "3028",
-   "to": "4028",
-   "why": "band edge in 64ths (Gen IV 1/5/12/21/42/64)",
-   "round": 3
   }
  ]
 }

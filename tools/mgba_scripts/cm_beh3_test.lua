@@ -5,9 +5,9 @@
 --   Disable  site 0x080A2B5A, r2 = 0xA0 (the byte with its low nibble cleared) -> r2 = 0xA0 | t, t in 4..7, all seen
 --   Encore   site 0x080A2C6C, r3 = 0                                         -> r3 in 4..8, all seen
 --   Taunt    site 0x080A4AD0, r1 = 0, carry clear                             -> r1 in 3..5, all seen
---   Flail    site 0x080CB1B4, r1 = maxHP 96, [r3+42] = HP 30                  -> GetScaledHPFraction = 20 (64ths; 48ths = 15)
+--   Flail    site 0x080CB1B4, r1 = maxHP 96, [r3+42] = HP 30                  -> GetScaledHPFraction = 15 (own 48ths; 64ths would be 20)
 -- Each also checks the registers the stub must keep. The CM_NO_BEH3 build (the previous release) FAILS: Disable 4,
--- Encore 3, Taunt 3, Flail 15. Env: CM_EXPECT_CHECKS, N (draws per random card, default 120).
+-- Encore 3, Taunt 3 (Flail is 15 in both: never edited since 2026-12-21). Env: CM_EXPECT_CHECKS, N (draws per random card, default 120).
 local H = dofile("tools/mgba_scripts/harness.lua")
 local N = tonumber(os.getenv("N") or "120")
 local HOOK = 0x080007B0          -- ReadKeys (main loop, once a frame; CallCallbacks is not reached from this state)
@@ -49,7 +49,7 @@ local function report()
     H.assertTrue("Encore: every draw 4..8 and all five seen", seen(e.vals, 4, 8))
     H.assertTrue("Taunt: every draw 3..5 and all three seen", seen(t.vals, 3, 5))
     H.assertTrue("the stubs keep the caller's registers", d.kept and e.kept and t.kept)
-    H.assertEq("Flail: GetScaledHPFraction(30, 96) (64ths)", next(f.vals), 20)
+    H.assertEq("Flail: GetScaledHPFraction(30, 96) (the hack's own 48ths)", next(f.vals), 15)
     H.finish()
 end
 

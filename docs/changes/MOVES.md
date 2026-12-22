@@ -2,7 +2,7 @@
 
 # Seaglass: move changes
 
-506 moves have new numbers and 27 work differently. These apply in every save, for you and for opponents, with or without Character Mode. Old values are what the hack had before this patch; **bold** is the value now.
+506 moves have new numbers and 25 work differently. These apply in every save, for you and for opponents, with or without Character Mode. Old values are what the hack had before this patch; **bold** is the value now.
 
 **On this page:** [Moves that work differently](#moves-that-work-differently) · [High critical-hit moves](#high-critical-hit-moves) · [Biggest power gains](#biggest-power-gains) · [Moves with a new type](#moves-with-a-new-type) · [Protect, Snatch, Magic Coat and Mirror Move](#protect-snatch-magic-coat-and-mirror-move) · [Every changed number, A to Z](#every-changed-number-a-to-z)
 
@@ -20,7 +20,6 @@ Tip: use your browser's *Find in page* to jump to a move.
 | **Encore** | Lasts 4 to 8 turns, at random. | Lasted 3 turns, or 4 if the target had not moved yet. |
 | **Endure** | Used again and again, it works 100%, 50%, 25%, then 12.5% of the time for every later use in a row. | The first four uses in a row had the same chances; from the fifth on the chance was not defined. |
 | **Extrasensory** | Does double damage to a target that has used Minimize. | No bonus against Minimize. |
-| **Flail** | Power by HP left: 200 at 1/64 or less, 150 up to 5/64, 100 up to 12/64, 80 up to 21/64, 40 up to 42/64, 20 above that. | Used slightly different HP cut-offs, measured in 48ths. |
 | **Heal Bell** | Cures the whole party, including Pokémon with Soundproof. | Pokémon with Soundproof were not cured. |
 | **High Jump Kick** | If it misses, the user loses only 1 HP. | If it missed, the user lost half its max HP. |
 | **Hyper Voice** | Has a 30% chance to confuse the target. | Damage only. |
@@ -32,7 +31,6 @@ Tip: use your browser's *Find in page* to jump to a move.
 | **Power Gem** | Has a 20% chance to lower the target's Sp. Def by 1 stage. | Damage only. |
 | **Protect** | Used again and again, it works 100%, 50%, 25%, then 12.5% of the time for every later use in a row. | The first four uses in a row had the same chances; from the fifth on the chance was not defined. |
 | **Razor Wind** | Hits on the turn it is used and traps the target like Bind. | Charged for a turn before hitting, with no trapping. |
-| **Reversal** | Power by HP left: 200 at 1/64 or less, 150 up to 5/64, 100 up to 12/64, 80 up to 21/64, 40 up to 42/64, 20 above that. | Used slightly different HP cut-offs, measured in 48ths. |
 | **Skull Bash** | Hits on the turn it is used and raises the user's Defense by 1 stage. | Raised Defense while charging for a turn, then hit on the next turn. |
 | **Sky Attack** | Hits on the turn it is used; it can still make the target flinch. | Charged for a turn before hitting. |
 | **Slam** | Has a 10% chance to make the target flinch. | Damage only. |
