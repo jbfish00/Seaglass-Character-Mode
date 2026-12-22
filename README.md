@@ -1,5 +1,14 @@
 # Pokemon Emerald Seaglass — Character Mode
 
+<!-- player-docs:start -->
+## Start here
+
+- **[Player guide](docs/PLAYER_GUIDE.md)**: install or update, turn each feature on, and where to find everything in the game
+- **[Everything that changed](docs/changes/README.md)** from the original hack: [moves](docs/changes/MOVES.md) · [abilities](docs/changes/ABILITIES.md) · [Pokémon](docs/changes/POKEMON.md) · [evolutions](docs/changes/EVOLUTIONS.md) · [TMs, tutors and egg moves](docs/changes/TMS_AND_EGG_MOVES.md)
+- **Current release:** `seaglass_cm.bps`; the patched ROM's sha1 is `7a0a098a38419dff8f41464d85cbe6c0bd60c938`. Build lines further down this page are a history of older releases.
+
+<!-- player-docs:end -->
+
 An optional add-on patch for **Pokemon Emerald Seaglass v3.0** (by Nemo622)
 that adds **Character Mode**: pick one iconic Pokemon character and play
 restricted to *their* canonical roster — you can only keep Pokemon from that
