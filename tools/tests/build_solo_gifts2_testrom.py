@@ -20,7 +20,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 import inject_character_mode as inj  # noqa: E402
 
 BG_PTR_OFF = 0x123ACC               # the clipboard BG event's script pointer
-TEST_SCRIPT_ADDR = 0x08F4B900       # beside build_solo_gift_testrom.py's 0x08F4B800, inside Solo's reserved region
+TEST_SCRIPT_ADDR = 0x08F57900       # beside build_solo_gift_testrom.py's 0x08F57800, inside Solo's reserved region
 
 
 def main():

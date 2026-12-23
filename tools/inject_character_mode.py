@@ -450,13 +450,13 @@ def op_givenative(species_var_or_id, fn):
 # each still equals its own previous release. The older checkers read the shipping ROM through
 # tools/tests/check_solo.py solo_off_view().
 # Region: the base ROM's trailing 0xFF pad (0x08ED2164..EOF, where every CM blob lives), between the sprite blobs (end
-# 0x08F43E54) and the mugshot renderer (0x08F60000); 0x08F44000..0x08F4C000 is 0xFF in the base ROM (checked 2026-12-05;
+# 0x08F49FC8) and the mugshot renderer (0x08F60000); 0x08F4C000..0x08F60000 is 0xFF in the base ROM (checked 2026-12-23;
 # the only byte strings there that read as pointers into it are unaligned graphics / compressed data).
-SOLO_ADDR = 0x08F44000          # code
+SOLO_ADDR = 0x08F50000          # code (2026-12-23: the whole region moved +0xC000, the art grew to 0x08F49FC8; 0x08F4C000..0x08F60000 is 0xFF in the base ROM too)
 SOLO_CODE_MAX = 0x2000
-SOLO_DATA_ADDR = 0x08F46000     # family / numbers / first / entries / labels
-SOLO_SCRIPT_ADDR = 0x08F4A000   # the pre-script + its texts
-SOLO_END = 0x08F4C000
+SOLO_DATA_ADDR = 0x08F52000     # family / numbers / first / entries / labels
+SOLO_SCRIPT_ADDR = 0x08F56000   # the pre-script + its texts
+SOLO_END = 0x08F58000
 VAR_SOLO, VAR_SOLO_HI, VAR_SOLO_LO = 0x40E0, 0x40E1, 0x40E3   # NOT 0x40E6-0x40EB / 0x40F1: native counters (see NOTES)
 SOLO_CB2_INITBATTLE = 0x0807EDD1
 SOLO_INIT_REFS = (0x0808072C, 0x080AA134, 0x080AA1CC, 0x080AB0A8, 0x080AEE7C, 0x080DFAEC, 0x080DFC74, 0x081DF410,
@@ -468,7 +468,7 @@ SOLO_FINISH_LITS = (0x08086414,)  # HandleEndTurn_FinishBattle's pool word (the 
 # _GiveEggFromDaycare(sb1 + 0x2700) 0x080F4F50) -> CM_SoloGiveEgg; each in-game trade wrapper's final `goto <resume>`
 # operand -> a Solo stub (callnative CM_SoloTradeToPC; goto <resume>).
 SOLO_SPECIAL_EGG_OFF, SOLO_GIVE_EGG = 0x26DD68 + 4 * 0xBB, 0x080F5121
-SOLO_STUBS_END = 0x08F4B800       # tools/tests/build_solo_gift_testrom.py's test script starts here
+SOLO_STUBS_END = 0x08F57800       # tools/tests/build_solo_gift_testrom.py's test script starts here
 # the live layers' negative controls (2026-12-11): own ROM + report names, so they never overwrite the shipping build's
 SOLO_CTL_SUFFIX = ("_oldgifts" if os.environ.get("CM_SOLO_OLD_GIFTS") == "1" else "") + \
     ("_oldtwo" if os.environ.get("CM_SOLO_OLD_TWO") == "1" else "") + \

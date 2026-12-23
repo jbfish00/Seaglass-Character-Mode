@@ -1,0 +1,545 @@
+{
+ "source": "Character Mode sprite round 2026-12-22: approved by the user 2026-12-23",
+ "sprites": [
+  {
+   "file": "adaman_front.png",
+   "character": "adaman",
+   "origin": "found",
+   "source_url": "https://play.pokemonshowdown.com/sprites/trainers/adaman.png",
+   "artist": "Brumirage",
+   "terms": "Pokemon Showdown page states: \"Credit must be given to the appropriate artist if used elsewhere. DO NOT EDIT without permission.\" Ours is an edit (see note); no permission asked yet",
+   "base": "refs/showdown/adaman.png",
+   "note": "refit by us from 80x80 to 64 rows (seam removal, face kept pixel for pixel, 15 colours)."
+  },
+  {
+   "file": "akari_front.png",
+   "character": "akari",
+   "origin": "found",
+   "source_url": "https://play.pokemonshowdown.com/sprites/trainers/akari.png",
+   "artist": "Brumirage",
+   "terms": "Pokemon Showdown page states: \"Credit must be given to the appropriate artist if used elsewhere. DO NOT EDIT without permission.\" Ours is an edit (see note); no permission asked yet",
+   "base": "refs/showdown/akari.png",
+   "note": "refit by us from 80x80 to 64 rows (seam removal, face kept pixel for pixel, 15 colours)."
+  },
+  {
+   "file": "alain_front.png",
+   "character": "Alain",
+   "origin": "found",
+   "source_url": "https://www.deviantart.com/richardpt/art/Pokemon-Trainer-Alain-in-Gen-3-Style-897523780",
+   "artist": "RichardPT (page credits Derlo, Pokemon Stone Dragon 2)",
+   "terms": "none stated; credit",
+   "base": "",
+   "note": "native 1x of a 2x sheet, exactly 64 tall"
+  },
+  {
+   "file": "anabel_front.png",
+   "character": "anabel",
+   "origin": "ingame",
+   "source_url": "https://github.com/pret/pokeemerald/blob/master/graphics/trainers/front_pics/salon_maiden_anabel.png",
+   "artist": "Game Freak",
+   "terms": "official Emerald sprite",
+   "base": "salon_maiden_anabel",
+   "note": "Emerald pic, unchanged"
+  },
+  {
+   "file": "archie_front.png",
+   "character": "archie",
+   "origin": "ingame",
+   "source_url": "https://github.com/pret/pokeemerald/blob/master/graphics/trainers/front_pics/aqua_leader_archie.png",
+   "artist": "Game Freak",
+   "terms": "official Emerald sprite",
+   "base": "aqua_leader_archie",
+   "note": "Emerald pic, unchanged"
+  },
+  {
+   "file": "ash_front.png",
+   "character": "Ash",
+   "origin": "found",
+   "source_url": "https://play.pokemonshowdown.com/sprites/trainers/ash.png",
+   "artist": "not named in the Showdown index",
+   "terms": "Showdown trainers index: \"Credit must be given to the appropriate artist if used elsewhere. DO NOT EDIT without permission.\" Refits approved by the user with credit (per main session)",
+   "base": "",
+   "note": "exactly 64 tall, unscaled; 15 colours with the light skin tone kept"
+  },
+  {
+   "file": "beni_front.png",
+   "character": "beni",
+   "origin": "found",
+   "source_url": "https://play.pokemonshowdown.com/sprites/trainers/beni.png",
+   "artist": "kyledove",
+   "terms": "Pokemon Showdown page states: \"Credit must be given to the appropriate artist if used elsewhere. DO NOT EDIT without permission.\" Ours is an edit (see note); no permission asked yet",
+   "base": "refs/showdown/beni.png",
+   "note": "refit by us from 80x80 to 64 rows (seam removal, face kept pixel for pixel, 15 colours)."
+  },
+  {
+   "file": "birch_front.png",
+   "character": "birch",
+   "origin": "found",
+   "source_url": "https://github.com/pret/pokeemerald",
+   "artist": "Game Freak",
+   "terms": null,
+   "base": "pokeemerald graphics/birch_speech/birch.png",
+   "note": ""
+  },
+  {
+   "file": "brandon_front.png",
+   "character": "brandon",
+   "origin": "ingame",
+   "source_url": "https://github.com/pret/pokeemerald/blob/master/graphics/trainers/front_pics/pyramid_king_brandon.png",
+   "artist": "Game Freak",
+   "terms": "official Emerald sprite",
+   "base": "pyramid_king_brandon",
+   "note": "Emerald pic, unchanged"
+  },
+  {
+   "file": "cerise_front.png",
+   "character": "Cerise",
+   "origin": "made",
+   "source_url": "",
+   "artist": "made by us (Character Mode project)",
+   "terms": "",
+   "base": "none (own drawing)",
+   "note": "our pixel art; silhouette and colour areas plotted from the official character art at this size, head, face, limbs and shading then drawn by hand (not a resize of the other size)"
+  },
+  {
+   "file": "chloe_front.png",
+   "character": "Chloe",
+   "origin": "made",
+   "source_url": "",
+   "artist": "made by us (Character Mode project)",
+   "terms": "",
+   "base": "none (own drawing)",
+   "note": "our pixel art; silhouette and colour areas plotted from the official character art at this size, head, face, limbs and shading then drawn by hand (not a resize of the other size)"
+  },
+  {
+   "file": "cogita_front.png",
+   "character": "cogita",
+   "origin": "found",
+   "source_url": "https://play.pokemonshowdown.com/sprites/trainers/cogita.png",
+   "artist": "Brumirage",
+   "terms": "Pokemon Showdown page states: \"Credit must be given to the appropriate artist if used elsewhere. DO NOT EDIT without permission.\" Ours is an edit (see note); no permission asked yet",
+   "base": "refs/showdown/cogita.png",
+   "note": "refit by us from 80x80 to 64 rows (seam removal, face kept pixel for pixel, 15 colours). large flat dress, as in the source"
+  },
+  {
+   "file": "colress_front.png",
+   "character": "colress",
+   "origin": "found",
+   "source_url": "https://play.pokemonshowdown.com/sprites/trainers/colress.png",
+   "artist": "Game Freak (official sprite)",
+   "terms": "Pokemon Showdown page states: \"Credit must be given to the appropriate artist if used elsewhere. DO NOT EDIT without permission.\" Ours is an edit (see note); no permission asked yet",
+   "base": "refs/showdown/colress.png",
+   "note": "refit by us from 80x80 to 64 rows (seam removal, face kept pixel for pixel, 15 colours)."
+  },
+  {
+   "file": "dahlia_front.png",
+   "character": "dahlia",
+   "origin": "found",
+   "source_url": "https://play.pokemonshowdown.com/sprites/trainers/dahlia.png",
+   "artist": "Game Freak (official sprite)",
+   "terms": "Pokemon Showdown page states: \"Credit must be given to the appropriate artist if used elsewhere. DO NOT EDIT without permission.\" Ours is an edit (see note); no permission asked yet",
+   "base": "refs/showdown/dahlia.png",
+   "note": "refit by us from 80x80 to 64 rows (seam removal, face kept pixel for pixel, 15 colours). Greenphx GBA conversion (other pose) in alt/"
+  },
+  {
+   "file": "drew_front.png",
+   "character": "drew",
+   "origin": "found",
+   "source_url": null,
+   "artist": "see the repo CREDITS for the current picture",
+   "terms": null,
+   "base": "current picture, background moved to index 0",
+   "note": ""
+  },
+  {
+   "file": "elm_front.png",
+   "character": "elm",
+   "origin": "found",
+   "source_url": "https://play.pokemonshowdown.com/sprites/trainers/elm.png",
+   "artist": "kyledove",
+   "terms": "Showdown index: \"Credit must be given to the appropriate artist if used elsewhere. DO NOT EDIT without permission.\" Use approved by the user 2026-12-22 (RULINGS.md)",
+   "base": "80x80 Showdown picture",
+   "note": "fitted to 64 rows by leaving out similar body rows, no scaling"
+  },
+  {
+   "file": "goh_front.png",
+   "character": "Goh",
+   "origin": "made",
+   "source_url": "",
+   "artist": "made by us (Character Mode project)",
+   "terms": "",
+   "base": "none (own drawing)",
+   "note": "our pixel art; silhouette and colour areas plotted from the official character art at this size, head, face, limbs and shading then drawn by hand (not a resize of the other size)"
+  },
+  {
+   "file": "greta_front.png",
+   "character": "greta",
+   "origin": "ingame",
+   "source_url": "https://github.com/pret/pokeemerald/blob/master/graphics/trainers/front_pics/arena_tycoon_greta.png",
+   "artist": "Game Freak",
+   "terms": "official Emerald sprite",
+   "base": "arena_tycoon_greta",
+   "note": "Emerald pic, unchanged"
+  },
+  {
+   "file": "guzma_front.png",
+   "character": "guzma",
+   "origin": "found",
+   "source_url": "https://play.pokemonshowdown.com/sprites/trainers/guzma.png",
+   "artist": "Gnomowladny",
+   "terms": "Pokemon Showdown page states: \"Credit must be given to the appropriate artist if used elsewhere. DO NOT EDIT without permission.\" Ours is an edit (see note); no permission asked yet",
+   "base": "refs/showdown/guzma.png",
+   "note": "fits 64x64 unscaled, only reduced to 15 colours"
+  },
+  {
+   "file": "ingo_front.png",
+   "character": "ingo",
+   "origin": "found",
+   "source_url": "https://play.pokemonshowdown.com/sprites/trainers/ingo.png",
+   "artist": "Game Freak (official sprite)",
+   "terms": "Pokemon Showdown page states: \"Credit must be given to the appropriate artist if used elsewhere. DO NOT EDIT without permission.\" Ours is an edit (see note); no permission asked yet",
+   "base": "refs/showdown/ingo.png",
+   "note": "refit by us from 80x80 to 64 rows (seam removal, face kept pixel for pixel, 15 colours). Unova coat, same as the Platinum/HGSS portrait; Hisui version in alt/"
+  },
+  {
+   "file": "irida_front.png",
+   "character": "irida",
+   "origin": "found",
+   "source_url": "https://play.pokemonshowdown.com/sprites/trainers/irida.png",
+   "artist": "Brumirage",
+   "terms": "Pokemon Showdown page states: \"Credit must be given to the appropriate artist if used elsewhere. DO NOT EDIT without permission.\" Ours is an edit (see note); no permission asked yet",
+   "base": "refs/showdown/irida.png",
+   "note": "refit by us from 80x80 to 64 rows (seam removal, face kept pixel for pixel, 15 colours)."
+  },
+  {
+   "file": "james_front.png",
+   "character": "james",
+   "origin": "made",
+   "source_url": null,
+   "artist": "see the repo CREDITS for the current picture",
+   "terms": null,
+   "base": "current picture; James cut out of the duo",
+   "note": ""
+  },
+  {
+   "file": "jessie_front.png",
+   "character": "jessie",
+   "origin": "made",
+   "source_url": null,
+   "artist": "see the repo CREDITS for the current picture",
+   "terms": null,
+   "base": "current AshGray duo picture; Jessie cut out, the part of her legs hidden by Meowth redrawn",
+   "note": ""
+  },
+  {
+   "file": "juniper_front.png",
+   "character": "juniper",
+   "origin": "found",
+   "source_url": "https://play.pokemonshowdown.com/sprites/trainers/juniper.png",
+   "artist": "Game Freak (no fan artist named in the Showdown index)",
+   "terms": "Showdown index: \"Credit must be given to the appropriate artist if used elsewhere. DO NOT EDIT without permission.\" Use approved by the user 2026-12-22 (RULINGS.md)",
+   "base": "80x80 Showdown picture",
+   "note": "fitted to 64 rows by leaving out similar body rows, no scaling"
+  },
+  {
+   "file": "kamado_front.png",
+   "character": "kamado",
+   "origin": "found",
+   "source_url": "https://play.pokemonshowdown.com/sprites/trainers/kamado.png",
+   "artist": "kyledove",
+   "terms": "Pokemon Showdown page states: \"Credit must be given to the appropriate artist if used elsewhere. DO NOT EDIT without permission.\" Ours is an edit (see note); no permission asked yet",
+   "base": "refs/showdown/kamado.png",
+   "note": "refit by us from 80x80 to 64 rows (seam removal, face kept pixel for pixel, 15 colours). kimono pattern loses lilac shade"
+  },
+  {
+   "file": "kris_front.png",
+   "character": "kris",
+   "origin": "found",
+   "source_url": "https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo (Trainer Front Sprites/kwenio/kris.png)",
+   "artist": "kwenio",
+   "terms": "TAAR: free to use and edit",
+   "base": "",
+   "note": "native Gen 3 style; alternative kris_selena in alt/"
+  },
+  {
+   "file": "laventon_front.png",
+   "character": "laventon",
+   "origin": "found",
+   "source_url": "https://play.pokemonshowdown.com/sprites/trainers/laventon.png",
+   "artist": "kyledove",
+   "terms": "Pokemon Showdown page states: \"Credit must be given to the appropriate artist if used elsewhere. DO NOT EDIT without permission.\" Ours is an edit (see note); no permission asked yet",
+   "base": "refs/showdown/laventon.png",
+   "note": "refit by us from 80x80 to 64 rows (seam removal, face kept pixel for pixel, 15 colours). pompom squashed by a few rows"
+  },
+  {
+   "file": "lian_front.png",
+   "character": "lian",
+   "origin": "found",
+   "source_url": "https://play.pokemonshowdown.com/sprites/trainers/lian.png",
+   "artist": "Brumirage",
+   "terms": "Pokemon Showdown page states: \"Credit must be given to the appropriate artist if used elsewhere. DO NOT EDIT without permission.\" Ours is an edit (see note); no permission asked yet",
+   "base": "refs/showdown/lian.png",
+   "note": "refit by us from 80x80 to 64 rows (seam removal, face kept pixel for pixel, 15 colours)."
+  },
+  {
+   "file": "liza_front.png",
+   "character": "liza",
+   "origin": "found",
+   "source_url": "https://play.pokemonshowdown.com/sprites/trainers/liza.png",
+   "artist": "Game Freak (no fan artist named in the Showdown index)",
+   "terms": "Showdown index: \"Credit must be given to the appropriate artist if used elsewhere. DO NOT EDIT without permission.\" Use approved by the user 2026-12-22 (RULINGS.md)",
+   "base": "80x80 Showdown picture",
+   "note": "fitted to 64 rows by leaving out similar body rows, no scaling"
+  },
+  {
+   "file": "lysandre_front.png",
+   "character": "lysandre",
+   "origin": "found",
+   "source_url": null,
+   "artist": "see the repo CREDITS for the current picture",
+   "terms": null,
+   "base": "current picture, background moved to index 0",
+   "note": ""
+  },
+  {
+   "file": "magnolia_front.png",
+   "character": "magnolia",
+   "origin": "found",
+   "source_url": "https://play.pokemonshowdown.com/sprites/trainers/magnolia.png",
+   "artist": "Brumirage",
+   "terms": "Showdown index: \"Credit must be given to the appropriate artist if used elsewhere. DO NOT EDIT without permission.\" Use approved by the user 2026-12-22 (RULINGS.md)",
+   "base": "80x80 Showdown picture",
+   "note": "fitted to 64 rows by leaving out similar body rows, no scaling"
+  },
+  {
+   "file": "maxie_front.png",
+   "character": "maxie",
+   "origin": "ingame",
+   "source_url": "https://github.com/pret/pokeemerald/blob/master/graphics/trainers/front_pics/magma_leader_maxie.png",
+   "artist": "Game Freak",
+   "terms": "official Emerald sprite",
+   "base": "magma_leader_maxie",
+   "note": "Emerald pic, unchanged"
+  },
+  {
+   "file": "may_front.png",
+   "character": "may",
+   "origin": "found",
+   "source_url": "https://github.com/pret/pokeemerald",
+   "artist": "Game Freak",
+   "terms": null,
+   "base": "pokeemerald graphics/trainers/front_pics/may.png",
+   "note": ""
+  },
+  {
+   "file": "nando_front.png",
+   "character": "Nando",
+   "origin": "made",
+   "source_url": "",
+   "artist": "made by us (Character Mode project)",
+   "terms": "",
+   "base": "none (own drawing)",
+   "note": "drawn from the anime still; the found DS sprite (80x137) does not survive a cut to 64"
+  },
+  {
+   "file": "noland_front.png",
+   "character": "noland",
+   "origin": "ingame",
+   "source_url": "https://github.com/pret/pokeemerald/blob/master/graphics/trainers/front_pics/factory_head_noland.png",
+   "artist": "Game Freak",
+   "terms": "official Emerald sprite",
+   "base": "factory_head_noland",
+   "note": "Emerald pic, unchanged"
+  },
+  {
+   "file": "paul_front.png",
+   "character": "Paul",
+   "origin": "found",
+   "source_url": "https://www.deviantart.com/myrmidon-mage/art/Pokemon---Paul-DPP-sprite-167643201",
+   "artist": "myrmidon-mage (height edit by us)",
+   "terms": "free to use with credit",
+   "base": "",
+   "note": "4 leg rows removed to fit 64 (no resampling)"
+  },
+  {
+   "file": "plumeria_front.png",
+   "character": "plumeria",
+   "origin": "found",
+   "source_url": "https://play.pokemonshowdown.com/sprites/trainers/plumeria.png",
+   "artist": "Beliot419",
+   "terms": "Pokemon Showdown page states: \"Credit must be given to the appropriate artist if used elsewhere. DO NOT EDIT without permission.\" Ours is an edit (see note); no permission asked yet",
+   "base": "refs/showdown/plumeria.png",
+   "note": "refit by us from 80x80 to 64 rows (seam removal, face kept pixel for pixel, 15 colours)."
+  },
+  {
+   "file": "rei_front.png",
+   "character": "rei",
+   "origin": "found",
+   "source_url": "https://play.pokemonshowdown.com/sprites/trainers/rei.png",
+   "artist": "Brumirage",
+   "terms": "Pokemon Showdown page states: \"Credit must be given to the appropriate artist if used elsewhere. DO NOT EDIT without permission.\" Ours is an edit (see note); no permission asked yet",
+   "base": "refs/showdown/rei.png",
+   "note": "refit by us from 80x80 to 64 rows (seam removal, face kept pixel for pixel, 15 colours)."
+  },
+  {
+   "file": "rose_front.png",
+   "character": "rose",
+   "origin": "found",
+   "source_url": "https://play.pokemonshowdown.com/sprites/trainers/rose.png",
+   "artist": "Brumirage",
+   "terms": "Pokemon Showdown page states: \"Credit must be given to the appropriate artist if used elsewhere. DO NOT EDIT without permission.\" Ours is an edit (see note); no permission asked yet",
+   "base": "refs/showdown/rose.png",
+   "note": "refit by us from 80x80 to 64 rows (seam removal, face kept pixel for pixel, 15 colours). legs shorter than source"
+  },
+  {
+   "file": "rowan_front.png",
+   "character": "rowan",
+   "origin": "found",
+   "source_url": "https://play.pokemonshowdown.com/sprites/trainers/rowan.png",
+   "artist": "kyledove",
+   "terms": "Showdown index: \"Credit must be given to the appropriate artist if used elsewhere. DO NOT EDIT without permission.\" Use approved by the user 2026-12-22 (RULINGS.md)",
+   "base": "80x80 Showdown picture",
+   "note": "fitted to 64 rows by leaving out similar body rows, no scaling"
+  },
+  {
+   "file": "sada_front.png",
+   "character": "sada",
+   "origin": "found",
+   "source_url": "https://play.pokemonshowdown.com/sprites/trainers/sada.png",
+   "artist": "kyledove",
+   "terms": "Pokemon Showdown page states: \"Credit must be given to the appropriate artist if used elsewhere. DO NOT EDIT without permission.\" Ours is an edit (see note); no permission asked yet",
+   "base": "refs/showdown/sada.png",
+   "note": "refit by us from 80x80 to 64 rows (seam removal, face kept pixel for pixel, 15 colours)."
+  },
+  {
+   "file": "samson_oak_front.png",
+   "character": "Samson Oak",
+   "origin": "found",
+   "source_url": "https://play.pokemonshowdown.com/sprites/trainers/samsonoak.png",
+   "artist": "Beliot419 (height edit by us)",
+   "terms": "Showdown trainers index: \"Credit must be given to the appropriate artist if used elsewhere. DO NOT EDIT without permission.\" Refits approved by the user with credit (per main session)",
+   "base": "",
+   "note": "Beliot419 sprite with 7 rows removed to fit 64 (no resampling)"
+  },
+  {
+   "file": "sawyer_front.png",
+   "character": "Sawyer",
+   "origin": "found",
+   "source_url": "https://www.deviantart.com/darkgaara736/art/Shota-Sawyer-627513566",
+   "artist": "darkgaara736",
+   "terms": "none stated; credit",
+   "base": "sawyer figure",
+   "note": "same figure, 5 leg/torso rows removed (no resampling)"
+  },
+  {
+   "file": "sonia_front.png",
+   "character": "sonia",
+   "origin": "found",
+   "source_url": "https://play.pokemonshowdown.com/sprites/trainers/sonia-professor.png",
+   "artist": "Brumirage",
+   "terms": "Showdown index: \"Credit must be given to the appropriate artist if used elsewhere. DO NOT EDIT without permission.\" Use approved by the user 2026-12-22 (RULINGS.md)",
+   "base": "80x80 Showdown picture",
+   "note": "fitted to 64 rows by leaving out similar body rows, no scaling"
+  },
+  {
+   "file": "spenser_front.png",
+   "character": "spenser",
+   "origin": "ingame",
+   "source_url": "https://github.com/pret/pokeemerald/blob/master/graphics/trainers/front_pics/palace_maven_spenser.png",
+   "artist": "Game Freak",
+   "terms": "official Emerald sprite",
+   "base": "palace_maven_spenser",
+   "note": "Emerald pic, unchanged"
+  },
+  {
+   "file": "sycamore_front.png",
+   "character": "sycamore",
+   "origin": "found",
+   "source_url": "https://play.pokemonshowdown.com/sprites/trainers/sycamore.png",
+   "artist": "kyledove",
+   "terms": "Showdown index: \"Credit must be given to the appropriate artist if used elsewhere. DO NOT EDIT without permission.\" Use approved by the user 2026-12-22 (RULINGS.md)",
+   "base": "80x80 Showdown picture",
+   "note": "fitted to 64 rows by leaving out similar body rows, no scaling"
+  },
+  {
+   "file": "tate_front.png",
+   "character": "tate",
+   "origin": "ingame",
+   "source_url": "https://github.com/pret/pokeemerald/blob/master/graphics/trainers/front_pics/leader_tate_and_liza.png",
+   "artist": "Game Freak",
+   "terms": "official Emerald sprite",
+   "base": "leader_tate_and_liza",
+   "note": "Emerald pic, unchanged; Tate cut out of the pair picture"
+  },
+  {
+   "file": "tobias_front.png",
+   "character": "Tobias",
+   "origin": "made",
+   "source_url": "",
+   "artist": "made by us (Character Mode project)",
+   "terms": "",
+   "base": "none (own drawing)",
+   "note": "only half-figure stills exist, so trousers and boots follow one small still; standing pose is ours"
+  },
+  {
+   "file": "trip_front.png",
+   "character": "Trip",
+   "origin": "made",
+   "source_url": "",
+   "artist": "made by us (Character Mode project)",
+   "terms": "",
+   "base": "none (own drawing)",
+   "note": "our pixel art; silhouette and colour areas plotted from the official character art at this size, head, face, limbs and shading then drawn by hand (not a resize of the other size)"
+  },
+  {
+   "file": "tucker_front.png",
+   "character": "tucker",
+   "origin": "ingame",
+   "source_url": "https://github.com/pret/pokeemerald/blob/master/graphics/trainers/front_pics/dome_ace_tucker.png",
+   "artist": "Game Freak",
+   "terms": "official Emerald sprite",
+   "base": "dome_ace_tucker",
+   "note": "Emerald pic, unchanged"
+  },
+  {
+   "file": "turo_front.png",
+   "character": "turo",
+   "origin": "found",
+   "source_url": "https://play.pokemonshowdown.com/sprites/trainers/turo.png",
+   "artist": "kyledove",
+   "terms": "Pokemon Showdown page states: \"Credit must be given to the appropriate artist if used elsewhere. DO NOT EDIT without permission.\" Ours is an edit (see note); no permission asked yet",
+   "base": "refs/showdown/turo.png",
+   "note": "refit by us from 80x80 to 64 rows (seam removal, face kept pixel for pixel, 15 colours)."
+  },
+  {
+   "file": "volo_front.png",
+   "character": "volo",
+   "origin": "found",
+   "source_url": "https://play.pokemonshowdown.com/sprites/trainers/volo.png",
+   "artist": "Brumirage",
+   "terms": "Pokemon Showdown page states: \"Credit must be given to the appropriate artist if used elsewhere. DO NOT EDIT without permission.\" Ours is an edit (see note); no permission asked yet",
+   "base": "refs/showdown/volo.png",
+   "note": "refit by us from 80x80 to 64 rows (seam removal, face kept pixel for pixel, 15 colours). Arceus-robe outfit, same as the Platinum/HGSS portrait; Ginkgo Guild outfit in alt/"
+  },
+  {
+   "file": "zisu_front.png",
+   "character": "zisu",
+   "origin": "found",
+   "source_url": "https://play.pokemonshowdown.com/sprites/trainers/zisu.png",
+   "artist": "Brumirage",
+   "terms": "Pokemon Showdown page states: \"Credit must be given to the appropriate artist if used elsewhere. DO NOT EDIT without permission.\" Ours is an edit (see note); no permission asked yet",
+   "base": "refs/showdown/zisu.png",
+   "note": "refit by us from 80x80 to 64 rows (seam removal, face kept pixel for pixel, 15 colours)."
+  },
+  {
+   "file": "zoey_front.png",
+   "character": "Zoey",
+   "origin": "made",
+   "source_url": "",
+   "artist": "made by us (Character Mode project)",
+   "terms": "",
+   "base": "none (own drawing)",
+   "note": "our pixel art; silhouette and colour areas plotted from the official character art at this size, head, face, limbs and shading then drawn by hand (not a resize of the other size)"
+  }
+ ]
+}

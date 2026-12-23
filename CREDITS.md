@@ -240,3 +240,38 @@ here; Red, Leaf, Brendan, May and Gary come from the official player graphics. O
 - **Lysandre**: PizzaSun's "Lysandre Gen IV Pokemon Sprite Sheet" (DeviantArt; base Zender1752) at its original 1x size in a 32x32 sheet; only the palette was reduced to 15 colours (2026-10-21).
 - **Ritchie, Paul, Zoey, Nando**: the standing-south frame is Pokesho's field frame.
 Pokemon Showdown trainer sprites, Zender1752 and ShiningStar5022 fan sprites were references only.
+
+<!-- sprite round 2026-12-22 -->
+## Sprite round 2026-12-22 (added 2026-12-23)
+
+Trainer pictures and walking sprites added or replaced in this round. Where the source is Pokémon Showdown, its trainer index asks
+for credit to the artist and for no edits without permission; reducing a picture to 64x64 and 15 colours is an edit, done on the
+project owner's decision and listed for the permission requests. A character this hack does not offer may be listed too.
+
+### Trainer pictures (`cm2026`)
+
+- **Brumirage**: Adaman, Akari, Cogita, Irida, Lian, Magnolia, Rei, Rose, Sonia, Volo, Zisu. https://play.pokemonshowdown.com/sprites/trainers/ (11 files). Terms: Showdown trainer index: "Credit must be given to the appropriate artist if used elsewhere. DO NOT EDIT without permission." Permission not asked yet.
+- **Game Freak**: Anabel, Archie, Brandon, Greta, Maxie, Noland, Spenser, Tate, Tucker. https://github.com/pret/pokeemerald/blob/master/graphics/trainers/front_pics/ (9 files). Terms: official Emerald sprite
+- **kyledove**: Beni, Elm, Kamado, Laventon, Rowan, Sada, Sycamore, Turo. https://play.pokemonshowdown.com/sprites/trainers/ (8 files). Terms: Showdown trainer index: "Credit must be given to the appropriate artist if used elsewhere. DO NOT EDIT without permission." Permission not asked yet.
+- **Character Mode project**: Cerise, Chloe, Goh, Nando, Tobias, Trip, Zoey. Terms: ours
+- **the artist credited elsewhere in this file for the earlier picture**: Drew, James, Jessie, Lysandre. Terms: as stated there
+- **Game Freak (official sprite)**: Colress, Dahlia, Ingo. https://play.pokemonshowdown.com/sprites/trainers/ (3 files). Terms: Showdown trainer index: "Credit must be given to the appropriate artist if used elsewhere. DO NOT EDIT without permission." Permission not asked yet.
+- **Game Freak**: Birch, May. https://github.com/pret/pokeemerald. Terms: none stated
+- **Game Freak (no fan artist named in the Showdown index)**: Juniper, Liza. https://play.pokemonshowdown.com/sprites/trainers/ (2 files). Terms: Showdown trainer index: "Credit must be given to the appropriate artist if used elsewhere. DO NOT EDIT without permission." Permission not asked yet.
+- **RichardPT (page credits Derlo, Pokemon Stone Dragon 2)**: Alain. https://www.deviantart.com/richardpt/art/Pokemon-Trainer-Alain-in-Gen-3-Style-897523780. Terms: none stated; credit
+- **not named in the Showdown index**: Ash. https://play.pokemonshowdown.com/sprites/trainers/ash.png. Terms: Showdown trainer index: "Credit must be given to the appropriate artist if used elsewhere. DO NOT EDIT without permission." Permission not asked yet.
+- **Gnomowladny**: Guzma. https://play.pokemonshowdown.com/sprites/trainers/guzma.png. Terms: Showdown trainer index: "Credit must be given to the appropriate artist if used elsewhere. DO NOT EDIT without permission." Permission not asked yet.
+- **kwenio**: Kris. https://github.com/TeamAquasHideout/Team-Aquas-Asset-Repo (Trainer Front Sprites/kwenio/kris.png). Terms: TAAR: free to use and edit
+- **myrmidon-mage (height edit by us)**: Paul. https://www.deviantart.com/myrmidon-mage/art/Pokemon---Paul-DPP-sprite-167643201. Terms: free to use with credit
+- **Beliot419**: Plumeria. https://play.pokemonshowdown.com/sprites/trainers/plumeria.png. Terms: Showdown trainer index: "Credit must be given to the appropriate artist if used elsewhere. DO NOT EDIT without permission." Permission not asked yet.
+- **Beliot419 (height edit by us)**: Samson Oak. https://play.pokemonshowdown.com/sprites/trainers/samsonoak.png. Terms: Showdown trainer index: "Credit must be given to the appropriate artist if used elsewhere. DO NOT EDIT without permission." Permission not asked yet.
+- **darkgaara736**: Sawyer. https://www.deviantart.com/darkgaara736/art/Shota-Sawyer-627513566. Terms: none stated; credit
+
+### Walking sprites
+
+- **Zender1752**: Adaman, Akari, Chloe, Goh, Leon, Lusamine, Nemona, Rei, Rose, Sada, Siebold, Sycamore, Turo, Volo, Wikstrom. https://www.deviantart.com/zender1752/art/ (15 files). Terms: no licence stated on the page; credit Zender1752
+- **Game Freak**: Dahlia, Darach, Hilbert, Ingo, Juniper, Karen, Thorton, Will. local files: Pokemon Black 2/ (2 files). Terms: official game art
+- **R.O.W.E. team**: Kiawe (anime), Lana (anime), Lillie (anime). R.O.W.E. 2.1 sheet, ROWE2-Character-Mode/sprites/ow_player. Terms: credited already in ROWE2
+- **Character Mode project**: Nando (base: current sheet, stray pixels removed), Samson Oak (base: current sheet, stray pixels removed). Terms: ours
+- **ShiningStar5022, from sheets by Silentninja, Previous (TSR) and Furs the Fox**: Mallow (anime), Plumeria. game_plans/ow_generated/refs_dl/audit_2026-10-10/_shiningstar5022_sm_sheet.png. Terms: "Credit all if used"
+<!-- /sprite round 2026-12-22 -->

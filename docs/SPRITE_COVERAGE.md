@@ -1,5 +1,7 @@
 # SPRITE_COVERAGE — Seaglass Character Mode (Phase 3 survey)
 
+> **2026-12-23: superseded.** Every offered character now has a trainer picture and a walking sprite (`tools/character_mode/cm_sprite_manifest.json`, `sprites/ow_player/manifest.json`). The rest of this page is the early planning note.
+
 Survey run 2026-07-17 via `tools/character_mode/sprite_coverage_survey.py`:
 cross-references the **final 170-character manifest**
 (`tools/character_mode/characters_manifest.json`) against ROWE's already-built

@@ -43,7 +43,7 @@ DONORS = ROOT / "sprites" / "donors"
 # after every older source: a character that already had art keeps it.
 # Wolfang62's are chibi overworld-style figures on a front-pic canvas, so
 # they are last of all -- any real battle front pic wins.
-PREFERENCE = ["ashgray", "rogue", "taar", "hns", "pokesho", "dollsteak", "loulilie", "platinum",
+PREFERENCE = ["cm2026", "ashgray", "rogue", "taar", "hns", "pokesho", "dollsteak", "loulilie", "platinum",
               "emerald_enhanced", "wolfang62"]
 
 slug = lambda s: re.sub(r"[^a-z0-9]+", "_", s.lower()).strip("_")
@@ -55,7 +55,7 @@ ALIAS = {
 
     "Gary": "gary", "Ash": "ash", "Jessie": "jessie", "James": "jessie_james",
     "Lt. Surge": "lt_surge", "Crasher Wake": "crasher_wake",
-    "Oak": "oak", "Samson Oak": None,
+    "Oak": "oak",
 }
 
 

@@ -5,9 +5,11 @@
 
 - **[Player guide](docs/PLAYER_GUIDE.md)**: install or update, turn each feature on, and where to find everything in the game
 - **[Everything that changed](docs/changes/README.md)** from the original hack: [moves](docs/changes/MOVES.md) · [abilities](docs/changes/ABILITIES.md) · [Pokémon](docs/changes/POKEMON.md) · [evolutions](docs/changes/EVOLUTIONS.md) · [TMs, tutors and egg moves](docs/changes/TMS_AND_EGG_MOVES.md)
-- **Current release:** `seaglass_cm.bps`; the patched ROM's sha1 is `3ceb4688eb358f4420ea527d68a3ce589ac18581`. Build lines further down this page are a history of older releases.
+- **Current release:** `seaglass_cm.bps`; the patched ROM's sha1 is `ecdd51279a4edaac5144d06847a83b4cf684f5c3`. Build lines further down this page are a history of older releases.
 
 <!-- player-docs:end -->
+
+- **2026-12-23, new and better character art:** every character you can pick now has a trainer picture and a walking sprite, and the weaker ones were redrawn or replaced (artists in `CREDITS.md`).
 
 An optional add-on patch for **Pokemon Emerald Seaglass v3.0** (by Nemo622)
 that adds **Character Mode**: pick one iconic Pokemon character and play
@@ -340,11 +342,9 @@ saves still load correctly; they simply cannot be chosen.
 
 ## Notes & limitations
 
-- **Sprites**: 164 of the 193 characters (96 of the 114 selectable) have a
-  64x64 portrait that draws beside the confirmation message when you select
-  them — see "How to turn Character Mode on" above. The remaining 29 (no GBA-
-  style art exists for them, mostly 3D-era Gen 6–9 characters and a few anime
-  cast members) show the confirmation text with no portrait.
+- **Sprites**: every selectable character has a 64x64 portrait that draws
+  beside the confirmation message when you select them (since 2026-12-23) — see
+  "How to turn Character Mode on" above.
 - **Overworld sprite**: all 114 selectable characters
   look like themselves while **walking and running**, from the moment their
   code is accepted (Brendan and May use Seaglass's own player sprites). On a

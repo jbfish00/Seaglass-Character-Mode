@@ -15,7 +15,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 BG_PTR_OFF = 0x123ACC               # the clipboard BG event's script pointer
-TEST_SCRIPT_ADDR = 0x08F4B800       # free (0xFF) space after Solo's pre-script, inside its reserved region
+TEST_SCRIPT_ADDR = 0x08F57800       # free (0xFF) space after Solo's pre-script, inside its reserved region
 HOPPIP = 187
 
 

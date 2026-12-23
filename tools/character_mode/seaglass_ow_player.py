@@ -68,7 +68,8 @@ FLAG_CHARACTER_MODE = 0x2B0
 VAR_CM_CHAR = 0x40E4
 OW_CODE_ADDR = 0x08FB0000                  # src/ow_sprite.c
 OW_CODE_MAX = 0x400
-OW_REGIONS = ((0x08FB0400, 0x09000000), (0x08F61000, 0x08FA0000))
+# 0x08F64800 holds a behaviour card (behaviour_cards.json), 0x08F70000 on is the Legacy pass (tools/legacy.py)
+OW_REGIONS = ((0x08FB0400, 0x09000000), (0x08F64900, 0x08F70000), (0x08F61000, 0x08F64800))
 
 
 def R(a):

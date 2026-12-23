@@ -148,7 +148,6 @@ Don't enter a code. You still get everything in the next section.
   still belong to the old species.
 - Eggs always join your party; an off-roster Pokémon goes to the PC after it hatches. If the only other party member is
   off-roster, closing the PC can leave you with just the egg.
-- 18 characters have no portrait in the confirmation message. The mode still works.
 - Pokémon you already own keep their old stats until the game recalculates them: level them up, or put them in the PC and take
   them out again.
 - Double-check the National number for Solo Mode. A Pokémon Seaglass doesn't have gives the "invalid code" message.

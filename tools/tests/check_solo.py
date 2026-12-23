@@ -24,7 +24,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 import inject_character_mode as inj  # noqa: E402
 
 EXPECT = 14     # +1 Solo gifts (2026-12-11): the Daycare egg special + the 4 trade wrappers
-CONTROL_SHA1 = "e60e6576"          # the move-effects release (1e7e631, 2026-12-03)
+CONTROL_SHA1 = "d46f7cce"          # 2026-12-23 sprite round: = e60e6576 (1e7e631, 2026-12-03) with the new pictures and walking sheets only
 GBA = 0x08000000
 BUILD = ROOT / "build"
 FREERESET, CB2 = inj.SOLO_FREERESET, inj.SOLO_CB2_INITBATTLE
