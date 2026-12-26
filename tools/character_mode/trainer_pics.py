@@ -31,7 +31,7 @@ CODE_MAX = 0x600
 MUGSHOT = (0x080B4CD0, bytes.fromhex("1868837d1b07190f5b0e5b185b005b188821007a1b183c4a05339b004900d05c"), "CM_MugshotPic")
 NOT_POINTERS = (0x08E78B7C,)      # Lazarus: four bytes inside a compressed picture that look like row 21's address
 CFG = {
-    "Lazarus-Character-Mode": dict(
+    "Lazarus": dict(
         backs=0x08482E7C, n=36, templates=0x08CCB168, anims5=0x084829E0, region=(0x09A80000, 0x09D00000), define="GAME_LAZARUS",
         backs_refs=(0x0805C3B4, 0x0805C424, 0x0806061C, 0x08060EF8, 0x08061774, 0x08061A94, 0x08062E00, 0x08063068, 0x080633BC,
                     0x08063AA8, 0x08063D10, 0x0806753C, 0x0807940C, 0x0818DBC8, 0x081C2D6C, 0x081FF7E8, 0x0822BE4C),
@@ -45,7 +45,7 @@ CFG = {
         front_entries=((0x081C8044, bytes.fromhex("0006431e98414730"), "CM_FrontPicByGender"),),
         # return addresses: Hall of Fame, two Battle Dome cards, Continue screen (boy, girl); size screens; own trainer card
         front_calls=(0x08155820, 0x0806DEE8, 0x0806EC70, 0x0823A42A, 0x0823A4D8, 0x081B1008, 0x081BC35C), card_call=0x0822A9F8, remote=0x0300261D),
-    "Seaglass-Character-Mode": dict(
+    "Seaglass": dict(
         backs=0x083CD8E8, n=8, templates=0x0893DF38, anims5=0x083CD7CC, region=(0x09800000, 0x09C00000), define="GAME_SEAGLASS",
         backs_refs=(0x0805BA80, 0x0805BAF0, 0x0805FEC8, 0x080607E4, 0x08061040, 0x0806136C, 0x08062718, 0x08062980, 0x08062CC8,
                     0x080633CC, 0x08063634, 0x08066E60, 0x08078D30, 0x081A9260, 0x081E3174),
@@ -68,7 +68,7 @@ CFG = {
 
 def cfg():
     # by a file only that repo has, not by the folder name: a clone may be called anything
-    return CFG[next(n for n in CFG if (HERE / (n.split("-")[0].lower() + "_ow_player.py")).is_file())]
+    return CFG[next(n for n in CFG if (HERE / (n.lower() + "_ow_player.py")).is_file())]
 
 
 def manifest():
