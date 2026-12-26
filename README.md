@@ -5,10 +5,11 @@
 
 - **[Player guide](docs/PLAYER_GUIDE.md)**: install or update, turn each feature on, and where to find everything in the game
 - **[Everything that changed](docs/changes/README.md)** from the original hack: [moves](docs/changes/MOVES.md) · [abilities](docs/changes/ABILITIES.md) · [Pokémon](docs/changes/POKEMON.md) · [evolutions](docs/changes/EVOLUTIONS.md) · [TMs, tutors and egg moves](docs/changes/TMS_AND_EGG_MOVES.md)
-- **Current release:** `seaglass_cm.bps`; the patched ROM's sha1 is `07ab72bcc51cba5189b0eca160ba611500cf92c0`. Build lines further down this page are a history of older releases.
+- **Current release:** `seaglass_cm.bps`; the patched ROM's sha1 is `b9ecf6f3fe8cfff5e678b33b50a4f1aa5aa00053`. Build lines further down this page are a history of older releases.
 
 <!-- player-docs:end -->
 
+- **2026-12-26, one look for every character:** the picture you see when you pick a character is now a Game Boy Color style drawing like Seaglass's own trainers, and the same picture appears on the trainer card, the Hall of Fame and the Elite Four battle intro.
 - **2026-12-25, your character everywhere:** riding, surfing, diving, fishing, field moves and the battle back sprite now show your character too, all drawn in Seaglass's own style (artists in `CREDITS.md`). The patched ROM is now 32 MB.
 - **2026-12-23, new and better character art:** every character you can pick now has a trainer picture and a walking sprite, and the weaker ones were redrawn or replaced (artists in `CREDITS.md`).
 
@@ -149,7 +150,7 @@ While Character Mode is on:
   EXP to x0.5, x1, x1.5, x2 or x3; the current rate is preselected and B keeps it. It multiplies what the game already
   pays (after the Lucky Egg and Exp. Share), and an existing save starts at x1.
 - **HMs** are already badge-only in Seaglass, so any party Pokémon can use them.
-- **Your sprite**: you walk, run, ride, surf, dive, fish and battle as your character (all 114 offered characters, including Seaglass's own Brendan and May).
+- **Your sprite**: you walk, run, ride, surf, dive, fish and battle as your character (all 114 offered characters, including Seaglass's own Brendan and May). The trainer card, the Hall of Fame, the Elite Four battle intro, the Battle Dome cards and the Pokédex size page show your character too; a link partner's card does not change.
 
 ## Seeing your roster in-game
 

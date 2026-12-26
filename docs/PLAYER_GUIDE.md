@@ -114,6 +114,7 @@ Don't enter a code. You still get everything in the next section.
   roster Pokémon that can fight.
 - You look like your character in everything you do: walking, running, on both bikes, surfing, diving, fishing, using a field
   move, and in battle, where your character throws the ball.
+- Your trainer card, the Hall of Fame and the start of an Elite Four or Champion battle show your character's picture.
 
 ## Getting the most out of it
 

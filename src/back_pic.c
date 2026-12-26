@@ -1,12 +1,16 @@
 /*
- * back_pic.c: the player's battle back sprite follows the character (2026-12-25). The same file in Seaglass and Lazarus;
+ * back_pic.c: the player's battle back sprite (2026-12-25) and front picture (2026-12-26) follow the character. The same file in
+ * Seaglass and Lazarus;
  * tools/character_mode/trainer_pics.py has the measurements, builds the longer tables and patches the callers.
  *
- * Lazarus   CM_GetPlayerTrainerPicId replaces GetPlayerTrainerPicIdByOutfitGenderType (0x0818E7F8), which every player
- *           picture goes through: back = draw, throw, Safari; front = trainer card, Hall of Fame, ... (left stock here).
+ * Lazarus   CM_GetPlayerTrainerPicId replaces GetPlayerTrainerPicIdByOutfitGenderType (0x0818E7F8), which nearly every
+ *           player picture goes through: back = draw, throw, Safari; front = trainer card, Hall of Fame, Continue screen...
  * Seaglass  CM_PlayerBackPicId is PlayerGetTrainerBackPicId's entry (0x0805FDA8). The intro throw and the Safari Zone's
  *           draw read the gender themselves; CM_IntroTrainerBallThrow / CM_SafariDrawTrainerPic replace them in the
  *           controller tables and do the same work with the character's row.
+ *
+ * Front pictures: only the call sites in OWN_CALLS (compared by return address) and the player's own trainer card follow the
+ * character. The same engine functions also serve link partners, the new-game intro and the outfit menu; those stay stock.
  *
  * Character Mode off, a character without art, and link battles: the stock picture.
  */
@@ -14,8 +18,8 @@ typedef unsigned char u8;
 typedef unsigned short u16;
 typedef unsigned int u32;
 
-#if !defined(BACK_IDS) || !defined(BACKS) || !defined(NUM_CHARACTERS)
-#error "trainer_pics.py passes BACK_IDS, BACKS and NUM_CHARACTERS"
+#if !defined(BACK_IDS) || !defined(BACKS) || !defined(NUM_CHARACTERS) || !defined(FRONT_IDS) || !defined(OWN_CALLS)
+#error "trainer_pics.py passes the table addresses and NUM_CHARACTERS"
 #endif
 
 #define FLAG_CHARACTER_MODE 0x2B0
@@ -33,16 +37,49 @@ typedef unsigned int u32;
 #endif
 #define gBattleTypeFlags (*(volatile u32 *) 0x020002C0)
 
-static u32 CharacterBackPic(void)
+static u32 CharacterPic(const u16 *ids)
 {
     u32 id;
 
-    if ((gBattleTypeFlags & BATTLE_TYPE_LINK) || !FlagGet(FLAG_CHARACTER_MODE))
+    if (!FlagGet(FLAG_CHARACTER_MODE))
         return NONE;
     id = *GetVarPointer(VAR_CM_CHAR);
     if (id == 0 || id > NUM_CHARACTERS)
         return NONE;
-    return ((const u16 *) BACK_IDS)[id - 1];
+    return ids[id - 1];
+}
+
+static u32 CharacterBackPic(void)
+{
+    return (gBattleTypeFlags & BATTLE_TYPE_LINK) ? NONE : CharacterPic((const u16 *) BACK_IDS);
+}
+
+static u32 FrontPic(u32 stock)
+{
+    u32 id = CharacterPic((const u16 *) FRONT_IDS);
+    return id != NONE ? id : stock;
+}
+
+static u32 IsOwnPicture(u32 lr)
+{
+    const u32 *call = (const u32 *) OWN_CALLS;
+
+    lr &= ~1u;
+    if (lr == CARD_CALL)
+        return *(const volatile u8 *) LINK_PLAYERS_RECEIVED == 0;      /* a link partner's card uses the same code */
+    for (; *call; call++)
+        if (*call == lr)
+            return 1;
+    return 0;
+}
+
+#define LR ((u32) __builtin_return_address(0))
+
+/* PlayerGenderToFrontTrainerPicId: 71 / 72 */
+u32 CM_FrontPicByGender(u32 gender)
+{
+    u32 stock = (gender & 0xFF) ? 72 : 71;
+    return IsOwnPicture(LR) ? FrontPic(stock) : stock;
 }
 
 #ifdef GAME_LAZARUS
@@ -57,7 +94,15 @@ u32 CM_GetPlayerTrainerPicId(u32 outfit, u32 gender, u32 type)
     }
     if (outfit > 15)
         outfit = 0;
-    return *(const u16 *) (0x085E4BEC + 0x4C * outfit + 0x14 + 4 * gender + 2 * type);
+    outfit = *(const u16 *) (0x085E4BEC + 0x4C * outfit + 0x14 + 4 * gender + 2 * type);
+    return type == 0 && IsOwnPicture(LR) ? FrontPic(outfit) : outfit;
+}
+
+/* the player's half of the Elite Four / Champion transition */
+u32 CM_MugshotPic(void)
+{
+    const u8 *save = *(const u8 *const *) 0x03003668;                                     /* gSaveBlock2Ptr */
+    return FrontPic(*(const u8 *) (0x085E4BEC + 0x4C * (save[0x16] & 15) + 0x14 + 4 * save[8]));
 }
 #else
 #define GENDER            (*(*(const u8 *const *) 0x030051BC + 8))                    /* gSaveBlock2Ptr->playerGender */
@@ -65,6 +110,22 @@ u32 CM_GetPlayerTrainerPicId(u32 outfit, u32 gender, u32 type)
 #define DrawTrainerPic    ((void (*)(u32, u32, u32, u32, u32, u32)) 0x08066BC9)
 #define THROW_PALETTE_TAG 0xD6F8
 #define THROW_CALLBACK    ((void *) 0x0805E855)
+
+#define gFacilityClassToPicIndex ((const u8 *) 0x088C8370)
+
+/* PlayerGenderToFrontTrainerPicId_Debug(gender, getClass): only the Hall of Fame calls it */
+u32 CM_HallOfFamePic(u32 gender, u32 getClass)
+{
+    gender &= 0xFF;
+    return (getClass & 0xFF) == 1 ? FrontPic(gFacilityClassToPicIndex[gender ? 63 : 60]) : gender;
+}
+
+/* FacilityClassToPicIndex: the trainer card and the new-game intro */
+u32 CM_FacilityClassPic(u32 class)
+{
+    u32 stock = gFacilityClassToPicIndex[class & 0xFFFF];
+    return IsOwnPicture(LR) ? FrontPic(stock) : stock;
+}
 
 u32 CM_OrigPlayerBackPicId(void);
 

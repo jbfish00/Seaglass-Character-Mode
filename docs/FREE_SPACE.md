@@ -39,4 +39,5 @@ Patched in place, no veneer: MoveBattleBar `0x0807CB10`, the START menu builder 
 
 ## 32 MB (2026-12-25)
 
-The build is padded to 32 MB. `0x09000000`-`0x09800000`: overworld player art (`seaglass_ow_player.py`). `0x09800000`-`0x09C00000`: battle back sprites (`trainer_pics.py`). `0x09C00000`-`0x0A000000`: free.
+The build is padded to 32 MB. `0x09000000`-`0x09800000`: overworld player art (`seaglass_ow_player.py`). `0x09800000`-`0x09C00000`: battle back sprites, then the front picture table, ids and call-site list (`trainer_pics.py`). `0x09C00000`-`0x0A000000`: free.
+The front pictures themselves sit with the picker pictures (`cm_sprite_blobs.bin` at `0x08F20800`).

@@ -101,19 +101,37 @@ def main():
     manifest = json.loads((HERE / "characters_manifest.json").read_text())
     chars = manifest["characters"]
 
+    # GBC-style pictures (2026-12-26): sprites/front/ comes first for every offered character. A character the game draws
+    # itself is referenced where it is: its two "offsets" are then absolute ROM addresses (>= 0x08000000).
+    from trainer_pics import FRONT, FROW, ROM, cfg, lz_pack
+    gbc = json.loads((FRONT / "manifest.json").read_text())
+    rom = next((ROOT / "rom").glob("lazarus-v2.gba" if "Lazarus" in str(ROOT) else "seaglass v3.0.gba")).read_bytes()
+
     blobs = bytearray()
     offsets = bytearray()
     chosen, missing = [], []
 
     for c in chars:
         name = c["character"]
-        cands = candidates(name)
-        if not cands:
+        e = None if c.get("hidden") else gbc.get(name)
+        if e and "native" in e:
+            row = cfg()["fronts"] - ROM + FROW * e["native"]
+            g_off, p_off = struct.unpack_from("<I", rom, row + 4)[0], struct.unpack_from("<I", rom, row + 12)[0]
+            offsets += struct.pack("<II", g_off, p_off)
+            chosen.append({"character": name, "source": "native", "file": "trainer picture %d" % e["native"],
+                           "gfx_off": g_off, "pal_off": p_off, "gfx_bytes": 0, "pal_bytes": 0})
+            continue
+        cands = [] if e else candidates(name)
+        if not cands and not e:
             offsets += struct.pack("<II", 0xFFFFFFFF, 0xFFFFFFFF)
             missing.append(name)
             continue
-        src, gfx_p, pal_p = cands[0]
-        gfx, pal = gfx_p.read_bytes(), pal_p.read_bytes()
+        if e:
+            src, gfx_p = "gbc", FRONT / (e["stem"] + ".4bpp")
+            gfx, pal = lz_pack(gfx_p.read_bytes()), lz_pack(gfx_p.with_suffix(".gbapal").read_bytes())
+        else:
+            src, gfx_p, pal_p = cands[0]
+            gfx, pal = gfx_p.read_bytes(), pal_p.read_bytes()
         if gfx[0] != 0x10 or pal[0] != 0x10:
             # not an LZ77 stream -- refuse rather than inject something the
             # BIOS decompressor would choke on
@@ -159,7 +177,7 @@ def main():
     for e in chosen:
         by_src[e["source"]] = by_src.get(e["source"], 0) + 1
     print(f"sprite table: {len(chosen)}/{len(chars)} characters have a front pic")
-    for s in PREFERENCE:
+    for s in ["gbc", "native"] + PREFERENCE:
         if by_src.get(s):
             print(f"   {s:<10} {by_src[s]}")
     print(f"  cm_sprite_blobs.bin   {len(blobs):,} bytes")

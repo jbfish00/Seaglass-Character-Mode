@@ -83,10 +83,10 @@ def check(orig, patched, chars):
             if not fine:
                 bad.append(n)
     ids = struct.pack("<%dH" % len(want), *want)
-    code = sym[next(iter(HOOKS))] & ~0x3FF
-    lits = {u32(patched, code + o) for o in range(0, 0x400, 4)}
-    # the compiled hook indexes the table with the 1-based character id, so its literal is the table - 2
-    hit = [hex(v) for v in lits if ROM <= v < ROM + len(patched) - len(ids) and bytes(patched[v + 2 - ROM:v + 2 - ROM + len(ids)]) == ids]
+    code = sym[next(iter(HOOKS))] & ~0x7FF
+    lits = {u32(patched, code + o) for o in range(0, 0x800, 4)}
+    # the compiler may fold the 1-based character id into the literal (the table - 2)
+    hit = {v + d for v in lits for d in (0, 2) if ROM <= v < ROM + len(patched) - len(ids) - 2 and bytes(patched[v + d - ROM:v + d - ROM + len(ids)]) == ids}
     out.append((f"battle back: every offered character's picture id ({drawn} drawn, {sum(w < N for w in want)} the game's own)", len(hit) == 1, f"{hit}"))
     out.append((f"battle back: the five poses, palette and sprite template of all {drawn} are the vendored art", not bad and drawn > 100, ", ".join(bad[:5])))
     return out

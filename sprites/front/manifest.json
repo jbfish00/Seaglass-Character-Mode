@@ -1,0 +1,800 @@
+{
+ "Red": {
+  "stem": "red",
+  "origin": "Prism Character Mode",
+  "source": "polishedcrystal:red",
+  "artist": "Rangi42 and the Polished Crystal contributors (https://github.com/Rangi42/polishedcrystal, `gfx/trainers/`)",
+  "colours": 4
+ },
+ "Leaf": {
+  "stem": "leaf",
+  "origin": "Prism Character Mode",
+  "source": "polishedcrystal:leaf",
+  "artist": "Rangi42 and the Polished Crystal contributors (https://github.com/Rangi42/polishedcrystal, `gfx/trainers/`)",
+  "colours": 4
+ },
+ "Blue": {
+  "stem": "blue",
+  "origin": "Prism Character Mode",
+  "source": "polishedcrystal:blue",
+  "artist": "Rangi42 and the Polished Crystal contributors (https://github.com/Rangi42/polishedcrystal, `gfx/trainers/`)",
+  "colours": 4
+ },
+ "Lance": {
+  "stem": "lance",
+  "origin": "Prism Character Mode",
+  "source": "cm2026:lance",
+  "artist": "Game Freak / the project's contributors (https://github.com/Rangi42/polishedcrystal)",
+  "colours": 4
+ },
+ "Lorelei": {
+  "stem": "lorelei",
+  "origin": "Polished Crystal",
+  "source": "gfx/trainers/lorelei.png",
+  "artist": "Rangi42 and the Polished Crystal contributors (https://github.com/Rangi42/polishedcrystal, `gfx/trainers/`)",
+  "colours": 4
+ },
+ "Bruno": {
+  "stem": "bruno",
+  "origin": "Prism Character Mode",
+  "source": "polishedcrystal:bruno",
+  "artist": "Rangi42 and the Polished Crystal contributors (https://github.com/Rangi42/polishedcrystal, `gfx/trainers/`)",
+  "colours": 4
+ },
+ "Agatha": {
+  "stem": "agatha",
+  "origin": "Prism Character Mode",
+  "source": "polishedcrystal:agatha",
+  "artist": "Rangi42 and the Polished Crystal contributors (https://github.com/Rangi42/polishedcrystal, `gfx/trainers/`)",
+  "colours": 4
+ },
+ "Koga": {
+  "stem": "koga",
+  "origin": "Prism Character Mode",
+  "source": "polishedcrystal:koga",
+  "artist": "Rangi42 and the Polished Crystal contributors (https://github.com/Rangi42/polishedcrystal, `gfx/trainers/`)",
+  "colours": 4
+ },
+ "Brock": {
+  "stem": "brock",
+  "origin": "Prism Character Mode",
+  "source": "polishedcrystal:brock",
+  "artist": "Rangi42 and the Polished Crystal contributors (https://github.com/Rangi42/polishedcrystal, `gfx/trainers/`)",
+  "colours": 4
+ },
+ "Misty": {
+  "stem": "misty",
+  "origin": "Prism Character Mode",
+  "source": "polishedcrystal:misty",
+  "artist": "Rangi42 and the Polished Crystal contributors (https://github.com/Rangi42/polishedcrystal, `gfx/trainers/`)",
+  "colours": 4
+ },
+ "Lt. Surge": {
+  "stem": "lt_surge",
+  "origin": "Prism Character Mode",
+  "source": "polishedcrystal:lt_surge",
+  "artist": "Rangi42 and the Polished Crystal contributors (https://github.com/Rangi42/polishedcrystal, `gfx/trainers/`)",
+  "colours": 4
+ },
+ "Erika": {
+  "stem": "erika",
+  "origin": "Prism Character Mode",
+  "source": "polishedcrystal:erika",
+  "artist": "Rangi42 and the Polished Crystal contributors (https://github.com/Rangi42/polishedcrystal, `gfx/trainers/`)",
+  "colours": 4
+ },
+ "Sabrina": {
+  "stem": "sabrina",
+  "origin": "Prism Character Mode",
+  "source": "polishedcrystal:sabrina",
+  "artist": "Rangi42 and the Polished Crystal contributors (https://github.com/Rangi42/polishedcrystal, `gfx/trainers/`)",
+  "colours": 4
+ },
+ "Blaine": {
+  "stem": "blaine",
+  "origin": "Prism Character Mode",
+  "source": "polishedcrystal:blaine",
+  "artist": "Rangi42 and the Polished Crystal contributors (https://github.com/Rangi42/polishedcrystal, `gfx/trainers/`)",
+  "colours": 4
+ },
+ "Giovanni": {
+  "stem": "giovanni",
+  "origin": "Prism Character Mode",
+  "source": "polishedcrystal:giovanni",
+  "artist": "Rangi42 and the Polished Crystal contributors (https://github.com/Rangi42/polishedcrystal, `gfx/trainers/`)",
+  "colours": 4
+ },
+ "Ash": {
+  "stem": "ash",
+  "origin": "Prism Character Mode",
+  "source": "cm2026:ash",
+  "artist": "Game Freak, from https://play.pokemonshowdown.com/sprites/trainers/ (no fan artist named there)",
+  "colours": 4
+ },
+ "Gary": {
+  "stem": "gary",
+  "origin": "Prism Character Mode",
+  "source": "cm2026:gary",
+  "artist": "the R.O.W.E. Character Mode front pictures (https://github.com/jbfish00/ROWE-Character-Mode: Game Freak's own art and fan art by pokeemerald-rogue / Pokabbie, Pokesho, Emerald Enhanced, Wolfang62 and others, named in its CREDITS_CHARACTER_MODE.md)",
+  "colours": 4
+ },
+ "Ritchie": {
+  "stem": "ritchie",
+  "origin": "Prism Character Mode",
+  "source": "cm2026:ritchie",
+  "artist": "the R.O.W.E. Character Mode front pictures (https://github.com/jbfish00/ROWE-Character-Mode: Game Freak's own art and fan art by pokeemerald-rogue / Pokabbie, Pokesho, Emerald Enhanced, Wolfang62 and others, named in its CREDITS_CHARACTER_MODE.md)",
+  "colours": 4
+ },
+ "Jessie": {
+  "stem": "jessie",
+  "origin": "reduced",
+  "source": "the hack's 2026-12-23 portrait",
+  "artist": "the artist credited in this file for the character's earlier 64x64 portrait",
+  "colours": 5
+ },
+ "James": {
+  "stem": "james",
+  "origin": "Prism Character Mode",
+  "source": "cm2026:james",
+  "artist": "Game Freak / the project's contributors (https://github.com/PiaCarrot/pokeorange)",
+  "colours": 4
+ },
+ "Ethan": {
+  "stem": "ethan",
+  "origin": "Prism Character Mode",
+  "source": "cm2026:ethan",
+  "artist": "Game Freak / the project's contributors (https://github.com/pret/pokecrystal)",
+  "colours": 4
+ },
+ "Kris": {
+  "stem": "kris",
+  "origin": "Prism Character Mode",
+  "source": "cm2026:kris",
+  "artist": "Game Freak / the project's contributors (https://github.com/pret/pokecrystal)",
+  "colours": 4
+ },
+ "Lyra": {
+  "stem": "lyra",
+  "origin": "Prism Character Mode",
+  "source": "cm2026:lyra",
+  "artist": "Game Freak / the project's contributors (https://github.com/Rangi42/polishedcrystal)",
+  "colours": 4
+ },
+ "Will": {
+  "stem": "will",
+  "origin": "Prism Character Mode",
+  "source": "polishedcrystal:will",
+  "artist": "Rangi42 and the Polished Crystal contributors (https://github.com/Rangi42/polishedcrystal, `gfx/trainers/`)",
+  "colours": 4
+ },
+ "Karen": {
+  "stem": "karen",
+  "origin": "Prism Character Mode",
+  "source": "polishedcrystal:karen",
+  "artist": "Rangi42 and the Polished Crystal contributors (https://github.com/Rangi42/polishedcrystal, `gfx/trainers/`)",
+  "colours": 4
+ },
+ "Janine": {
+  "stem": "janine",
+  "origin": "Prism Character Mode",
+  "source": "polishedcrystal:janine",
+  "artist": "Rangi42 and the Polished Crystal contributors (https://github.com/Rangi42/polishedcrystal, `gfx/trainers/`)",
+  "colours": 4
+ },
+ "Falkner": {
+  "stem": "falkner",
+  "origin": "Prism Character Mode",
+  "source": "polishedcrystal:falkner",
+  "artist": "Rangi42 and the Polished Crystal contributors (https://github.com/Rangi42/polishedcrystal, `gfx/trainers/`)",
+  "colours": 4
+ },
+ "Bugsy": {
+  "stem": "bugsy",
+  "origin": "Prism Character Mode",
+  "source": "polishedcrystal:bugsy",
+  "artist": "Rangi42 and the Polished Crystal contributors (https://github.com/Rangi42/polishedcrystal, `gfx/trainers/`)",
+  "colours": 4
+ },
+ "Whitney": {
+  "stem": "whitney",
+  "origin": "Prism Character Mode",
+  "source": "polishedcrystal:whitney",
+  "artist": "Rangi42 and the Polished Crystal contributors (https://github.com/Rangi42/polishedcrystal, `gfx/trainers/`)",
+  "colours": 4
+ },
+ "Morty": {
+  "stem": "morty",
+  "origin": "Prism Character Mode",
+  "source": "polishedcrystal:morty",
+  "artist": "Rangi42 and the Polished Crystal contributors (https://github.com/Rangi42/polishedcrystal, `gfx/trainers/`)",
+  "colours": 4
+ },
+ "Chuck": {
+  "stem": "chuck",
+  "origin": "Prism Character Mode",
+  "source": "polishedcrystal:chuck",
+  "artist": "Rangi42 and the Polished Crystal contributors (https://github.com/Rangi42/polishedcrystal, `gfx/trainers/`)",
+  "colours": 4
+ },
+ "Jasmine": {
+  "stem": "jasmine",
+  "origin": "Prism Character Mode",
+  "source": "polishedcrystal:jasmine",
+  "artist": "Rangi42 and the Polished Crystal contributors (https://github.com/Rangi42/polishedcrystal, `gfx/trainers/`)",
+  "colours": 4
+ },
+ "Pryce": {
+  "stem": "pryce",
+  "origin": "Polished Crystal",
+  "source": "gfx/trainers/pryce.png",
+  "artist": "Rangi42 and the Polished Crystal contributors (https://github.com/Rangi42/polishedcrystal, `gfx/trainers/`)",
+  "colours": 4
+ },
+ "Clair": {
+  "stem": "clair",
+  "origin": "Polished Crystal",
+  "source": "gfx/trainers/clair.png",
+  "artist": "Rangi42 and the Polished Crystal contributors (https://github.com/Rangi42/polishedcrystal, `gfx/trainers/`)",
+  "colours": 4
+ },
+ "Silver": {
+  "stem": "silver",
+  "origin": "Prism Character Mode",
+  "source": "cm2026:silver",
+  "artist": "Game Freak / the project's contributors (https://github.com/Rangi42/polishedcrystal)",
+  "colours": 4
+ },
+ "Archer": {
+  "stem": "archer",
+  "origin": "Prism Character Mode",
+  "source": "polishedcrystal:archer",
+  "artist": "Rangi42 and the Polished Crystal contributors (https://github.com/Rangi42/polishedcrystal, `gfx/trainers/`)",
+  "colours": 4
+ },
+ "Ariana": {
+  "stem": "ariana",
+  "origin": "Polished Crystal",
+  "source": "gfx/trainers/ariana.png",
+  "artist": "Rangi42 and the Polished Crystal contributors (https://github.com/Rangi42/polishedcrystal, `gfx/trainers/`)",
+  "colours": 4
+ },
+ "Brendan": {
+  "stem": "brendan",
+  "origin": "Seaglass's own picture",
+  "artist": "the game's own trainer picture, used as it is",
+  "native": 71,
+  "colours": 4
+ },
+ "May": {
+  "stem": "may",
+  "origin": "Seaglass's own picture",
+  "artist": "the game's own trainer picture, used as it is",
+  "native": 72,
+  "colours": 4
+ },
+ "Steven": {
+  "stem": "steven",
+  "origin": "Seaglass's own picture",
+  "artist": "the game's own trainer picture, used as it is",
+  "native": 81,
+  "colours": 5
+ },
+ "Wallace": {
+  "stem": "wallace",
+  "origin": "Seaglass's own picture",
+  "artist": "the game's own trainer picture, used as it is",
+  "native": 54,
+  "colours": 4
+ },
+ "Sidney": {
+  "stem": "sidney",
+  "origin": "Seaglass's own picture",
+  "artist": "the game's own trainer picture, used as it is",
+  "native": 36,
+  "colours": 4
+ },
+ "Phoebe": {
+  "stem": "phoebe",
+  "origin": "Seaglass's own picture",
+  "artist": "the game's own trainer picture, used as it is",
+  "native": 37,
+  "colours": 5
+ },
+ "Roxanne": {
+  "stem": "roxanne",
+  "origin": "Seaglass's own picture",
+  "artist": "the game's own trainer picture, used as it is",
+  "native": 40,
+  "colours": 5
+ },
+ "Brawly": {
+  "stem": "brawly",
+  "origin": "Seaglass's own picture",
+  "artist": "the game's own trainer picture, used as it is",
+  "native": 41,
+  "colours": 4
+ },
+ "Wattson": {
+  "stem": "wattson",
+  "origin": "Seaglass's own picture",
+  "artist": "the game's own trainer picture, used as it is",
+  "native": 42,
+  "colours": 4
+ },
+ "Flannery": {
+  "stem": "flannery",
+  "origin": "Seaglass's own picture",
+  "artist": "the game's own trainer picture, used as it is",
+  "native": 43,
+  "colours": 5
+ },
+ "Norman": {
+  "stem": "norman",
+  "origin": "Seaglass's own picture",
+  "artist": "the game's own trainer picture, used as it is",
+  "native": 44,
+  "colours": 4
+ },
+ "Winona": {
+  "stem": "winona",
+  "origin": "Seaglass's own picture",
+  "artist": "the game's own trainer picture, used as it is",
+  "native": 45,
+  "colours": 5
+ },
+ "Tate": {
+  "stem": "tate",
+  "origin": "Prism Character Mode",
+  "source": "cm2026:tate",
+  "artist": "Game Freak, from https://play.pokemonshowdown.com/sprites/trainers/ (no fan artist named there)",
+  "colours": 4
+ },
+ "Liza": {
+  "stem": "liza",
+  "origin": "Prism Character Mode",
+  "source": "cm2026:liza",
+  "artist": "Game Freak, from https://play.pokemonshowdown.com/sprites/trainers/ (no fan artist named there)",
+  "colours": 4
+ },
+ "Juan": {
+  "stem": "juan",
+  "origin": "Seaglass's own picture",
+  "artist": "the game's own trainer picture, used as it is",
+  "native": 47,
+  "colours": 5
+ },
+ "Wally": {
+  "stem": "wally",
+  "origin": "Seaglass's own picture",
+  "artist": "the game's own trainer picture, used as it is",
+  "native": 70,
+  "colours": 4
+ },
+ "Maxie": {
+  "stem": "maxie",
+  "origin": "Seaglass's own picture",
+  "artist": "the game's own trainer picture, used as it is",
+  "native": 76,
+  "colours": 5
+ },
+ "Archie": {
+  "stem": "archie",
+  "origin": "Seaglass's own picture",
+  "artist": "the game's own trainer picture, used as it is",
+  "native": 13,
+  "colours": 6
+ },
+ "Lucas": {
+  "stem": "lucas",
+  "origin": "Prism Character Mode",
+  "source": "cm2026:lucas",
+  "artist": "the R.O.W.E. Character Mode front pictures (https://github.com/jbfish00/ROWE-Character-Mode: Game Freak's own art and fan art by pokeemerald-rogue / Pokabbie, Pokesho, Emerald Enhanced, Wolfang62 and others, named in its CREDITS_CHARACTER_MODE.md)",
+  "colours": 4
+ },
+ "Dawn": {
+  "stem": "dawn",
+  "origin": "Prism Character Mode",
+  "source": "cm2026:dawn",
+  "artist": "the R.O.W.E. Character Mode front pictures (https://github.com/jbfish00/ROWE-Character-Mode: Game Freak's own art and fan art by pokeemerald-rogue / Pokabbie, Pokesho, Emerald Enhanced, Wolfang62 and others, named in its CREDITS_CHARACTER_MODE.md)",
+  "colours": 4
+ },
+ "Cynthia": {
+  "stem": "cynthia",
+  "origin": "Prism Character Mode",
+  "source": "polishedcrystal:cynthia",
+  "artist": "Rangi42 and the Polished Crystal contributors (https://github.com/Rangi42/polishedcrystal, `gfx/trainers/`)",
+  "colours": 4
+ },
+ "Aaron": {
+  "stem": "aaron",
+  "origin": "reduced",
+  "source": "the hack's 2026-12-23 portrait",
+  "artist": "the artist credited in this file for the character's earlier 64x64 portrait",
+  "colours": 5
+ },
+ "Bertha": {
+  "stem": "bertha",
+  "origin": "Prism Character Mode",
+  "source": "cm2026:bertha",
+  "artist": "the R.O.W.E. Character Mode front pictures (https://github.com/jbfish00/ROWE-Character-Mode: Game Freak's own art and fan art by pokeemerald-rogue / Pokabbie, Pokesho, Emerald Enhanced, Wolfang62 and others, named in its CREDITS_CHARACTER_MODE.md)",
+  "colours": 4
+ },
+ "Flint": {
+  "stem": "flint",
+  "origin": "Prism Character Mode",
+  "source": "cm2026:flint",
+  "artist": "the R.O.W.E. Character Mode front pictures (https://github.com/jbfish00/ROWE-Character-Mode: Game Freak's own art and fan art by pokeemerald-rogue / Pokabbie, Pokesho, Emerald Enhanced, Wolfang62 and others, named in its CREDITS_CHARACTER_MODE.md)",
+  "colours": 4
+ },
+ "Lucian": {
+  "stem": "lucian",
+  "origin": "Prism Character Mode",
+  "source": "cm2026:lucian",
+  "artist": "the R.O.W.E. Character Mode front pictures (https://github.com/jbfish00/ROWE-Character-Mode: Game Freak's own art and fan art by pokeemerald-rogue / Pokabbie, Pokesho, Emerald Enhanced, Wolfang62 and others, named in its CREDITS_CHARACTER_MODE.md)",
+  "colours": 4
+ },
+ "Roark": {
+  "stem": "roark",
+  "origin": "Prism Character Mode",
+  "source": "cm2026:roark",
+  "artist": "the R.O.W.E. Character Mode front pictures (https://github.com/jbfish00/ROWE-Character-Mode: Game Freak's own art and fan art by pokeemerald-rogue / Pokabbie, Pokesho, Emerald Enhanced, Wolfang62 and others, named in its CREDITS_CHARACTER_MODE.md)",
+  "colours": 4
+ },
+ "Gardenia": {
+  "stem": "gardenia",
+  "origin": "Prism Character Mode",
+  "source": "cm2026:gardenia",
+  "artist": "the R.O.W.E. Character Mode front pictures (https://github.com/jbfish00/ROWE-Character-Mode: Game Freak's own art and fan art by pokeemerald-rogue / Pokabbie, Pokesho, Emerald Enhanced, Wolfang62 and others, named in its CREDITS_CHARACTER_MODE.md)",
+  "colours": 4
+ },
+ "Maylene": {
+  "stem": "maylene",
+  "origin": "Prism Character Mode",
+  "source": "polishedcrystal:maylene",
+  "artist": "Rangi42 and the Polished Crystal contributors (https://github.com/Rangi42/polishedcrystal, `gfx/trainers/`)",
+  "colours": 4
+ },
+ "Crasher Wake": {
+  "stem": "crasher_wake",
+  "origin": "Prism Character Mode",
+  "source": "cm2026:crasher_wake",
+  "artist": "the R.O.W.E. Character Mode front pictures (https://github.com/jbfish00/ROWE-Character-Mode: Game Freak's own art and fan art by pokeemerald-rogue / Pokabbie, Pokesho, Emerald Enhanced, Wolfang62 and others, named in its CREDITS_CHARACTER_MODE.md)",
+  "colours": 4
+ },
+ "Fantina": {
+  "stem": "fantina",
+  "origin": "Prism Character Mode",
+  "source": "cm2026:fantina",
+  "artist": "the R.O.W.E. Character Mode front pictures (https://github.com/jbfish00/ROWE-Character-Mode: Game Freak's own art and fan art by pokeemerald-rogue / Pokabbie, Pokesho, Emerald Enhanced, Wolfang62 and others, named in its CREDITS_CHARACTER_MODE.md)",
+  "colours": 4
+ },
+ "Byron": {
+  "stem": "byron",
+  "origin": "Prism Character Mode",
+  "source": "cm2026:byron",
+  "artist": "the R.O.W.E. Character Mode front pictures (https://github.com/jbfish00/ROWE-Character-Mode: Game Freak's own art and fan art by pokeemerald-rogue / Pokabbie, Pokesho, Emerald Enhanced, Wolfang62 and others, named in its CREDITS_CHARACTER_MODE.md)",
+  "colours": 4
+ },
+ "Candice": {
+  "stem": "candice",
+  "origin": "Prism Character Mode",
+  "source": "cm2026:candice",
+  "artist": "the R.O.W.E. Character Mode front pictures (https://github.com/jbfish00/ROWE-Character-Mode: Game Freak's own art and fan art by pokeemerald-rogue / Pokabbie, Pokesho, Emerald Enhanced, Wolfang62 and others, named in its CREDITS_CHARACTER_MODE.md)",
+  "colours": 4
+ },
+ "Volkner": {
+  "stem": "volkner",
+  "origin": "Prism Character Mode",
+  "source": "cm2026:volkner",
+  "artist": "the R.O.W.E. Character Mode front pictures (https://github.com/jbfish00/ROWE-Character-Mode: Game Freak's own art and fan art by pokeemerald-rogue / Pokabbie, Pokesho, Emerald Enhanced, Wolfang62 and others, named in its CREDITS_CHARACTER_MODE.md)",
+  "colours": 4
+ },
+ "Barry": {
+  "stem": "barry",
+  "origin": "reduced",
+  "source": "the hack's 2026-12-23 portrait",
+  "artist": "the artist credited in this file for the character's earlier 64x64 portrait",
+  "colours": 7
+ },
+ "Cyrus": {
+  "stem": "cyrus",
+  "origin": "Prism Character Mode",
+  "source": "cm2026:cyrus",
+  "artist": "the R.O.W.E. Character Mode front pictures (https://github.com/jbfish00/ROWE-Character-Mode: Game Freak's own art and fan art by pokeemerald-rogue / Pokabbie, Pokesho, Emerald Enhanced, Wolfang62 and others, named in its CREDITS_CHARACTER_MODE.md)",
+  "colours": 4
+ },
+ "Mars": {
+  "stem": "mars",
+  "origin": "Prism Character Mode",
+  "source": "cm2026:mars",
+  "artist": "the R.O.W.E. Character Mode front pictures (https://github.com/jbfish00/ROWE-Character-Mode: Game Freak's own art and fan art by pokeemerald-rogue / Pokabbie, Pokesho, Emerald Enhanced, Wolfang62 and others, named in its CREDITS_CHARACTER_MODE.md)",
+  "colours": 4
+ },
+ "Saturn": {
+  "stem": "saturn",
+  "origin": "Prism Character Mode",
+  "source": "cm2026:saturn",
+  "artist": "the R.O.W.E. Character Mode front pictures (https://github.com/jbfish00/ROWE-Character-Mode: Game Freak's own art and fan art by pokeemerald-rogue / Pokabbie, Pokesho, Emerald Enhanced, Wolfang62 and others, named in its CREDITS_CHARACTER_MODE.md)",
+  "colours": 4
+ },
+ "Paul": {
+  "stem": "paul",
+  "origin": "Prism Character Mode",
+  "source": "cm2026:paul",
+  "artist": "the R.O.W.E. Character Mode front pictures (https://github.com/jbfish00/ROWE-Character-Mode: Game Freak's own art and fan art by pokeemerald-rogue / Pokabbie, Pokesho, Emerald Enhanced, Wolfang62 and others, named in its CREDITS_CHARACTER_MODE.md)",
+  "colours": 4
+ },
+ "Zoey": {
+  "stem": "zoey",
+  "origin": "Prism Character Mode",
+  "source": "cm2026:zoey",
+  "artist": "made by us (Character Mode project)",
+  "colours": 4
+ },
+ "Hilbert": {
+  "stem": "hilbert",
+  "origin": "Prism Character Mode",
+  "source": "cm2026:hilbert",
+  "artist": "the R.O.W.E. Character Mode front pictures (https://github.com/jbfish00/ROWE-Character-Mode: Game Freak's own art and fan art by pokeemerald-rogue / Pokabbie, Pokesho, Emerald Enhanced, Wolfang62 and others, named in its CREDITS_CHARACTER_MODE.md)",
+  "colours": 4
+ },
+ "N": {
+  "stem": "n",
+  "origin": "Prism Character Mode",
+  "source": "cm2026:n",
+  "artist": "the R.O.W.E. Character Mode front pictures (https://github.com/jbfish00/ROWE-Character-Mode: Game Freak's own art and fan art by pokeemerald-rogue / Pokabbie, Pokesho, Emerald Enhanced, Wolfang62 and others, named in its CREDITS_CHARACTER_MODE.md)",
+  "colours": 4
+ },
+ "Calem": {
+  "stem": "calem",
+  "origin": "Prism Character Mode",
+  "source": "cm2026:calem",
+  "artist": "the R.O.W.E. Character Mode front pictures (https://github.com/jbfish00/ROWE-Character-Mode: Game Freak's own art and fan art by pokeemerald-rogue / Pokabbie, Pokesho, Emerald Enhanced, Wolfang62 and others, named in its CREDITS_CHARACTER_MODE.md)",
+  "colours": 4
+ },
+ "Serena": {
+  "stem": "serena",
+  "origin": "Prism Character Mode",
+  "source": "cm2026:serena",
+  "artist": "the R.O.W.E. Character Mode front pictures (https://github.com/jbfish00/ROWE-Character-Mode: Game Freak's own art and fan art by pokeemerald-rogue / Pokabbie, Pokesho, Emerald Enhanced, Wolfang62 and others, named in its CREDITS_CHARACTER_MODE.md)",
+  "colours": 4
+ },
+ "Ramos": {
+  "stem": "ramos",
+  "origin": "reduced",
+  "source": "the hack's 2026-12-23 portrait",
+  "artist": "the artist credited in this file for the character's earlier 64x64 portrait",
+  "colours": 5
+ },
+ "Valerie": {
+  "stem": "valerie",
+  "origin": "Prism Character Mode",
+  "source": "polishedcrystal:valerie",
+  "artist": "Rangi42 and the Polished Crystal contributors (https://github.com/Rangi42/polishedcrystal, `gfx/trainers/`)",
+  "colours": 4
+ },
+ "Shauna": {
+  "stem": "shauna",
+  "origin": "Prism Character Mode",
+  "source": "cm2026:shauna",
+  "artist": "the R.O.W.E. Character Mode front pictures (https://github.com/jbfish00/ROWE-Character-Mode: Game Freak's own art and fan art by pokeemerald-rogue / Pokabbie, Pokesho, Emerald Enhanced, Wolfang62 and others, named in its CREDITS_CHARACTER_MODE.md)",
+  "colours": 4
+ },
+ "Elio": {
+  "stem": "elio",
+  "origin": "Prism Character Mode",
+  "source": "cm2026:elio",
+  "artist": "the R.O.W.E. Character Mode front pictures (https://github.com/jbfish00/ROWE-Character-Mode: Game Freak's own art and fan art by pokeemerald-rogue / Pokabbie, Pokesho, Emerald Enhanced, Wolfang62 and others, named in its CREDITS_CHARACTER_MODE.md)",
+  "colours": 4
+ },
+ "Selene": {
+  "stem": "selene",
+  "origin": "Prism Character Mode",
+  "source": "cm2026:selene",
+  "artist": "the R.O.W.E. Character Mode front pictures (https://github.com/jbfish00/ROWE-Character-Mode: Game Freak's own art and fan art by pokeemerald-rogue / Pokabbie, Pokesho, Emerald Enhanced, Wolfang62 and others, named in its CREDITS_CHARACTER_MODE.md)",
+  "colours": 4
+ },
+ "Kukui": {
+  "stem": "kukui",
+  "origin": "Prism Character Mode",
+  "source": "polishedcrystal:kukui",
+  "artist": "Rangi42 and the Polished Crystal contributors (https://github.com/Rangi42/polishedcrystal, `gfx/trainers/`)",
+  "colours": 4
+ },
+ "Hau": {
+  "stem": "hau",
+  "origin": "Prism Character Mode",
+  "source": "cm2026:hau",
+  "artist": "the R.O.W.E. Character Mode front pictures (https://github.com/jbfish00/ROWE-Character-Mode: Game Freak's own art and fan art by pokeemerald-rogue / Pokabbie, Pokesho, Emerald Enhanced, Wolfang62 and others, named in its CREDITS_CHARACTER_MODE.md)",
+  "colours": 4
+ },
+ "Molayne": {
+  "stem": "molayne",
+  "origin": "reduced",
+  "source": "the hack's 2026-12-23 portrait",
+  "artist": "the artist credited in this file for the character's earlier 64x64 portrait",
+  "colours": 5
+ },
+ "Gladion": {
+  "stem": "gladion",
+  "origin": "Prism Character Mode",
+  "source": "cm2026:gladion",
+  "artist": "the R.O.W.E. Character Mode front pictures (https://github.com/jbfish00/ROWE-Character-Mode: Game Freak's own art and fan art by pokeemerald-rogue / Pokabbie, Pokesho, Emerald Enhanced, Wolfang62 and others, named in its CREDITS_CHARACTER_MODE.md)",
+  "colours": 4
+ },
+ "Guzma": {
+  "stem": "guzma",
+  "origin": "reduced",
+  "source": "the hack's 2026-12-23 portrait",
+  "artist": "Gnomowladny (https://play.pokemonshowdown.com/sprites/trainers/guzma.png)",
+  "colours": 5
+ },
+ "Lusamine": {
+  "stem": "lusamine",
+  "origin": "Prism Character Mode",
+  "source": "cm2026:lusamine",
+  "artist": "the R.O.W.E. Character Mode front pictures (https://github.com/jbfish00/ROWE-Character-Mode: Game Freak's own art and fan art by pokeemerald-rogue / Pokabbie, Pokesho, Emerald Enhanced, Wolfang62 and others, named in its CREDITS_CHARACTER_MODE.md)",
+  "colours": 4
+ },
+ "Lana (anime)": {
+  "stem": "lana_anime",
+  "origin": "reduced",
+  "source": "the hack's 2026-12-23 portrait",
+  "artist": "the artist credited in this file for the character's earlier 64x64 portrait",
+  "colours": 5
+ },
+ "Milo": {
+  "stem": "milo",
+  "origin": "reduced",
+  "source": "the hack's 2026-12-23 portrait",
+  "artist": "the artist credited in this file for the character's earlier 64x64 portrait",
+  "colours": 5
+ },
+ "Hop": {
+  "stem": "hop",
+  "origin": "Prism Character Mode",
+  "source": "cm2026:hop",
+  "artist": "the R.O.W.E. Character Mode front pictures (https://github.com/jbfish00/ROWE-Character-Mode: Game Freak's own art and fan art by pokeemerald-rogue / Pokabbie, Pokesho, Emerald Enhanced, Wolfang62 and others, named in its CREDITS_CHARACTER_MODE.md)",
+  "colours": 4
+ },
+ "Bede": {
+  "stem": "bede",
+  "origin": "Prism Character Mode",
+  "source": "cm2026:bede",
+  "artist": "the R.O.W.E. Character Mode front pictures (https://github.com/jbfish00/ROWE-Character-Mode: Game Freak's own art and fan art by pokeemerald-rogue / Pokabbie, Pokesho, Emerald Enhanced, Wolfang62 and others, named in its CREDITS_CHARACTER_MODE.md)",
+  "colours": 4
+ },
+ "Marnie": {
+  "stem": "marnie",
+  "origin": "Prism Character Mode",
+  "source": "cm2026:marnie",
+  "artist": "the R.O.W.E. Character Mode front pictures (https://github.com/jbfish00/ROWE-Character-Mode: Game Freak's own art and fan art by pokeemerald-rogue / Pokabbie, Pokesho, Emerald Enhanced, Wolfang62 and others, named in its CREDITS_CHARACTER_MODE.md)",
+  "colours": 4
+ },
+ "Goh": {
+  "stem": "goh",
+  "origin": "Prism Character Mode",
+  "source": "cm2026:goh",
+  "artist": "made by us (Character Mode project)",
+  "colours": 4
+ },
+ "Chloe": {
+  "stem": "chloe",
+  "origin": "Prism Character Mode",
+  "source": "cm2026:chloe",
+  "artist": "made by us (Character Mode project)",
+  "colours": 4
+ },
+ "Rika": {
+  "stem": "rika",
+  "origin": "reduced",
+  "source": "the hack's 2026-12-23 portrait",
+  "artist": "the artist credited in this file for the character's earlier 64x64 portrait",
+  "colours": 5
+ },
+ "Penny": {
+  "stem": "penny",
+  "origin": "Prism Character Mode",
+  "source": "cm2026:penny",
+  "artist": "the R.O.W.E. Character Mode front pictures (https://github.com/jbfish00/ROWE-Character-Mode: Game Freak's own art and fan art by pokeemerald-rogue / Pokabbie, Pokesho, Emerald Enhanced, Wolfang62 and others, named in its CREDITS_CHARACTER_MODE.md)",
+  "colours": 4
+ },
+ "Oak": {
+  "stem": "oak",
+  "origin": "Prism Character Mode",
+  "source": "polishedcrystal:oak",
+  "artist": "Rangi42 and the Polished Crystal contributors (https://github.com/Rangi42/polishedcrystal, `gfx/trainers/`)",
+  "colours": 4
+ },
+ "Elm": {
+  "stem": "elm",
+  "origin": "Prism Character Mode",
+  "source": "polishedcrystal:elm",
+  "artist": "Rangi42 and the Polished Crystal contributors (https://github.com/Rangi42/polishedcrystal, `gfx/trainers/`)",
+  "colours": 4
+ },
+ "Birch": {
+  "stem": "birch",
+  "origin": "Prism Character Mode",
+  "source": "cm2026:birch",
+  "artist": "Game Freak (https://github.com/pret/pokeemerald)",
+  "colours": 4
+ },
+ "Sycamore": {
+  "stem": "sycamore",
+  "origin": "Prism Character Mode",
+  "source": "cm2026:sycamore",
+  "artist": "kyledove (https://play.pokemonshowdown.com/sprites/trainers/; the site asks for credit and no edits without permission, to be asked)",
+  "colours": 4
+ },
+ "Tobias": {
+  "stem": "tobias",
+  "origin": "reduced",
+  "source": "the hack's 2026-12-23 portrait",
+  "artist": "Character Mode project",
+  "colours": 5
+ },
+ "Anabel": {
+  "stem": "anabel",
+  "origin": "Prism Character Mode",
+  "source": "polishedcrystal:anabel",
+  "artist": "Rangi42 and the Polished Crystal contributors (https://github.com/Rangi42/polishedcrystal, `gfx/trainers/`)",
+  "colours": 4
+ },
+ "Brandon": {
+  "stem": "brandon",
+  "origin": "Prism Character Mode",
+  "source": "cm2026:brandon",
+  "artist": "the R.O.W.E. Character Mode front pictures (https://github.com/jbfish00/ROWE-Character-Mode: Game Freak's own art and fan art by pokeemerald-rogue / Pokabbie, Pokesho, Emerald Enhanced, Wolfang62 and others, named in its CREDITS_CHARACTER_MODE.md)",
+  "colours": 4
+ },
+ "Greta": {
+  "stem": "greta",
+  "origin": "Prism Character Mode",
+  "source": "cm2026:greta",
+  "artist": "the R.O.W.E. Character Mode front pictures (https://github.com/jbfish00/ROWE-Character-Mode: Game Freak's own art and fan art by pokeemerald-rogue / Pokabbie, Pokesho, Emerald Enhanced, Wolfang62 and others, named in its CREDITS_CHARACTER_MODE.md)",
+  "colours": 4
+ },
+ "Lucy": {
+  "stem": "lucy",
+  "origin": "Prism Character Mode",
+  "source": "cm2026:lucy",
+  "artist": "the R.O.W.E. Character Mode front pictures (https://github.com/jbfish00/ROWE-Character-Mode: Game Freak's own art and fan art by pokeemerald-rogue / Pokabbie, Pokesho, Emerald Enhanced, Wolfang62 and others, named in its CREDITS_CHARACTER_MODE.md)",
+  "colours": 4
+ },
+ "Noland": {
+  "stem": "noland",
+  "origin": "Prism Character Mode",
+  "source": "cm2026:noland",
+  "artist": "the R.O.W.E. Character Mode front pictures (https://github.com/jbfish00/ROWE-Character-Mode: Game Freak's own art and fan art by pokeemerald-rogue / Pokabbie, Pokesho, Emerald Enhanced, Wolfang62 and others, named in its CREDITS_CHARACTER_MODE.md)",
+  "colours": 4
+ },
+ "Spenser": {
+  "stem": "spenser",
+  "origin": "Prism Character Mode",
+  "source": "cm2026:spenser",
+  "artist": "the R.O.W.E. Character Mode front pictures (https://github.com/jbfish00/ROWE-Character-Mode: Game Freak's own art and fan art by pokeemerald-rogue / Pokabbie, Pokesho, Emerald Enhanced, Wolfang62 and others, named in its CREDITS_CHARACTER_MODE.md)",
+  "colours": 4
+ },
+ "Tucker": {
+  "stem": "tucker",
+  "origin": "reduced",
+  "source": "the hack's 2026-12-23 portrait",
+  "artist": "Game Freak (https://github.com/pret/pokeemerald/blob/master/graphics/trainers/front_pics/)",
+  "colours": 5
+ },
+ "Dahlia": {
+  "stem": "dahlia",
+  "origin": "Prism Character Mode",
+  "source": "cm2026:dahlia",
+  "artist": "the R.O.W.E. Character Mode front pictures (https://github.com/jbfish00/ROWE-Character-Mode: Game Freak's own art and fan art by pokeemerald-rogue / Pokabbie, Pokesho, Emerald Enhanced, Wolfang62 and others, named in its CREDITS_CHARACTER_MODE.md)",
+  "colours": 4
+ },
+ "Darach": {
+  "stem": "darach",
+  "origin": "reduced",
+  "source": "the hack's 2026-12-23 portrait",
+  "artist": "the artist credited in this file for the character's earlier 64x64 portrait",
+  "colours": 5
+ }
+}

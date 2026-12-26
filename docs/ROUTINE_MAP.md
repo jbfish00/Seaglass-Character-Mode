@@ -772,6 +772,20 @@ base ROM), `src/back_pic.c`, art `sprites/back/`.
 Data `0x09800000`-`0x09C00000` of the 32 MB ROM (code first, <= 0x400 B). Link battles, CM off and a character without art: stock.
 Evidence: verify [24] (4 checks, `back_checks.py`), `back_pic_negative_test.py` 11/11, live `run_back_pic_test.sh` 8/8.
 
+**Front picture (2026-12-26): ✅ LIVE.** Same tool and C file, art `sprites/front/` (first choice of `emit_sprite_table.py`, so the picker,
+the card and the rest show one picture; a character the game draws itself is a pointer to the game's own picture: an "offset" >= 0x08000000).
+
+| what | address | notes |
+|---|---|---|
+| `gTrainerSprites` | `0x083CCBC0` | 93 rows of 32 B {u32 y offset; LZ picture ptr, u16 0x800, u16 tag; LZ palette ptr, u16 tag, u16 0; anims 0; mugshot x, y, rotation}; 14 readers + two of +4 + one of +12, all repointed to a copy with one more row per character. The total must stay <= 256: `CreateTrainerSprite` (`0x081250C4`) takes a u8 |
+| `PlayerGenderToFrontTrainerPicId(gender)` | `0x081AE4F0` | -> `CM_FrontPicByGender`; own picture only for return addresses `0x0806DC60`, `0x0806EC62`, `0x0806EC6A` (Battle Dome cards), `0x080B3E64` (Elite Four / Champion transition, id 12), `0x081997C0`, `0x081A3680` (Pokédex size pages) |
+| `PlayerGenderToFrontTrainerPicId_Debug(gender, getClass)` | `0x082100B8` | -> `CM_HallOfFamePic`; only the Hall of Fame calls it |
+| `FacilityClassToPicIndex(class)` | `0x081AE4E0` | -> `CM_FacilityClassPic`; own picture only for the trainer card `0x0820E400`, unless `gReceivedRemoteLinkPlayers` `0x03002619` |
+| natives | 16 rows | Archie 13, Sidney 36, Phoebe 37, Roxanne 40, Brawly 41, Wattson 42, Flannery 43, Norman 44, Winona 45, Juan 47, Wallace 54, Wally 70, Brendan 71, May 72, Maxie 76, Steven 81 |
+
+Stays stock on purpose: new-game intro `0x081628F6` / `0x0816292E`, union-room card `0x0820E434`, link and recorded battles. Evidence: verify (5 checks, `front_checks.py`), `front_pic_negative_test.py` 14/14, live
+`run_front_pic_test.sh` 14/14 (real screens + every call site on the emulated CPU, no-hook controls).
+
 ## New game: Exp. Share for every game (2026-10-24): ✅ SHIPPED, LIVE
 
 User ruling 2026-10-21: the early party-wide Exp. Share also applies with Character Mode off.

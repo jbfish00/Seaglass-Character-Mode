@@ -259,7 +259,7 @@ EGG_TAIL_ADDR = 0x08FA0000
 PC_TAIL_ADDR = 0x08FA1000
 PC_TAIL_SPACING = 0x20
 
-EXPECT_CHECKS = 204  # +4: [24] battle back sprite (2026-12-25); +2: [24] every player state (2026-12-25); +2: [31] the Extras script, heal + PC branches (2026-11-11); +2: [18] off-roster intro record (QoL B9, 2026-11-08); +7: [31] EXP rate (2026-10-29); +1: [30] instant HP bar (2026-10-28); +1: [29] battle animations off on new games (2026-10-28); +4: [29] new-game Exp. Share (2026-10-24); +3: [28] free tutors + egg relearner (2026-10-17); +1: [26] off-roster refused (2026-10-09); +3: [27] early party-wide Exp. Share (2026-10-09); +6: [26] 100% roster catch (2026-10-09); +4: [25] reusable TMs (2026-10-09); +8: [24] the overworld sprite (2026-10-03); +3: [21] the roster header + hint (2026-10-02); +1: [11] the wild stub; +4: [23] the trampolines out of the sprite frame (2026-09-29)
+EXPECT_CHECKS = 209  # +5 front picture (2026-12-26); +4: [24] battle back sprite (2026-12-25); +2: [24] every player state (2026-12-25); +2: [31] the Extras script, heal + PC branches (2026-11-11); +2: [18] off-roster intro record (QoL B9, 2026-11-08); +7: [31] EXP rate (2026-10-29); +1: [30] instant HP bar (2026-10-28); +1: [29] battle animations off on new games (2026-10-28); +4: [29] new-game Exp. Share (2026-10-24); +3: [28] free tutors + egg relearner (2026-10-17); +1: [26] off-roster refused (2026-10-09); +3: [27] early party-wide Exp. Share (2026-10-09); +6: [26] 100% roster catch (2026-10-09); +4: [25] reusable TMs (2026-10-09); +8: [24] the overworld sprite (2026-10-03); +3: [21] the roster header + hint (2026-10-02); +1: [11] the wild stub; +4: [23] the trampolines out of the sprite frame (2026-09-29)
 # 147: +7: [22] the PC second guard (2026-09-29)
 # was 140  # +7: [21] the roster display's entry scripts + code (2026-09-27)
                      # +8: [20] the relocated dynmultichoice callback table (2026-09-27)
@@ -378,8 +378,9 @@ def main():
     for _i in range(len(_spr_offs) // 8):
         _gof, _pof = struct.unpack_from("<II", _spr_offs, _i * 8)
         _spr_ptrs += (struct.pack("<II", 0, 0) if _gof == 0xFFFFFFFF else
-                      struct.pack("<II", CM_SPRITE_BLOBS_ADDR + _gof,
-                                        CM_SPRITE_BLOBS_ADDR + _pof))
+                      # from 0x08000000 up: a picture the game draws itself, referenced where it is (2026-12-26)
+                      struct.pack("<II", *(_v if _v >= 0x08000000 else CM_SPRITE_BLOBS_ADDR + _v for _v in (_gof, _pof))))
+
     # renderer blob length: scan from its base to the next 0xFF run
     _m = CM_MUGSHOT_ADDR & 0x01FFFFFF
     _mend = _m
@@ -1582,6 +1583,9 @@ def main():
     for _lab, _okk, _det in ow_states.check(orig, patched, owp, _chars, _sheets, _tab, ow_states.NATIVES):
         ok(_okk, f"{_lab} {_det}")
     for _lab, _okk, _det in back_checks.check(orig, patched, _chars):
+        ok(_okk, f"{_lab} {_det}")
+    import front_checks   # front picture (2026-12-26): trainer card, Hall of Fame, transition, picker
+    for _lab, _okk, _det in front_checks.check(orig, patched, _chars):
         ok(_okk, f"{_lab} {_det}")
     _it = _R(owp.INFO_TABLE)
     ok(bytes(patched[_it:_it + 298 * 4]) == bytes(orig[_it:_it + 298 * 4]),

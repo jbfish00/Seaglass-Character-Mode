@@ -298,3 +298,28 @@ project owner's decision and listed for the permission requests. A character thi
 - **art-56 (https://www.deviantart.com/art-56/art/267529646, no terms stated)**: Volkner.
 - **Boonzeet (https://www.deviantart.com/boonzeet/art/864246197, posted as PUBLIC)**: Oak.
 <!-- /player art 2026-12-25 -->
+
+<!-- front pictures 2026-12-26 -->
+## Front pictures in Game Boy Color style (2026-12-26)
+
+`sprites/front/` holds one 64x64 picture per character, shown when you pick, on the trainer card, in the Hall of Fame and before the
+Elite Four. Seaglass draws its trainers like Game Boy Color sprites, so these are GBC-style pictures too: most come from this project's Prism
+Character Mode set, the rest were reduced from larger portraits to a handful of flat colours with black line work. 98 are ours to
+credit, 16 are Seaglass's own. `sprites/front/manifest.json` names the source of each. Used under the project owner's ruling (use, credit, ask
+afterwards).
+
+- **the R.O.W.E. Character Mode front pictures (https://github.com/jbfish00/ROWE-Character-Mode: Game Freak's own art and fan art by pokeemerald-rogue / Pokabbie, Pokesho, Emerald Enhanced, Wolfang62 and others, named in its CREDITS_CHARACTER_MODE.md)**: Gary, Ritchie, Lucas, Dawn, Bertha, Flint, Lucian, Roark, Gardenia, Crasher Wake, Fantina, Byron, Candice, Volkner, Cyrus, Mars, Saturn, Paul, Hilbert, N, Calem, Serena, Shauna, Elio, Selene, Hau, Gladion, Lusamine, Hop, Bede, Marnie, Penny, Brandon, Greta, Lucy, Noland, Spenser, Dahlia.
+- **Rangi42 and the Polished Crystal contributors (https://github.com/Rangi42/polishedcrystal, `gfx/trainers/`)**: Red, Leaf, Blue, Lorelei, Bruno, Agatha, Koga, Brock, Misty, Lt. Surge, Erika, Sabrina, Blaine, Giovanni, Will, Karen, Janine, Falkner, Bugsy, Whitney, Morty, Chuck, Jasmine, Pryce, Clair, Archer, Ariana, Cynthia, Maylene, Valerie, Kukui, Oak, Elm, Anabel.
+- **the game's own trainer picture, used as it is**: Brendan, May, Steven, Wallace, Sidney, Phoebe, Roxanne, Brawly, Wattson, Flannery, Norman, Winona, Juan, Wally, Maxie, Archie.
+- **the artist credited in this file for the character's earlier 64x64 portrait**: Jessie, Aaron, Barry, Ramos, Molayne, Lana (anime), Milo, Rika, Darach.
+- **Game Freak / the project's contributors (https://github.com/Rangi42/polishedcrystal)**: Lance, Lyra, Silver.
+- **Game Freak, from https://play.pokemonshowdown.com/sprites/trainers/ (no fan artist named there)**: Ash, Tate, Liza.
+- **made by us (Character Mode project)**: Zoey, Goh, Chloe.
+- **Game Freak / the project's contributors (https://github.com/pret/pokecrystal)**: Ethan, Kris.
+- **Game Freak / the project's contributors (https://github.com/PiaCarrot/pokeorange)**: James.
+- **Gnomowladny (https://play.pokemonshowdown.com/sprites/trainers/guzma.png)**: Guzma.
+- **Game Freak (https://github.com/pret/pokeemerald)**: Birch.
+- **kyledove (https://play.pokemonshowdown.com/sprites/trainers/; the site asks for credit and no edits without permission, to be asked)**: Sycamore.
+- **Character Mode project**: Tobias.
+- **Game Freak (https://github.com/pret/pokeemerald/blob/master/graphics/trainers/front_pics/)**: Tucker.
+<!-- /front pictures 2026-12-26 -->

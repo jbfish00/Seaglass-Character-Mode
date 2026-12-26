@@ -1,4 +1,4 @@
-"""The player's battle back sprite follows the character (2026-12-25). The same file in Seaglass and Lazarus.
+"""The player's battle back sprite (2026-12-25) and front picture (2026-12-26) follow the character. The same file in Seaglass and Lazarus.
 
 Both games keep two parallel tables of 24-byte rows, one row per trainer back picture:
     gTrainerBacksprites   {u8 size, u8 frames, u16 0; {u32 gfx, u16 bytes, u16 tag}; {u32 LZ palette, u16 tag, u16 0}; u32 anims}
@@ -6,7 +6,11 @@ Both games keep two parallel tables of 24-byte rows, one row per trainer back pi
 Both are copied to free space with one more row per character that has art (5 frames: idle, wind-up, arm back, release,
 follow-through, played by the game's own five-frame throw), every literal that names a table is repointed, and
 src/back_pic.c answers "which back picture is the player's" with the character's row. Link battles keep the stock picture.
-Art: sprites/back/ (<stem>.4bpp = 5 x 64x64, <stem>.gbapal, manifest.json; {"native": id} = the game draws that person itself)."""
+Front pictures (trainer card, Hall of Fame, the Elite Four / Champion transition, Battle Dome cards, the Pokedex size screen, Lazarus's
+Continue screen): gTrainerSprites, 32-byte rows {u32 y offset; {u32 LZ gfx, u16 0x800, u16 tag}; {u32 LZ palette, u16 tag, u16 0}; u32 anims;
+u16 mugshot x, y; u32 mugshot rotation}, gets the same longer copy. Only the call sites in `front_calls` (the player's own picture) follow the
+character; the engine's other users of the same functions (link partners, the new-game intro, the outfit menu) keep their picture.
+Art: sprites/front/ (<stem>.4bpp = 64x64). sprites/back/ (<stem>.4bpp = 5 x 64x64, <stem>.gbapal, manifest.json; {"native": id} = the game draws that person itself)."""
 import json
 import re
 import struct
@@ -14,11 +18,17 @@ import subprocess
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
+HERE = Path(__file__).resolve().parent
 ART = ROOT / "sprites" / "back"
+FRONT = ROOT / "sprites" / "front"
+FROW = 32
 ROM = 0x08000000
 ROW = 24
 FRAME, FRAMES = 0x800, 5
-CODE_MAX = 0x400
+CODE_MAX = 0x600
+# Lazarus, Mugshots_CreateTrainerPics: `CreateTrainerSprite(gOutfits[outfit].trainerPics[gender][0], ...)` is computed in place (32 bytes,
+# leaving r0 = picture, r1 = 272). Rewritten to call CM_MugshotPic: ldr r3,=f; mov r2,pc; adds r2,#11; mov lr,r2; bx r3; nop; .word f; movs/lsls r1; nops
+MUGSHOT = (0x080B4CD0, bytes.fromhex("1868837d1b07190f5b0e5b185b005b188821007a1b183c4a05339b004900d05c"), "CM_MugshotPic")
 NOT_POINTERS = (0x08E78B7C,)      # Lazarus: four bytes inside a compressed picture that look like row 21's address
 CFG = {
     "Lazarus-Character-Mode": dict(
@@ -27,7 +37,14 @@ CFG = {
                     0x08063AA8, 0x08063D10, 0x0806753C, 0x0807940C, 0x0818DBC8, 0x081C2D6C, 0x081FF7E8, 0x0822BE4C),
         backs4_refs=(), template_refs=(0x081C2D68,),
         # GetPlayerTrainerPicIdByOutfitGenderType(outfit, gender, type): type 1 = back
-        entry=(0x0818E7F8, bytes.fromhex("431e10b50e2b0bd8"), "CM_GetPlayerTrainerPicId"), pointers=()),
+        entry=(0x0818E7F8, bytes.fromhex("431e10b50e2b0bd8"), "CM_GetPlayerTrainerPicId"), pointers=(),
+        fronts=0x084818B4, nf=134, blobs=0x09680000,
+        front_refs={0: (0x08061AA8, 0x08067444, 0x08067558, 0x080793AC, 0x0807942C, 0x080B4DCC, 0x0812DA28, 0x0812DA64, 0x081EE628,
+                        0x0822BEE4, 0x0822BF24, 0x0822C388, 0x0822C460, 0x0822C60C), 4: (0x0822BE50,), 12: (0x0822BEE0,)},
+        # PlayerGenderToFrontTrainerPicId(gender), here only used by the two Pokedex size screens for the player
+        front_entries=((0x081C8044, bytes.fromhex("0006431e98414730"), "CM_FrontPicByGender"),),
+        # return addresses: Hall of Fame, two Battle Dome cards, Continue screen (boy, girl); size screens; own trainer card
+        front_calls=(0x08155820, 0x0806DEE8, 0x0806EC70, 0x0823A42A, 0x0823A4D8, 0x081B1008, 0x081BC35C), card_call=0x0822A9F8, remote=0x0300261D),
     "Seaglass-Character-Mode": dict(
         backs=0x083CD8E8, n=8, templates=0x0893DF38, anims5=0x083CD7CC, region=(0x09800000, 0x09C00000), define="GAME_SEAGLASS",
         backs_refs=(0x0805BA80, 0x0805BAF0, 0x0805FEC8, 0x080607E4, 0x08061040, 0x0806136C, 0x08062718, 0x08062980, 0x08062CC8,
@@ -36,7 +53,16 @@ CFG = {
         # PlayerGetTrainerBackPicId(); the throw and the Safari Zone's draw read the gender themselves and are only reached
         # through the controller command tables, so those two entries are repointed
         entry=(0x0805FDA8, bytes.fromhex("104b1b6800b59b07"), "CM_PlayerBackPicId"),
-        pointers=((0x084BA064, 0x080607B9, "CM_IntroTrainerBallThrow"), (0x084BAA80, 0x08062C95, "CM_SafariDrawTrainerPic"))),
+        pointers=((0x084BA064, 0x080607B9, "CM_IntroTrainerBallThrow"), (0x084BAA80, 0x08062C95, "CM_SafariDrawTrainerPic")),
+        fronts=0x083CCBC0, nf=93, blobs=0x08F20800,
+        front_refs={0: (0x08061380, 0x08066D68, 0x08066E7C, 0x08078CE4, 0x08078D48, 0x080B3F48, 0x08125134, 0x08125170, 0x081D425C,
+                        0x0820F8EC, 0x0820F92C, 0x0820FDBC, 0x0820FED4, 0x08210074), 4: (0x0820F858, 0x0820FAF0), 12: (0x0820F8E8,)},
+        # PlayerGenderToFrontTrainerPicId, PlayerGenderToFrontTrainerPicId_Debug (Hall of Fame only), FacilityClassToPicIndex (card, intro)
+        front_entries=((0x081AE4F0, bytes.fromhex("0006431e98414730"), "CM_FrontPicByGender"),
+                       (0x082100B8, bytes.fromhex("00060906090e000e"), "CM_HallOfFamePic"),
+                       (0x081AE4E0, bytes.fromhex("024b0004000c185c"), "CM_FacilityClassPic")),
+        # return addresses: two Battle Dome cards (three places), the mugshot transition, two size screens; own trainer card
+        front_calls=(0x0806DC60, 0x0806EC62, 0x0806EC6A, 0x080B3E64, 0x081997C0, 0x081A3680), card_call=0x0820E400, remote=0x03002619),
 }
 
 
@@ -55,6 +81,41 @@ def lz_raw(b):
     out = bytearray(struct.pack("<I", len(b) << 8 | 0x10))
     for i in range(0, len(b), 8):
         out += b"\x00" + b[i:i + 8]
+    return bytes(out + b"\x00" * (-len(out) % 4))
+
+
+def lz_pack(b):
+    """GBA LZ77, greedy, distance >= 2 (safe for the VRAM routine)"""
+    out, i, seen = bytearray(struct.pack("<I", len(b) << 8 | 0x10)), 0, {}
+    while i < len(b):
+        at, flags = len(out), 0
+        out.append(0)
+        for k in range(8):
+            if i >= len(b):
+                break
+            best = (0, 0)
+            for j in reversed(seen.get(b[i:i + 3], ())):
+                if i - j > 4096:
+                    break
+                n = 3
+                while n < 18 and i + n < len(b) and b[j + n] == b[i + n]:
+                    n += 1
+                if i - j >= 2 and n > best[0]:
+                    best = (n, i - j)
+                    if n == 18:
+                        break
+            n = best[0] if best[0] >= 3 else 1
+            if n > 1:
+                flags |= 0x80 >> k
+                w = (n - 3) << 12 | best[1] - 1
+                out += bytes((w >> 8, w & 255))
+            else:
+                out.append(b[i])
+            for q in range(i, i + n):
+                if len(b) - q >= 3:
+                    seen.setdefault(b[q:q + 3], []).append(q)
+            i += n
+        out[at] = flags
     return bytes(out + b"\x00" * (-len(out) % 4))
 
 
@@ -87,6 +148,38 @@ def check_engine(rom):
     assert rom[a - ROM:a - ROM + 8] == old and a % 4 == 0
     for a, old, _ in c["pointers"]:
         assert u32(a) == old, hex(a)
+    for o in range(0, FROW * c["nf"], 4):
+        assert refs(rom, c["fronts"] + o) == c["front_refs"].get(o, ()), hex(o)
+    for k in range(c["nf"]):
+        y, gfx, n, tag, pal, ptag, zero = struct.unpack_from("<IIHHIHH", rom, c["fronts"] - ROM + FROW * k)
+        assert (n, tag, ptag, zero) == (0x800, k, k, 0) and u32(gfx) == 0x800 << 8 | 0x10 and u32(pal) == 32 << 8 | 0x10, k
+    for a, old, _ in c["front_entries"]:
+        assert rom[a - ROM:a - ROM + 8] == old and a % 4 == 0, hex(a)
+    for a in (*c["front_calls"], c["card_call"]):        # each is the return address of a BL to one of the hooked functions
+        h, l = struct.unpack_from("<HH", rom, a - 4 - ROM)
+        assert h >> 11 == 0x1E and l >> 11 == 0x1F, hex(a)
+        o = (h & 0x7FF) << 12 | (l & 0x7FF) << 1
+        assert a + o - ((o & 0x400000) << 1) in (c["entry"][0], *(e[0] for e in c["front_entries"])), hex(a)
+    if "GAME_LAZARUS" == c["define"]:
+        assert rom[MUGSHOT[0] - ROM:MUGSHOT[0] - ROM + 32] == MUGSHOT[1]
+
+
+def front_rows(rom, chars):
+    """[(gfx, palette) or a native row number or None] for every character: the picker's own portrait table (cm_sprite_offsets.bin)"""
+    c, man = cfg(), json.loads((FRONT / "manifest.json").read_text())
+    offs, out = (HERE / "cm_sprite_offsets.bin").read_bytes(), []
+    for i, ch in enumerate(chars):
+        e = None if ch.get("hidden") else man.get(ch["character"])
+        g, p = struct.unpack_from("<II", offs, 8 * i)
+        if e is None:
+            out.append(None)
+        elif "native" in e:
+            assert (g, p) == struct.unpack_from("<I4xI", rom, c["fronts"] - ROM + FROW * e["native"] + 4)[:2], ch["character"]
+            out.append(e["native"])
+        else:
+            assert g < ROM and p < ROM, ch["character"]
+            out.append((c["blobs"] + g, c["blobs"] + p))
+    return out
 
 
 def plan(rom, chars, build):
@@ -138,9 +231,25 @@ def plan(rom, chars, build):
     for r in c["template_refs"]:
         patches.append((r, struct.pack("<I", c["templates"]), struct.pack("<I", a_tmpl)))
 
+    fronts, fids, frow = bytearray(rom[c["fronts"] - ROM:c["fronts"] - ROM + FROW * c["nf"]]), [], c["nf"]
+    for f in front_rows(rom, chars):
+        if not isinstance(f, tuple):
+            fids.append(0xFFFF if f is None else f)
+            continue
+        fronts += struct.pack("<IIHHIHH", 0, f[0], 0x800, frow, f[1], frow, 0) + fronts[20:FROW]
+        fids.append(frow)
+        frow += 1
+    assert frow <= 256                              # CreateTrainerSprite takes a u8
+    a_fronts, a_fids = put(fronts, "gTrainerSprites"), put(struct.pack("<%dH" % len(fids), *fids), "front picture ids")
+    a_calls = put(struct.pack("<%dI" % (len(c["front_calls"]) + 1), *c["front_calls"], 0), "the player's own front pictures: return addresses")
+    for o, rr in c["front_refs"].items():
+        for r in rr:
+            patches.append((r, struct.pack("<I", c["fronts"] + o), struct.pack("<I", a_fronts + o)))
+
     obj, elf, bn = (build / ("back_pic." + x) for x in ("o", "elf", "bin"))
     subprocess.run(["arm-none-eabi-gcc", "-c", "-mthumb", "-mcpu=arm7tdmi", "-O2", "-ffreestanding", "-fno-builtin", "-Wall", "-Wextra",
                     "-D" + c["define"], f"-DBACK_IDS={a_ids:#x}", f"-DBACKS={a_backs:#x}", f"-DNUM_CHARACTERS={len(chars)}",
+                    f"-DFRONT_IDS={a_fids:#x}", f"-DOWN_CALLS={a_calls:#x}", f"-DCARD_CALL={c['card_call']:#x}", f"-DLINK_PLAYERS_RECEIVED={c['remote']:#x}",
                     "-o", str(obj), str(ROOT / "src" / "back_pic.c")], check=True)
     subprocess.run(["arm-none-eabi-ld", "-Ttext", f"{lo:#x}", "--entry", c["entry"][2], "-o", str(elf), str(obj)], check=True)
     subprocess.run(["arm-none-eabi-objcopy", "-O", "binary", str(elf), str(bn)], check=True)
@@ -151,9 +260,14 @@ def plan(rom, chars, build):
     writes.append((lo, code, "back_pic.c"))
     a, old, name = c["entry"]
     patches.append((a, old, struct.pack("<HHI", 0x4B00, 0x4718, sym(name))))        # ldr r3,[pc,#0]; bx r3
+    for a, old, name in c["front_entries"]:
+        patches.append((a, old, struct.pack("<HHI", 0x4B00, 0x4718, sym(name))))
+    if c["define"] == "GAME_LAZARUS":
+        a, old, name = MUGSHOT
+        patches.append((a, old, struct.pack("<6HI8H", 0x4B02, 0x467A, 0x320B, 0x4696, 0x4718, 0x46C0, sym(name), 0x2188, 0x0049, *[0x46C0] * 6)))
     for a, old, name in c["pointers"]:
         patches.append((a, struct.pack("<I", old), struct.pack("<I", sym(name))))
-    info = dict(backs=a_backs, templates=a_tmpl, ids=a_ids, rows=row, drawn=row - c["n"], end=at, code=len(code),
+    info = dict(fronts=a_fronts, front_ids=a_fids, front_calls=a_calls, front_drawn=frow - c["nf"], backs=a_backs, templates=a_tmpl, ids=a_ids, rows=row, drawn=row - c["n"], end=at, code=len(code),
                 native=sum(1 for i in ids if i < c["n"]))
     return writes, patches, info
 
@@ -168,4 +282,5 @@ def install(data, rom, chars, build):
         assert bytes(data[a - ROM:a - ROM + len(old)]) == old, hex(a)
         data[a - ROM:a - ROM + len(new)] = new
     return (f"{info['drawn']} drawn + {info['native']} native, tables @ {info['backs']:#x} / {info['templates']:#x} ({info['rows']} rows), "
+            f"{info['front_drawn']} front pictures, table @ {info['fronts']:#x}, "
             f"{info['code']} B code, data to {info['end']:#x}, {len(patches)} literals / pointers patched")

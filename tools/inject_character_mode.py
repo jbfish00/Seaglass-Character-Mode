@@ -1524,8 +1524,8 @@ def main():
             if _g == 0xFFFFFFFF:
                 _ptrs += struct.pack("<II", 0, 0)
             else:
-                _ptrs += struct.pack("<II", CM_SPRITE_BLOBS_ADDR + _g,
-                                            CM_SPRITE_BLOBS_ADDR + _p)
+                # an "offset" from 0x08000000 up is a picture the game draws itself (2026-12-26)
+                _ptrs += struct.pack("<II", *(v if v >= 0x08000000 else CM_SPRITE_BLOBS_ADDR + v for v in (_g, _p)))
                 _wired += 1
         splice(CM_SPRITE_BLOBS_ADDR, _blobs, "character sprite blobs")
         splice(CM_SPRITE_PTRS_ADDR, bytes(_ptrs), "character sprite pointers")
@@ -1727,6 +1727,7 @@ def main():
 
     # --- battle back sprite (2026-12-25): tables, art, hooks ---
     import trainer_pics
+    assert trainer_pics.cfg()["blobs"] == CM_SPRITE_BLOBS_ADDR
     print("battle back sprite:", trainer_pics.install(data, owp.grow(ROM_IN.read_bytes()), chars, BUILD))
 
     # --- reusable TMs (user, 2026-10-09: every hack, CM on or off) ---
