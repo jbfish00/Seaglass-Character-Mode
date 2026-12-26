@@ -7,7 +7,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-SEA = "Seaglass-Character-Mode" in str(ROOT)
+SEA = (ROOT / "tools/character_mode/seaglass_ow_player.py").is_file()     # not the folder name: a clone may be called anything
 BASE, TABLE = (("seaglass v3.0.gba", 0x083CD8E8) if SEA else ("lazarus-v2.gba", 0x08482E7C))
 name, out = sys.argv[1:3]
 chars = json.loads((ROOT / "tools/character_mode/characters_manifest.json").read_text())["characters"]

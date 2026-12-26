@@ -6,7 +6,7 @@ import subprocess
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-SEA = "Seaglass-Character-Mode" in str(ROOT)
+SEA = (ROOT / "tools/character_mode/seaglass_ow_player.py").is_file()     # not the folder name: a clone may be called anything
 ROM, ROW = 0x08000000, 24
 BACKS, TMPL, N, ANIMS5 = (0x083CD8E8, 0x0893DF38, 8, 0x083CD7CC) if SEA else (0x08482E7C, 0x08CCB168, 36, 0x084829E0)
 NATIVES = {"Brendan": 0, "May": 1} if SEA else {"Ethan": 28, "Lyra": 29, "Calem": 8, "Serena": 9, "Elio": 30, "Selene": 31}

@@ -8,7 +8,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-SEA = "Seaglass-Character-Mode" in str(ROOT)
+SEA = (ROOT / "tools/character_mode/seaglass_ow_player.py").is_file()     # not the folder name: a clone may be called anything
 BASE, TABLE, N = ("seaglass v3.0.gba", 0x083CCBC0, 93) if SEA else ("lazarus-v2.gba", 0x084818B4, 134)
 rom = (ROOT / "rom" / BASE).read_bytes()
 

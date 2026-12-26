@@ -67,9 +67,8 @@ CFG = {
 
 
 def cfg():
-    name = next((n for n in CFG if n in str(ROOT)), None)
-    assert name, ROOT
-    return CFG[name]
+    # by a file only that repo has, not by the folder name: a clone may be called anything
+    return CFG[next(n for n in CFG if (HERE / (n.split("-")[0].lower() + "_ow_player.py")).is_file())]
 
 
 def manifest():

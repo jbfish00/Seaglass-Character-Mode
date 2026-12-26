@@ -105,7 +105,7 @@ def main():
     # itself is referenced where it is: its two "offsets" are then absolute ROM addresses (>= 0x08000000).
     from trainer_pics import FRONT, FROW, ROM, cfg, lz_pack
     gbc = json.loads((FRONT / "manifest.json").read_text())
-    rom = next((ROOT / "rom").glob("lazarus-v2.gba" if "Lazarus" in str(ROOT) else "seaglass v3.0.gba")).read_bytes()
+    rom = next((ROOT / "rom").glob("lazarus-v2.gba" if cfg()["define"] == "GAME_LAZARUS" else "seaglass v3.0.gba")).read_bytes()
 
     blobs = bytearray()
     offsets = bytearray()
