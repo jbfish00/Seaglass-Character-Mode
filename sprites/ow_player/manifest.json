@@ -7,9 +7,38 @@
    "stem": "aaron",
    "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_AARON",
-   "rowe_pic": "graphics/object_events/pics/people/cm_aaron.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_aaron.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_aaron.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Acerola": {
    "stem": "acerola",
@@ -23,9 +52,38 @@
    "stem": "agatha",
    "width": 16,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_AGATHA",
-   "rowe_pic": "graphics/object_events/pics/people/cm_agatha.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_agatha.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_agatha.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Alain": {
    "stem": "gen_alain",
@@ -45,33 +103,149 @@
    "stem": "anabel",
    "width": 16,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_ANABEL",
-   "rowe_pic": "graphics/object_events/pics/people/cm_donor_anabel.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_donor_anabel.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "Seaglass object event 70",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Archer": {
    "stem": "archer",
-   "width": 16,
+   "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_ARCHER",
-   "rowe_pic": "graphics/object_events/pics/people/cm_archer.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_archer.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_archer.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Archie": {
    "stem": "archie",
    "width": 16,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_ARCHIE",
-   "rowe_pic": "graphics/object_events/pics/people/cm_archie.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_archie.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "Seaglass object event 195",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Ariana": {
    "stem": "ariana",
    "width": 16,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_ARIANA",
-   "rowe_pic": "graphics/object_events/pics/people/cm_ariana.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_ariana.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_ariana.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Arven": {
    "stem": "arven",
@@ -85,17 +259,75 @@
    "stem": "ash",
    "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_ASH",
-   "rowe_pic": "graphics/object_events/pics/people/cm_ash.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_ash.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_ash.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Barry": {
    "stem": "barry",
    "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_BARRY",
-   "rowe_pic": "graphics/object_events/pics/people/cm_barry.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_barry.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_barry.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Bea": {
    "stem": "bea",
@@ -107,51 +339,225 @@
   },
   "Bede": {
    "stem": "bede",
-   "width": 16,
+   "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_BEDE",
-   "rowe_pic": "graphics/object_events/pics/people/cm_donor_bede.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_donor_bede.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_donor_bede.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Bertha": {
    "stem": "bertha",
    "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_BERTHA",
-   "rowe_pic": "graphics/object_events/pics/people/cm_bertha.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_bertha.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_bertha.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Birch": {
    "stem": "birch",
    "width": 16,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_BIRCH",
-   "rowe_pic": "graphics/object_events/pics/people/cm_donor_birch.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_donor_birch.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "Seaglass object event 240",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Blaine": {
    "stem": "blaine",
-   "width": 16,
+   "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_BLAINE",
-   "rowe_pic": "graphics/object_events/pics/people/cm_blaine.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_blaine.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_blaine.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Blue": {
    "stem": "blue",
-   "width": 16,
+   "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_BLUE",
-   "rowe_pic": "graphics/object_events/pics/people/cm_blue.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_blue.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_blue.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Brandon": {
    "stem": "brandon",
    "width": 16,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_BRANDON",
-   "rowe_pic": "graphics/object_events/pics/people/cm_donor_brandon.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_donor_brandon.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "Seaglass object event 234",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Brassius": {
    "stem": "brassius",
@@ -165,31 +571,119 @@
    "stem": "brawly",
    "width": 16,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_BRAWLY",
-   "rowe_pic": "graphics/object_events/pics/people/cm_brawly.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_brawly.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "Seaglass object event 126",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Brendan": {
    "stem": "gen_brendan",
    "width": 16,
    "height": 32,
-   "origin": "generated"
+   "origin": "gbc_style 2026-12-25",
+   "source": "Seaglass object event 100"
   },
   "Brock": {
    "stem": "brock",
-   "width": 16,
+   "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_BROCK",
-   "rowe_pic": "graphics/object_events/pics/people/cm_brock.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_brock.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_brock.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Bruno": {
    "stem": "bruno",
    "width": 16,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_BRUNO",
-   "rowe_pic": "graphics/object_events/pics/people/cm_bruno.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_bruno.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_bruno.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Brycen": {
    "stem": "brycen",
@@ -201,11 +695,40 @@
   },
   "Bugsy": {
    "stem": "bugsy",
-   "width": 16,
+   "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_BUGSY",
-   "rowe_pic": "graphics/object_events/pics/people/cm_bugsy.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_bugsy.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_bugsy.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Burgh": {
    "stem": "burgh",
@@ -219,9 +742,38 @@
    "stem": "byron",
    "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_BYRON",
-   "rowe_pic": "graphics/object_events/pics/people/cm_byron.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_byron.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_byron.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Caitlin": {
    "stem": "caitlin",
@@ -233,19 +785,77 @@
   },
   "Calem": {
    "stem": "calem",
-   "width": 16,
+   "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_CALEM",
-   "rowe_pic": "graphics/object_events/pics/people/cm_donor_calem.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_donor_calem.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_donor_calem.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Candice": {
    "stem": "candice",
    "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_CANDICE",
-   "rowe_pic": "graphics/object_events/pics/people/cm_candice.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_candice.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_candice.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Cerise": {
    "stem": "gen_cerise",
@@ -273,16 +883,75 @@
    "stem": "gen_chloe",
    "width": 32,
    "height": 32,
-   "origin": "generated",
-   "art": "sprite round 2026-12-22: Zender1752"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from sprite round 2026-12-22: Zender1752",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Chuck": {
    "stem": "chuck",
-   "width": 16,
+   "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_CHUCK",
-   "rowe_pic": "graphics/object_events/pics/people/cm_chuck.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_chuck.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_chuck.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Cilan": {
    "stem": "cilan",
@@ -294,11 +963,40 @@
   },
   "Clair": {
    "stem": "clair",
-   "width": 16,
+   "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_CLAIR",
-   "rowe_pic": "graphics/object_events/pics/people/cm_clair.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_clair.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_clair.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Clay": {
    "stem": "clay",
@@ -326,9 +1024,38 @@
    "stem": "crasher_wake",
    "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_CRASHER_WAKE",
-   "rowe_pic": "graphics/object_events/pics/people/cm_crasher_wake.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_crasher_wake.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_crasher_wake.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Cress": {
    "stem": "cress",
@@ -342,39 +1069,186 @@
    "stem": "cynthia",
    "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_CYNTHIA",
-   "rowe_pic": "graphics/object_events/pics/people/cm_cynthia.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_cynthia.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_cynthia.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Cyrus": {
    "stem": "cyrus",
    "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_CYRUS",
-   "rowe_pic": "graphics/object_events/pics/people/cm_cyrus.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_cyrus.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_cyrus.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Dahlia": {
    "stem": "gen_dahlia",
    "width": 32,
    "height": 32,
-   "origin": "generated",
-   "art": "sprite round 2026-12-22: Game Freak"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from sprite round 2026-12-22: Game Freak",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Darach": {
    "stem": "gen_darach",
    "width": 32,
    "height": 32,
-   "origin": "generated",
-   "art": "sprite round 2026-12-22: Game Freak"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from sprite round 2026-12-22: Game Freak",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Dawn": {
    "stem": "dawn",
    "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_DAWN",
-   "rowe_pic": "graphics/object_events/pics/people/cm_dawn.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_dawn.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_dawn.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Diantha": {
    "stem": "diantha",
@@ -410,91 +1284,410 @@
   },
   "Elio": {
    "stem": "elio",
-   "width": 16,
+   "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_ELIO",
-   "rowe_pic": "graphics/object_events/pics/people/cm_donor_elio.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_donor_elio.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_donor_elio.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Elm": {
    "stem": "elm",
    "width": 16,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_ELM",
-   "rowe_pic": "graphics/object_events/pics/people/cm_donor_elm.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_donor_elm.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_donor_elm.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Erika": {
    "stem": "erika",
    "width": 16,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_ERIKA",
-   "rowe_pic": "graphics/object_events/pics/people/cm_erika.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_erika.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_erika.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Ethan": {
    "stem": "ethan",
-   "width": 16,
+   "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_ETHAN",
-   "rowe_pic": "graphics/object_events/pics/people/cm_ethan.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_ethan.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_ethan.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Falkner": {
    "stem": "falkner",
-   "width": 16,
+   "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_FALKNER",
-   "rowe_pic": "graphics/object_events/pics/people/cm_falkner.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_falkner.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_falkner.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Fantina": {
    "stem": "fantina",
    "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_FANTINA",
-   "rowe_pic": "graphics/object_events/pics/people/cm_fantina.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_fantina.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_fantina.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Flannery": {
    "stem": "flannery",
    "width": 16,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_FLANNERY",
-   "rowe_pic": "graphics/object_events/pics/people/cm_flannery.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_flannery.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "Seaglass object event 128",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Flint": {
    "stem": "flint",
    "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_FLINT",
-   "rowe_pic": "graphics/object_events/pics/people/cm_flint.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_flint.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_flint.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Gardenia": {
    "stem": "gardenia",
    "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_GARDENIA",
-   "rowe_pic": "graphics/object_events/pics/people/cm_gardenia.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_gardenia.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_gardenia.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Gary": {
    "stem": "gary",
-   "width": 16,
+   "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_BLUE",
-   "rowe_pic": "graphics/object_events/pics/people/cm_blue.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_blue.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_blue.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Giovanni": {
    "stem": "giovanni",
-   "width": 16,
+   "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_GIOVANNI",
-   "rowe_pic": "graphics/object_events/pics/people/cm_giovanni.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_giovanni.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_giovanni.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Glacia": {
    "stem": "glacia",
@@ -506,26 +1699,114 @@
   },
   "Gladion": {
    "stem": "gladion",
-   "width": 16,
+   "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_GLADION",
-   "rowe_pic": "graphics/object_events/pics/people/cm_donor_gladion.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_donor_gladion.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_donor_gladion.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Goh": {
    "stem": "gen_goh",
    "width": 32,
    "height": 32,
-   "origin": "generated",
-   "art": "sprite round 2026-12-22: Zender1752"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from sprite round 2026-12-22: Zender1752",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Greta": {
    "stem": "greta",
    "width": 16,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_GRETA",
-   "rowe_pic": "graphics/object_events/pics/people/cm_donor_greta.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_donor_greta.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "Seaglass object event 72",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Grimsley": {
    "stem": "grimsley",
@@ -545,9 +1826,40 @@
   },
   "Guzma": {
    "stem": "gen_guzma",
-   "width": 16,
+   "width": 32,
    "height": 32,
-   "origin": "generated"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from None",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Hala": {
    "stem": "hala",
@@ -575,26 +1887,114 @@
   },
   "Hau": {
    "stem": "hau",
-   "width": 16,
+   "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_HAU",
-   "rowe_pic": "graphics/object_events/pics/people/cm_donor_hau.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_donor_hau.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_donor_hau.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Hilbert": {
    "stem": "gen_hilbert",
    "width": 32,
    "height": 32,
-   "origin": "generated",
-   "art": "sprite round 2026-12-22: Game Freak"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from sprite round 2026-12-22: Game Freak",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Hop": {
    "stem": "hop",
-   "width": 16,
+   "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_HOP",
-   "rowe_pic": "graphics/object_events/pics/people/cm_donor_hop.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_donor_hop.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_donor_hop.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Hugh": {
    "stem": "hugh",
@@ -622,43 +2022,188 @@
   },
   "James": {
    "stem": "james",
-   "width": 16,
+   "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_JAMES",
-   "rowe_pic": "graphics/object_events/pics/people/cm_donor_james.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_donor_james.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_donor_james.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Janine": {
    "stem": "janine",
-   "width": 16,
+   "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_JANINE",
-   "rowe_pic": "graphics/object_events/pics/people/cm_janine.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_janine.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_janine.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Jasmine": {
    "stem": "jasmine",
-   "width": 16,
+   "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_JASMINE",
-   "rowe_pic": "graphics/object_events/pics/people/cm_jasmine.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_jasmine.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_jasmine.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Jessie": {
    "stem": "jessie",
-   "width": 16,
+   "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_JESSIE",
-   "rowe_pic": "graphics/object_events/pics/people/cm_donor_jessie.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_donor_jessie.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_donor_jessie.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Juan": {
    "stem": "juan",
    "width": 16,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_JUAN",
-   "rowe_pic": "graphics/object_events/pics/people/cm_juan.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_juan.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "Seaglass object event 218",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Juniper": {
    "stem": "gen_juniper",
@@ -695,10 +2240,38 @@
    "stem": "karen",
    "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_KAREN",
-   "rowe_pic": "graphics/object_events/pics/people/cm_karen.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_karen.gbapal",
-   "art": "sprite round 2026-12-22: Game Freak"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from sprite round 2026-12-22: Game Freak",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Katy": {
    "stem": "katy",
@@ -727,9 +2300,38 @@
    "stem": "koga",
    "width": 16,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_KOGA",
-   "rowe_pic": "graphics/object_events/pics/people/cm_koga.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_koga.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_koga.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Korrina": {
    "stem": "korrina",
@@ -741,34 +2343,151 @@
   },
   "Kris": {
    "stem": "kris",
-   "width": 16,
+   "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_KRIS",
-   "rowe_pic": "graphics/object_events/pics/people/cm_kris.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_kris.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_kris.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Kukui": {
    "stem": "kukui",
-   "width": 16,
+   "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_KUKUI",
-   "rowe_pic": "graphics/object_events/pics/people/cm_donor_kukui.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_donor_kukui.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_donor_kukui.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Lana (anime)": {
    "stem": "gen_lana_anime",
    "width": 16,
    "height": 32,
-   "origin": "generated",
-   "art": "sprite round 2026-12-22: R.O.W.E. team"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from sprite round 2026-12-22: R.O.W.E. team",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Lance": {
    "stem": "lance",
-   "width": 16,
+   "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_LANCE",
-   "rowe_pic": "graphics/object_events/pics/people/cm_lance.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_lance.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_lance.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Larry": {
    "stem": "larry",
@@ -786,9 +2505,40 @@
   },
   "Leaf": {
    "stem": "gen_leaf",
-   "width": 16,
+   "width": 32,
    "height": 32,
-   "origin": "generated"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from None",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Lenora": {
    "stem": "lenora",
@@ -818,66 +2568,297 @@
    "stem": "liza",
    "width": 16,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_LIZA",
-   "rowe_pic": "graphics/object_events/pics/people/cm_liza.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_liza.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "Seaglass object event 131",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Lorelei": {
    "stem": "lorelei",
-   "width": 16,
+   "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_LORELEI",
-   "rowe_pic": "graphics/object_events/pics/people/cm_lorelei.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_lorelei.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_lorelei.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Lt. Surge": {
    "stem": "lt_surge",
-   "width": 16,
+   "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_LT_SURGE",
-   "rowe_pic": "graphics/object_events/pics/people/cm_lt_surge.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_lt_surge.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_lt_surge.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Lucas": {
    "stem": "lucas",
    "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_LUCAS",
-   "rowe_pic": "graphics/object_events/pics/people/cm_lucas.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_lucas.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_lucas.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Lucian": {
    "stem": "lucian",
    "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_LUCIAN",
-   "rowe_pic": "graphics/object_events/pics/people/cm_lucian.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_lucian.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_lucian.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Lucy": {
    "stem": "lucy",
    "width": 16,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_LUCY",
-   "rowe_pic": "graphics/object_events/pics/people/cm_donor_lucy.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_donor_lucy.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "Seaglass object event 75",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Lusamine": {
    "stem": "lusamine",
    "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_LUSAMINE",
-   "rowe_pic": "graphics/object_events/pics/people/cm_donor_lusamine.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_donor_lusamine.gbapal",
-   "art": "sprite round 2026-12-22: Zender1752"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from sprite round 2026-12-22: Zender1752",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Lyra": {
    "stem": "lyra",
-   "width": 16,
+   "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_LYRA",
-   "rowe_pic": "graphics/object_events/pics/people/cm_donor_lyra.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_donor_lyra.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_donor_lyra.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Lysandre": {
    "stem": "gen_lysandre",
@@ -910,19 +2891,77 @@
   },
   "Marnie": {
    "stem": "marnie",
-   "width": 16,
+   "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_MARNIE",
-   "rowe_pic": "graphics/object_events/pics/people/cm_donor_marnie.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_donor_marnie.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_donor_marnie.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Mars": {
    "stem": "mars",
    "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_MARS",
-   "rowe_pic": "graphics/object_events/pics/people/cm_mars.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_mars.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_mars.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Marshal": {
    "stem": "marshal",
@@ -936,63 +2975,267 @@
    "stem": "maxie",
    "width": 16,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_MAXIE",
-   "rowe_pic": "graphics/object_events/pics/people/cm_maxie.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_maxie.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "Seaglass object event 196",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "May": {
    "stem": "gen_may",
    "width": 16,
    "height": 32,
-   "origin": "generated"
+   "origin": "gbc_style 2026-12-25",
+   "source": "Seaglass object event 105"
   },
   "Maylene": {
    "stem": "maylene",
    "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_MAYLENE",
-   "rowe_pic": "graphics/object_events/pics/people/cm_maylene.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_maylene.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_maylene.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Milo": {
    "stem": "milo",
-   "width": 16,
+   "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_MILO",
-   "rowe_pic": "graphics/object_events/pics/people/cm_donor_milo.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_donor_milo.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_donor_milo.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Misty": {
    "stem": "misty",
-   "width": 16,
+   "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_MISTY",
-   "rowe_pic": "graphics/object_events/pics/people/cm_misty.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_misty.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_misty.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Molayne": {
    "stem": "molayne",
-   "width": 16,
+   "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_MOLAYNE",
-   "rowe_pic": "graphics/object_events/pics/people/cm_donor_molayne.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_donor_molayne.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_donor_molayne.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Morty": {
    "stem": "morty",
-   "width": 16,
+   "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_MORTY",
-   "rowe_pic": "graphics/object_events/pics/people/cm_morty.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_morty.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_morty.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "N": {
    "stem": "n",
    "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_N",
-   "rowe_pic": "graphics/object_events/pics/people/cm_n.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_n.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_n.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Nando": {
    "stem": "gen_nando",
@@ -1036,27 +3279,114 @@
   },
   "Noland": {
    "stem": "noland",
-   "width": 16,
+   "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_NOLAND",
-   "rowe_pic": "graphics/object_events/pics/people/cm_donor_noland.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_donor_noland.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "Seaglass object event 74",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Norman": {
    "stem": "norman",
    "width": 16,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_NORMAN",
-   "rowe_pic": "graphics/object_events/pics/people/cm_norman.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_norman.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "Seaglass object event 129",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Oak": {
    "stem": "oak",
-   "width": 16,
+   "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_OAK",
-   "rowe_pic": "graphics/object_events/pics/people/cm_donor_oak.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_donor_oak.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_donor_oak.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Olivia": {
    "stem": "olivia",
@@ -1076,25 +3406,114 @@
   },
   "Paul": {
    "stem": "gen_paul",
-   "width": 16,
+   "width": 32,
    "height": 32,
-   "origin": "generated"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from None",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Penny": {
    "stem": "penny",
    "width": 16,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_PENNY",
-   "rowe_pic": "graphics/object_events/pics/people/cm_donor_penny.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_donor_penny.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_donor_penny.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Phoebe": {
    "stem": "phoebe",
    "width": 16,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_PHOEBE",
-   "rowe_pic": "graphics/object_events/pics/people/cm_phoebe.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_phoebe.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "Seaglass object event 122",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Plumeria": {
    "stem": "gen_plumeria",
@@ -1113,11 +3532,40 @@
   },
   "Pryce": {
    "stem": "pryce",
-   "width": 16,
+   "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_PRYCE",
-   "rowe_pic": "graphics/object_events/pics/people/cm_pryce.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_pryce.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_pryce.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Raihan": {
    "stem": "raihan",
@@ -1129,39 +3577,188 @@
   },
   "Ramos": {
    "stem": "ramos",
-   "width": 16,
+   "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_RAMOS",
-   "rowe_pic": "graphics/object_events/pics/people/cm_donor_ramos.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_donor_ramos.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_donor_ramos.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Red": {
    "stem": "gen_red",
-   "width": 16,
+   "width": 32,
    "height": 32,
-   "origin": "generated"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from None",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Rika": {
    "stem": "rika",
-   "width": 16,
+   "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_RIKA",
-   "rowe_pic": "graphics/object_events/pics/people/cm_donor_rika.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_donor_rika.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_donor_rika.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Ritchie": {
    "stem": "gen_ritchie",
-   "width": 16,
+   "width": 32,
    "height": 32,
-   "origin": "generated"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from None",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Roark": {
    "stem": "roark",
    "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_ROARK",
-   "rowe_pic": "graphics/object_events/pics/people/cm_roark.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_roark.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_roark.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Rose": {
    "stem": "gen_rose",
@@ -1182,9 +3779,38 @@
    "stem": "roxanne",
    "width": 16,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_ROXANNE",
-   "rowe_pic": "graphics/object_events/pics/people/cm_roxanne.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_roxanne.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "Seaglass object event 125",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Roxie": {
    "stem": "roxie",
@@ -1204,11 +3830,40 @@
   },
   "Sabrina": {
    "stem": "sabrina",
-   "width": 16,
+   "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_SABRINA",
-   "rowe_pic": "graphics/object_events/pics/people/cm_sabrina.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_sabrina.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_sabrina.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Samson Oak": {
    "stem": "gen_samson_oak",
@@ -1221,9 +3876,38 @@
    "stem": "saturn",
    "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_SATURN",
-   "rowe_pic": "graphics/object_events/pics/people/cm_saturn.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_saturn.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_saturn.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Sawyer": {
    "stem": "gen_sawyer",
@@ -1233,27 +3917,114 @@
   },
   "Selene": {
    "stem": "selene",
-   "width": 16,
+   "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_SELENE",
-   "rowe_pic": "graphics/object_events/pics/people/cm_donor_selene.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_donor_selene.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_donor_selene.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Serena": {
    "stem": "serena",
-   "width": 16,
+   "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_SERENA",
-   "rowe_pic": "graphics/object_events/pics/people/cm_donor_serena.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_donor_serena.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_donor_serena.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Shauna": {
    "stem": "shauna",
-   "width": 16,
+   "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_SHAUNA",
-   "rowe_pic": "graphics/object_events/pics/people/cm_donor_shauna.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_donor_shauna.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_donor_shauna.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Shauntal": {
    "stem": "shauntal",
@@ -1267,9 +4038,38 @@
    "stem": "sidney",
    "width": 16,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_SIDNEY",
-   "rowe_pic": "graphics/object_events/pics/people/cm_sidney.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_sidney.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "Seaglass object event 121",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Siebold": {
    "stem": "siebold",
@@ -1282,11 +4082,40 @@
   },
   "Silver": {
    "stem": "silver",
-   "width": 16,
+   "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_SILVER",
-   "rowe_pic": "graphics/object_events/pics/people/cm_silver.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_silver.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_silver.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Skyla": {
    "stem": "skyla",
@@ -1308,46 +4137,223 @@
    "stem": "spenser",
    "width": 16,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_SPENSER",
-   "rowe_pic": "graphics/object_events/pics/people/cm_donor_spenser.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_donor_spenser.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "Seaglass object event 73",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Steven": {
    "stem": "steven",
    "width": 16,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_STEVEN",
-   "rowe_pic": "graphics/object_events/pics/people/cm_steven.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_steven.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "Seaglass object event 134",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Sycamore": {
    "stem": "gen_sycamore",
    "width": 32,
    "height": 32,
-   "origin": "generated",
-   "art": "sprite round 2026-12-22: Zender1752"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from sprite round 2026-12-22: Zender1752",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Tate": {
    "stem": "tate",
    "width": 16,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_TATE",
-   "rowe_pic": "graphics/object_events/pics/people/cm_tate.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_tate.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "Seaglass object event 132",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Tobias": {
    "stem": "gen_tobias",
-   "width": 16,
+   "width": 32,
    "height": 32,
-   "origin": "generated"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from None",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Tucker": {
    "stem": "tucker",
    "width": 16,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_TUCKER",
-   "rowe_pic": "graphics/object_events/pics/people/cm_donor_tucker.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_donor_tucker.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "Seaglass object event 71",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Tulip": {
    "stem": "tulip",
@@ -1359,19 +4365,77 @@
   },
   "Valerie": {
    "stem": "valerie",
-   "width": 16,
+   "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_VALERIE",
-   "rowe_pic": "graphics/object_events/pics/people/cm_donor_valerie.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_donor_valerie.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_donor_valerie.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Volkner": {
    "stem": "volkner",
    "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_VOLKNER",
-   "rowe_pic": "graphics/object_events/pics/people/cm_volkner.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_volkner.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_volkner.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Volo": {
    "stem": "gen_volo",
@@ -1382,35 +4446,151 @@
   },
   "Wallace": {
    "stem": "wallace",
-   "width": 16,
+   "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_WALLACE",
-   "rowe_pic": "graphics/object_events/pics/people/cm_wallace.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_wallace.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "Seaglass object event 133",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Wally": {
    "stem": "wally",
    "width": 16,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_WALLY",
-   "rowe_pic": "graphics/object_events/pics/people/cm_wally.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_wally.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "Seaglass object event 135",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Wattson": {
    "stem": "wattson",
    "width": 16,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_WATTSON",
-   "rowe_pic": "graphics/object_events/pics/people/cm_wattson.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_wattson.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "Seaglass object event 127",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Whitney": {
    "stem": "whitney",
-   "width": 16,
+   "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_WHITNEY",
-   "rowe_pic": "graphics/object_events/pics/people/cm_whitney.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_whitney.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from graphics/object_events/pics/people/cm_whitney.4bpp",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Wikstrom": {
    "stem": "wikstrom",
@@ -1425,24 +4605,112 @@
    "stem": "will",
    "width": 32,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_WILL",
-   "rowe_pic": "graphics/object_events/pics/people/cm_will.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_will.gbapal",
-   "art": "sprite round 2026-12-22: Game Freak"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from sprite round 2026-12-22: Game Freak",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Winona": {
    "stem": "winona",
    "width": 16,
    "height": 32,
-   "rowe_gfx_id": "OBJ_EVENT_GFX_CM_WINONA",
-   "rowe_pic": "graphics/object_events/pics/people/cm_winona.4bpp",
-   "rowe_palette": "graphics/object_events/pics/people/cm_winona.gbapal"
+   "origin": "gbc_style 2026-12-25",
+   "source": "Seaglass object event 130",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   },
   "Zoey": {
    "stem": "gen_zoey",
-   "width": 16,
+   "width": 32,
    "height": 32,
-   "origin": "generated"
+   "origin": "gbc_style 2026-12-25",
+   "source": "redrawn from None",
+   "actions": {
+    "ride": [
+     0,
+     27
+    ],
+    "mach": [
+     27,
+     9
+    ],
+    "surf": [
+     36,
+     12
+    ],
+    "under": [
+     48,
+     9
+    ],
+    "field": [
+     57,
+     5
+    ],
+    "fish": [
+     62,
+     12
+    ],
+    "water": [
+     74,
+     9
+    ]
+   }
   }
  }
 }

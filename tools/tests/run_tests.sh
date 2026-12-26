@@ -507,6 +507,10 @@ echo "=== Layer 8: overworld sprite follows the character (2026-10-03) ==="
 bash tools/tests/run_ow_sprite_test.sh || { echo "  FAIL overworld sprite layer"; exit 1; }
 
 echo
+echo "=== Layer 9b: the battle back sprite is the character (draw, throw, Safari, + no-hook controls) ==="
+bash tools/tests/run_back_pic_test.sh || { echo "  FAIL battle back sprite layer"; exit 1; }
+
+echo
 echo "=== Layer 9: reusable TMs (2026-10-09) ==="
 # Teach TM06 through the real bag UI. The built ROM keeps it; the BASE ROM must
 # consume it (the control that proves the driver really taught).

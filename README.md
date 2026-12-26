@@ -5,10 +5,11 @@
 
 - **[Player guide](docs/PLAYER_GUIDE.md)**: install or update, turn each feature on, and where to find everything in the game
 - **[Everything that changed](docs/changes/README.md)** from the original hack: [moves](docs/changes/MOVES.md) · [abilities](docs/changes/ABILITIES.md) · [Pokémon](docs/changes/POKEMON.md) · [evolutions](docs/changes/EVOLUTIONS.md) · [TMs, tutors and egg moves](docs/changes/TMS_AND_EGG_MOVES.md)
-- **Current release:** `seaglass_cm.bps`; the patched ROM's sha1 is `ecdd51279a4edaac5144d06847a83b4cf684f5c3`. Build lines further down this page are a history of older releases.
+- **Current release:** `seaglass_cm.bps`; the patched ROM's sha1 is `07ab72bcc51cba5189b0eca160ba611500cf92c0`. Build lines further down this page are a history of older releases.
 
 <!-- player-docs:end -->
 
+- **2026-12-25, your character everywhere:** riding, surfing, diving, fishing, field moves and the battle back sprite now show your character too, all drawn in Seaglass's own style (artists in `CREDITS.md`). The patched ROM is now 32 MB.
 - **2026-12-23, new and better character art:** every character you can pick now has a trainer picture and a walking sprite, and the weaker ones were redrawn or replaced (artists in `CREDITS.md`).
 
 An optional add-on patch for **Pokemon Emerald Seaglass v3.0** (by Nemo622)
@@ -148,7 +149,7 @@ While Character Mode is on:
   EXP to x0.5, x1, x1.5, x2 or x3; the current rate is preselected and B keeps it. It multiplies what the game already
   pays (after the Lucky Egg and Exp. Share), and an existing save starts at x1.
 - **HMs** are already badge-only in Seaglass, so any party Pokémon can use them.
-- **Overworld sprite**: you walk and run as your character (all 114 offered characters, including Seaglass's own Brendan and May).
+- **Your sprite**: you walk, run, ride, surf, dive, fish and battle as your character (all 114 offered characters, including Seaglass's own Brendan and May).
 
 ## Seeing your roster in-game
 
@@ -345,14 +346,11 @@ saves still load correctly; they simply cannot be chosen.
 - **Sprites**: every selectable character has a 64x64 portrait that draws
   beside the confirmation message when you select them (since 2026-12-23) — see
   "How to turn Character Mode on" above.
-- **Overworld sprite**: all 114 selectable characters
-  look like themselves while **walking and running**, from the moment their
-  code is accepted (Brendan and May use Seaglass's own player sprites). On a
-  bike, surfing, fishing, using a field move or underwater you're the normal
-  player, because the sprites have no frames for those. Most sprites have no
-  running frames of their own, so running shows their walk cycle at running
-  speed. No NPC's sprite changes, and your battle back sprite is unchanged. The debug
-  off code restores the normal sprite at the next map change.
+- **Your character everywhere**: all 114 selectable characters look like themselves from the moment their code is
+  accepted: walking, running, on both bikes, surfing, diving, fishing, using a field move, and in battle, where they
+  stand with their back to you and throw the ball (Brendan and May use Seaglass's own sprites). The art is drawn in
+  Seaglass's style. No NPC's sprite changes. In a link battle you see the normal back sprite. The debug off code
+  restores the normal sprite at the next map change. The patched ROM is 32 MB, twice the size of the original.
 - **Switching characters**: your current party is swept against the new
   character's roster at the moment you activate (see "How enforcement works"
   above) — it is not a one-time grandfather clause. Anything already sitting

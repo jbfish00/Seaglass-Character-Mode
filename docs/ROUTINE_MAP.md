@@ -751,6 +751,27 @@ Brendan) are adjusted after the frame copy, so the live layer checks the images
 table for them, not VRAM bytes. Running needs leaving the Oldale Mart (Emerald
 forbids running there); the live gait comes from the sprite's anim number.
 
+**Every other player state (2026-12-25): ✅ LIVE.** The hook no longer compares ids: it walks `OW_IDS` ({u16 graphics id, u16 state},
+0xFFFF end) and returns `OW_INFO_TABLE[state * NUM_CHARACTERS + character - 1]`. States: walk/run, mach + acro bike, surf, dive, fishing, field move, watering. Art `sprites/ow_player/<stem>.4bpp`
+(walk + run) and `<stem>_act.4bpp` (the rest). ⚠️ The info's `size` must be **512** even for 16-wide on-foot infos: the engine reserves
+video memory once, at spawn, and with 256 a later 32x32 frame overwrote the next sprite.
+
+**Battle back sprite (2026-12-25): ✅ LIVE.** `tools/character_mode/trainer_pics.py` (asserts every address below on the
+base ROM), `src/back_pic.c`, art `sprites/back/`.
+
+| what | address | notes |
+|---|---|---|
+| `gTrainerBacksprites` | `0x083CD8E8` | 8 rows of 24 B {u8 size 8, u8 frames, sheet {gfx, bytes, tag}, LZ palette {ptr, tag}, anims}; 15 literal readers + 3 that name +4, all repointed to a copy with one more row per character |
+| `sTrainerBackSpriteTemplates` | `0x0893DF38` | 8 SpriteTemplates, parallel; `images` at +12; 1 reader (`0x081A925C`) |
+| throw animations | `0x083CD7C0` / `0x083CD7CC` | 4-frame / 5-frame form. Characters use the 5-frame one: idle, wind-up, arm back, release, follow-through |
+| `PlayerGetTrainerBackPicId` | `0x0805FDA8` | entry hook -> `CM_PlayerBackPicId`; the original's first 8 bytes are replayed, resume `0x0805FDB0` |
+| the intro throw | `0x080607B8`, only through the table entry `0x084BA064` | reads the gender itself; entry -> `CM_IntroTrainerBallThrow` (StartThrow `0x080679E0`, callback `0x0805E855`) |
+| the Safari Zone's draw | `0x08062C94`, only through `0x084BAA80` | entry -> `CM_SafariDrawTrainerPic` (`0x08066BC8`) |
+| natives | rows 0, 1 | Brendan, May |
+
+Data `0x09800000`-`0x09C00000` of the 32 MB ROM (code first, <= 0x400 B). Link battles, CM off and a character without art: stock.
+Evidence: verify [24] (4 checks, `back_checks.py`), `back_pic_negative_test.py` 11/11, live `run_back_pic_test.sh` 8/8.
+
 ## New game: Exp. Share for every game (2026-10-24): ✅ SHIPPED, LIVE
 
 User ruling 2026-10-21: the early party-wide Exp. Share also applies with Character Mode off.

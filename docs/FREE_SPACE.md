@@ -36,3 +36,7 @@ nothing points at it (rowe_parity.md §13.53). It is now asserted byte-identical
 
 Patched in place, no veneer: MoveBattleBar `0x0807CB10`, the START menu builder tail `0x081FF7A2` and input handler
 `0x0820002A` (EXP rate). Data in the tail is listed by the injector's `*_ADDR` constants (EXP rate block `0x08FA9000`).
+
+## 32 MB (2026-12-25)
+
+The build is padded to 32 MB. `0x09000000`-`0x09800000`: overworld player art (`seaglass_ow_player.py`). `0x09800000`-`0x09C00000`: battle back sprites (`trainer_pics.py`). `0x09C00000`-`0x0A000000`: free.

@@ -32,7 +32,8 @@ How, all measured on the base ROM and asserted before anything is written:
     89: full player sprites with run frames. Red and Leaf have only one-frame
     NPC sprites here (ids 230/231), so they keep the stock player.
 
-Everything lives in Character Mode's own free block (OW_REGIONS).
+The code lives in Character Mode's own free block; the art in the upper half of the
+grown ROM (OW_REGIONS, grow()).
 """
 import json
 import struct
@@ -53,6 +54,12 @@ G_PLAYER_AVATAR = 0x0202588C
 G_OBJECT_EVENTS = 0x0200564C
 AVATAR_TABLE = 0x085F24E4
 PLAYER_GFX = (0, 89)                       # sPlayerAvatarGfxIds[NORMAL][gender]
+# sPlayerAvatarGfxIds[state][gender], every state (2026-12-25). Each state's template is the male player's own info.
+AVATAR_ROWS = (0, 89, 1, 90, 63, 91, 2, 92, 111, 112, 3, 93, 137, 138, 191, 192, 3, 93)
+STATES = (("foot", 0, (0, 89)), ("ride", 63, (63, 91)), ("mach", 1, (1, 90)), ("surf", 2, (2, 92)),
+          ("under", 111, (111, 112)), ("field", 3, (3, 93)), ("fish", 137, (137, 138)), ("water", 191, (191, 192)))
+STATE_FRAMES = dict(ride=27, mach=9, surf=12, under=9, field=5, fish=12, water=9)
+PAL_TAG_DIVE = 0x1115                      # the underwater frames are drawn in the game's own dive palette
 PLAYER_ANIMS = 0x085D0F98
 OAM_SUB = {(16, 32): (0x085D1234, 0x085D12C0), (32, 32): (0x085D123C, 0x085D1314)}
 PAL_TABLE = 0x085D4234
@@ -62,6 +69,7 @@ PAL_TABLE_REFS = (0x0810F038, 0x081100F8, 0x08110260, 0x08110528, 0x081108B4,
                   0x08111698, 0x0811DB14)
 PAL_TAG_NONE = 0x11FF
 PAL_TAG_BASE = 0x1400
+PAL_TAG_PLAYER = 0x1100                    # Brendan's palette
 INFO_SIZE = 0x24
 NATIVE = {"Brendan": 0, "May": 89}         # characters drawn with Seaglass's own player infos
 FLAG_CHARACTER_MODE = 0x2B0
@@ -69,11 +77,19 @@ VAR_CM_CHAR = 0x40E4
 OW_CODE_ADDR = 0x08FB0000                  # src/ow_sprite.c
 OW_CODE_MAX = 0x400
 # 0x08F64800 holds a behaviour card (behaviour_cards.json), 0x08F70000 on is the Legacy pass (tools/legacy.py)
-OW_REGIONS = ((0x08FB0400, 0x09000000), (0x08F64900, 0x08F70000), (0x08F61000, 0x08F64800))
+# 2026-12-25: the art moved to the new upper half (the 16 MB base has no room left for it); the built ROM is 32 MB
+ROM_SIZE = 0x02000000
+OW_REGIONS = ((0x09000000, 0x09800000),)
 
 
 def R(a):
     return a - ROM_BASE
+
+
+def grow(rom):
+    """The 16 MB base ROM with an erased (0xFF) upper half."""
+    assert len(rom) in (ROM_SIZE // 2, ROM_SIZE), len(rom)
+    return bytes(rom) + b"\xFF" * (ROM_SIZE - len(rom))
 
 
 def sheets():
@@ -95,7 +111,11 @@ def check_engine(rom):
     refs = [o for o in range(0, len(rom) - 3, 4)
             if struct.unpack_from("<I", rom, o)[0] == INFO_TABLE]
     assert refs == [0x110694], [hex(r) for r in refs]
-    assert tuple(rom[R(AVATAR_TABLE):R(AVATAR_TABLE) + 2]) == PLAYER_GFX
+    assert tuple(rom[R(AVATAR_TABLE):R(AVATAR_TABLE) + 18]) == AVATAR_ROWS
+    for st, gid, _ in STATES[1:]:
+        t = rom[R(info_ptr(rom, gid)):R(info_ptr(rom, gid)) + INFO_SIZE]
+        assert struct.unpack_from("<HHHhh", t, 2) == ((PAL_TAG_DIVE if st == "under" else PAL_TAG_PLAYER),
+            struct.unpack_from("<H", t, 4)[0], 512, 32, 32) and struct.unpack_from("<II", t, 0x10) == OAM_SUB[(32, 32)], st
     pals = pal_entries(rom)
     assert pals[-1][1] == PAL_TAG_NONE and all(t != PAL_TAG_NONE for _, t in pals[:-1])
     for ref in PAL_TABLE_REFS:
@@ -129,10 +149,10 @@ class Allocator:
 
 def build(rom, characters):
     """Plan every write. Returns (writes, word_patches, info_table_addr,
-    info_ptrs, sources): writes [(file off, bytes)], word_patches
-    [(file off, old, new)], the ROM address of the u32[len(characters)]
-    info-pointer table (0 = keep the stock sprite), its contents, and
-    {name: "sheet" | "native"}."""
+    info_ptrs, sources, ids_addr): writes [(file off, bytes)], word_patches
+    [(file off, old, new)], the ROM address of the u32[len(STATES)][len(characters)]
+    info-pointer table (0 = keep the stock sprite), its contents (flat, state by
+    state), {name: "sheet" | "native"}, and the {graphics id, state} pair list."""
     check_engine(rom)
     have = sheets()
     pals = pal_entries(rom)
@@ -153,6 +173,14 @@ def build(rom, characters):
     pal_table_off = alloc.alloc(len(pal_table))
 
     frame_at, infos, sources = {}, {}, {}
+
+    def put_frame(fr):
+        """one copy of each distinct frame; returns its ROM address"""
+        if fr not in frame_at:
+            frame_at[fr] = alloc.alloc(len(fr))
+            writes.append((frame_at[fr], fr))
+        return ROM_BASE + frame_at[fr]
+
     for k, name in enumerate(sheet_names):
         e = have[name]
         w, h = e["width"], e["height"]
@@ -162,10 +190,7 @@ def build(rom, characters):
         images = bytearray()
         for f in range(18):
             fr = gfx[f * fb:(f + 1) * fb]
-            if fr not in frame_at:
-                frame_at[fr] = alloc.alloc(fb)
-                writes.append((frame_at[fr], fr))
-            images += struct.pack("<IHH", ROM_BASE + frame_at[fr], fb, 0)
+            images += struct.pack("<IHH", put_frame(fr), fb, 0)
         pal = (SHEETS / f"{e['stem']}.gbapal").read_bytes()
         assert len(pal) == 32, name
         pal_off = alloc.alloc(32)
@@ -176,12 +201,34 @@ def build(rom, characters):
         writes.append((images_off, bytes(images)))
         info = bytearray(may)
         oam, sub = OAM_SUB[(w, h)]
-        struct.pack_into("<HHHhh", info, 2, tag, tag, fb, w, h)
+        # size = the video memory the engine reserves at spawn: always 512, like the stock 16x32 player, or a 32x32 ride /
+        # surf frame drawn later overwrites its neighbours (bug found 2026-12-25: 16-wide characters had 256)
+        struct.pack_into("<HHHhh", info, 2, tag, tag, 512, w, h)
         struct.pack_into("<II", info, 0x10, oam, sub)
         struct.pack_into("<I", info, 0x1C, ROM_BASE + images_off)
         info_off = alloc.alloc(INFO_SIZE)
         writes.append((info_off, bytes(info)))
-        infos[name], sources[name] = ROM_BASE + info_off, "sheet"
+        infos["foot", name], sources[name] = ROM_BASE + info_off, "sheet"
+        acts = e.get("actions", {})
+        raw = (SHEETS / f"{e['stem']}_act.4bpp").read_bytes() if acts else b""
+        for st, gid, _ in STATES[1:]:
+            if st not in acts:
+                continue
+            a, n = acts[st]
+            assert n == STATE_FRAMES[st] and len(raw) >= (a + n) * 512, (name, st, n)
+            images = b"".join(struct.pack("<IHH", put_frame(raw[(a + f) * 512:(a + f + 1) * 512]), 512, 0) for f in range(n))
+            images_off = alloc.alloc(len(images))
+            writes.append((images_off, images))
+            info = bytearray(rom[R(info_ptr(rom, gid)):R(info_ptr(rom, gid)) + INFO_SIZE])
+            old_refl = struct.unpack_from("<H", info, 4)[0]
+            if st != "under":           # dive frames keep the game's dive palette
+                struct.pack_into("<HH", info, 2, tag, PAL_TAG_NONE if old_refl == PAL_TAG_NONE else tag)
+            struct.pack_into("<Hhh", info, 6, 512, 32, 32)
+            struct.pack_into("<II", info, 0x10, *OAM_SUB[(32, 32)])
+            struct.pack_into("<I", info, 0x1C, ROM_BASE + images_off)
+            info_off = alloc.alloc(INFO_SIZE)
+            writes.append((info_off, bytes(info)))
+            infos[st, name] = ROM_BASE + info_off
     struct.pack_into("<IHH", pal_table, (len(pals) - 1 + len(sheet_names)) * 8,
                      pals[-1][0], PAL_TAG_NONE, 0)
     writes.append((pal_table_off, bytes(pal_table)))
@@ -190,18 +237,23 @@ def build(rom, characters):
 
     for c, name in zip(characters, names):
         if name in NATIVE and not c.get("hidden"):
-            infos[name], sources[name] = info_ptr(rom, NATIVE[name]), "native"
-    ptrs = [0 if c.get("hidden") else infos.get(n, 0) for c, n in zip(characters, names)]
+            sources[name] = "native"
+            for st, _, ids in STATES:
+                infos[st, name] = info_ptr(rom, ids[PLAYER_GFX.index(NATIVE[name])])
+    ptrs = [0 if c.get("hidden") else infos.get((st, n), 0) for st, _, _ in STATES for c, n in zip(characters, names)]
     table = struct.pack(f"<{len(ptrs)}I", *ptrs)
     table_off = alloc.alloc(len(table))
     writes.append((table_off, table))
-    return writes, patches, ROM_BASE + table_off, ptrs, sources
+    ids_blob = b"".join(struct.pack("<HH", i, k) for k, (_, _, ids) in enumerate(STATES) for i in ids) + b"\xFF" * 4
+    ids_off = alloc.alloc(len(ids_blob))
+    writes.append((ids_off, ids_blob))
+    return writes, patches, ROM_BASE + table_off, ptrs, sources, ROM_BASE + ids_off
 
 
 if __name__ == "__main__":
-    rom = (ROOT / "rom" / "seaglass v3.0.gba").read_bytes()
+    rom = grow((ROOT / "rom" / "seaglass v3.0.gba").read_bytes())
     chars = json.loads(CHAR_MANIFEST.read_text())["characters"]
-    writes, patches, table, ptrs, sources = build(rom, chars)
+    writes, patches, table, ptrs, sources, ids = build(rom, chars)
     print(f"{sum(1 for v in sources.values() if v == 'sheet')} sheets, "
           f"{sum(1 for v in sources.values() if v == 'native')} native; "
           f"{sum(len(b) for _, b in writes):,} B in {len(writes)} writes; table @ {table:#x}")

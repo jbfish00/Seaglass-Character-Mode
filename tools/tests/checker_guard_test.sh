@@ -105,6 +105,8 @@ negcase "pc-guard negtest: control"           tools/tests/pc_guard_negative_test
 negcase "pc-guard negtest: drift fails"       tools/tests/pc_guard_negative_test.py                99999 1
 negcase "ow-sprite negtest: control"          tools/tests/ow_sprite_negative_test.py               ""    0
 negcase "ow-sprite negtest: drift fails"      tools/tests/ow_sprite_negative_test.py               99999 1
+negcase "back-pic negtest: control"           tools/tests/back_pic_negative_test.py                 ""    0
+negcase "back-pic negtest: drift fails"       tools/tests/back_pic_negative_test.py                 99999 1
 negcase "newgame-expshare negtest: control"   tools/tests/newgame_exp_share_negative_test.py       ""    0
 negcase "newgame-expshare negtest: drift fails" tools/tests/newgame_exp_share_negative_test.py     99999 1
 
@@ -114,7 +116,7 @@ negcase "newgame-expshare negtest: drift fails" tools/tests/newgame_exp_share_ne
 # reported a smaller number, still green. That is verbatim the defect
 # rowe_parity.md §13.46 found in the four repos' negative tests. Guarded now
 # with a literal, the same way cm_tally.assert_cases guards them.
-EXPECT_GUARD_CASES=${CM_EXPECT_GUARD_CASES:-26}   # +2: new-game Exp. Share negtest (2026-10-24); +2: ow-sprite negtest (2026-10-03); +2: pc-guard negtest (2026-09-29)
+EXPECT_GUARD_CASES=${CM_EXPECT_GUARD_CASES:-28}   # +2: back-pic negtest (2026-12-25); +2: new-game Exp. Share negtest (2026-10-24); +2: ow-sprite negtest (2026-10-03); +2: pc-guard negtest (2026-09-29)
 if [ "$pass" != "$EXPECT_GUARD_CASES" ]; then
     echo "checker guard test: ran $pass cases, expected $EXPECT_GUARD_CASES --" \
          "a case was added or silently dropped"

@@ -13,7 +13,11 @@ bare non-zero exit would prove nothing); the other [24] checks must stay PASS.
   5. one palette reader left on base  -- that reader can't find the new tags
   6. an NPC's info pointer changed    -- the game's own table was edited
   7. the activation callnative aimed at the bare sweep -- the refresh is gone
-  8. control again                    -- nothing left behind
+  8. a pixel of Misty's surfing frame -- a state's art no longer equals her sheet
+  9. an entry of the hook's id list   -- that state would show the stock player
+ 10. control again                    -- nothing left behind
+
+The cases run four at a time, each on its own copy (2026-12-25).
 
 ⚠️ THE ROM IS NEVER MODIFIED IN PLACE.
 """
@@ -24,6 +28,8 @@ import struct
 import subprocess
 import sys
 import tempfile
+import threading
+from concurrent.futures import ThreadPoolExecutor
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from cm_tally import assert_cases  # noqa: E402
@@ -42,6 +48,8 @@ CHECKS = {
     "art": "every sheet character's info draws its own sheet",
     "npc": "gObjectEventGraphicsInfoPointers is untouched",
     "wrap": "it is the overworld wrapper",
+    "ids": "player states: the hook's id list is",
+    "states": "player states: every offered character's ride, surf, dive",
 }
 
 
@@ -56,7 +64,7 @@ def run(rom_path):
     src = open(VERIFY, encoding="utf-8").read()
     src = src.replace('ROM_OUT = ROOT / "build" / "seaglass_cm.gba"',
                       'ROM_OUT = Path(%r)' % rom_path, 1)
-    path = os.path.join(HERE, "_negtest_verify_ow.%d.py" % os.getpid())  # unique per run; gitignored
+    path = os.path.join(HERE, "_negtest_verify_ow.%d_%d.py" % (os.getpid(), threading.get_ident()))  # unique per run; gitignored
     open(path, "w", encoding="utf-8").write(src)
     try:
         p = subprocess.run([sys.executable, path], capture_output=True,
@@ -75,7 +83,7 @@ def _hit(out, key, marker):
 
 
 # A deliberate LITERAL -- see cm_tally.assert_cases.
-EXPECT_CASES = 8
+EXPECT_CASES = 10
 
 
 def main():
@@ -101,33 +109,32 @@ def main():
 
     with tempfile.TemporaryDirectory() as tmp:
 
-        def case(name, mutate, want_fail):
-            nonlocal passes
+        jobs = []
+
+        def case(name, mutate, want_fail, also=()):         # also: checks that must fail with it
+            jobs.append((name, mutate, want_fail, also))
+
+        def one(job):
+            name, mutate, want_fail, also = job
             data = bytearray(good)
             if mutate is not None:
                 mutate(data)
                 if data == good:
-                    fails.append(name)
-                    print("  [MISS] %s -- TAMPER CHANGED NOTHING" % name)
-                    return
-            rom = os.path.join(tmp, "tampered.gba")
+                    return name, False, "TAMPER CHANGED NOTHING"
+            rom = os.path.join(tmp, "tampered%s.gba" % name.split()[0])
             open(rom, "wb").write(bytes(data))
             _rc, out = run(rom)
             if want_fail is None:
                 ok = all(_hit(out, k, "PASS") for k in CHECKS)
                 detail = "every [24]/[9b] check passes"
             else:
-                ok = _hit(out, want_fail, "FAIL")
+                ok = all(_hit(out, k, "FAIL") for k in (want_fail,) + also)
                 detail = "%r reported FAIL" % CHECKS[want_fail]
                 for k in CHECKS:
-                    if k != want_fail and not _hit(out, k, "PASS"):
+                    if k != want_fail and k not in also and not _hit(out, k, "PASS"):
                         ok = False
                         detail += "; but %r did not PASS" % CHECKS[k]
-            print("  [%s] %s -- %s" % ("PASS" if ok else "MISS", name, detail))
-            if ok:
-                passes += 1
-            else:
-                fails.append(name)
+            return name, ok, detail
 
         print("negative test: verify_artifacts [24] overworld sprite")
         case("1 control -- the real build", None, None)
@@ -143,7 +150,7 @@ def main():
 
         def zero_misty(d):
             struct.pack_into("<I", d, tab_off + 4 * misty, 0)
-        case("4 Misty's info pointer zeroed", zero_misty, "table")
+        case("4 Misty's info pointer zeroed", zero_misty, "table", ("states",))
 
         def one_reader(d):
             struct.pack_into("<I", d, owp.R(owp.PAL_TABLE_REFS[5]), owp.PAL_TABLE)
@@ -160,7 +167,28 @@ def main():
             struct.pack_into("<I", d, k + 1, sweep)
         case("7 the activation callnative aimed at the bare sweep", bare_sweep, "wrap")
 
-        case("8 control again -- nothing left behind", None, None)
+        surf_info = struct.unpack_from("<I", good, tab_off + 4 * (len(chars) * [st for st, *_ in owp.STATES].index("surf") + misty))[0]
+        surf_im = struct.unpack_from("<I", good, owp.R(surf_info) + 0x1C)[0]
+        surf0 = owp.R(struct.unpack_from("<I", good, owp.R(surf_im))[0])
+
+        def surf_pixel(d):
+            d[surf0 + 300] ^= 0xFF
+        case("8 a pixel of Misty's surfing frame changed", surf_pixel, "states")
+
+        ids_off = owp.R(owp.build(base, chars)[5])
+
+        def id_entry(d):
+            struct.pack_into("<H", d, ids_off + 4 * 5, 7)
+        case("9 one id of the hook's list changed", id_entry, "ids")
+
+        case("10 control again -- nothing left behind", None, None)
+        with ThreadPoolExecutor(4) as ex:
+            for name, ok, detail in ex.map(one, jobs):
+                print("  [%s] %s -- %s" % ("PASS" if ok else "MISS", name, detail))
+                if ok:
+                    passes += 1
+                else:
+                    fails.append(name)
 
     total = passes + len(fails)
     if fails:

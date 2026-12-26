@@ -28,7 +28,7 @@ changes that work in every save. You can play it as normal Seaglass and ignore b
 
 You need your own copy of Seaglass v3.0. The patch works on exactly one file:
 
-- Base ROM: Pokémon Emerald Seaglass **v3.0**, 16 MB
+- Base ROM: Pokémon Emerald Seaglass **v3.0**, 16 MB (the patched ROM is 32 MB)
 - SHA-1 `b9f4d332d30fc88c379f9e037f9eae3b2755ead4`, CRC32 `14465A33`
 - Patch: `seaglass_cm.bps`
 
@@ -112,7 +112,8 @@ Don't enter a code. You still get everything in the next section.
 - Gifts off your roster go to the PC. In-game trades for a Pokémon off your roster are declined.
 - Taking an off-roster Pokémon out of the PC sends it back when you close the PC. The PC won't let you put away your last
   roster Pokémon that can fight.
-- You walk and run as your character. On a bike, surfing, fishing or diving you look like the normal player.
+- You look like your character in everything you do: walking, running, on both bikes, surfing, diving, fishing, using a field
+  move, and in battle, where your character throws the ball.
 
 ## Getting the most out of it
 

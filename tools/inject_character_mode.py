@@ -935,6 +935,9 @@ def main():
     got = hashlib.sha1(data).hexdigest()
     if got != ROM_SHA1:
         raise SystemExit(f"ROM sha1 mismatch: {got}")
+    sys.path.insert(0, str(CM))
+    import seaglass_ow_player as owp
+    data = bytearray(owp.grow(data))       # 32 MB since 2026-12-25: the character art needs the upper half
 
     cm = load_charmap()
     manifest = json.loads((CM / "characters_manifest.json").read_text())
@@ -1183,13 +1186,11 @@ def main():
     # Character Mode's own free block), then src/ow_sprite.c is linked at
     # OW_CODE_ADDR with the info table's address. Written after every other
     # splice, each byte re-checked 0xFF. ---
-    sys.path.insert(0, str(CM))
-    import seaglass_ow_player as owp
-    ow_writes, ow_patches, ow_table, ow_ptrs, ow_sources = owp.build(bytes(data), chars)
+    ow_writes, ow_patches, ow_table, ow_ptrs, ow_sources, ow_ids = owp.build(bytes(data), chars)
     oobj, oelf, obin = BUILD / "ow_sprite.o", BUILD / "ow_sprite.elf", BUILD / "ow_sprite.bin"
     subprocess.run(["arm-none-eabi-gcc", "-c", "-mthumb", "-mcpu=arm7tdmi",
                     "-O2", "-ffreestanding", "-fno-builtin", "-Wall", "-Wextra",
-                    f"-DOW_INFO_TABLE={ow_table:#x}",
+                    f"-DOW_INFO_TABLE={ow_table:#x}", f"-DOW_IDS={ow_ids:#x}",
                     f"-DNUM_CHARACTERS={NUM_CHARACTERS}",
                     f"-DGET_INFO_RESUME={(owp.GET_INFO + 8) | 1:#x}",
                     f"-DSWEEP_PARTY={hook_sweep:#x}",
@@ -1394,7 +1395,8 @@ def main():
     # --- splice payloads ---
     def splice(rom_addr, payload, label):
         off = rom_addr - 0x08000000
-        assert rom_addr + len(payload) <= FREE_END_ROM, f"{label} overruns ROM"
+        end = FREE_END_ROM if rom_addr < FREE_END_ROM else owp.OW_REGIONS[-1][1]      # the art's upper half
+        assert rom_addr + len(payload) <= end, f"{label} overruns ROM"
         seg = data[off:off + len(payload)]
         assert all(b == 0xFF for b in seg), f"{label}: target not 0xFF @ {rom_addr:#x}"
         data[off:off + len(payload)] = payload
@@ -1722,6 +1724,10 @@ def main():
     data[_gi:_gi + 8] = struct.pack("<HHI", 0x4B00, 0x4718, hook_ow_info)
     print(f"overworld sprite: GetObjectEventGraphicsInfo @ {owp.GET_INFO:#x} -> "
           f"{hook_ow_info:#x}; {len(ow_patches)} palette-table literals repointed")
+
+    # --- battle back sprite (2026-12-25): tables, art, hooks ---
+    import trainer_pics
+    print("battle back sprite:", trainer_pics.install(data, owp.grow(ROM_IN.read_bytes()), chars, BUILD))
 
     # --- reusable TMs (user, 2026-10-09: every hack, CM on or off) ---
     # Seaglass's engine already has the mechanism: the teach path's

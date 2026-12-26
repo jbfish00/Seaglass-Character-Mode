@@ -39,3 +39,16 @@ else:
 Path(out).write_bytes(frames + pal)
 print(f"export CM_OW_EXPECT={out} CM_OW_FRAME_BYTES={fb}")
 print(f"export CM_OW_NATIVE_IMAGES={images:#x}" if name in owp.NATIVE else "unset CM_OW_NATIVE_IMAGES")
+
+# the other states (2026-12-25), only when asked: CM_WANT_STATES=1
+if os.environ.get("CM_WANT_STATES") and name in sheets and "actions" in sheets[name]:
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import ow_states as st
+    base = (ROOT / "rom" / "seaglass v3.0.gba").read_bytes()
+    m, w, act = st.BRENDAN, st.MAY, sheets[name]["actions"]
+    spec = ",".join("%s:%d/%d:%d:%d" % (n, m[k], w[k], *act[n]) for k, n in enumerate(st.STATE_NAMES) if k)
+    dive = next(base[owp.R(p):owp.R(p) + 32] for p, t in owp.pal_entries(base) if t == st.DIVE_TAG)
+    print("export CM_OW_STATES=%s CM_OW_ACT='%s' CM_OW_DIVE='%s'" % (
+        spec, owp.SHEETS / (sheets[name]["stem"] + "_act.4bpp"), " ".join("%x" % v for v in struct.unpack("<16H", dive))))
+else:
+    print("unset CM_OW_STATES")

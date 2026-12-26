@@ -259,7 +259,7 @@ EGG_TAIL_ADDR = 0x08FA0000
 PC_TAIL_ADDR = 0x08FA1000
 PC_TAIL_SPACING = 0x20
 
-EXPECT_CHECKS = 197  # +2: [31] the Extras script, heal + PC branches (2026-11-11); +2: [18] off-roster intro record (QoL B9, 2026-11-08); +7: [31] EXP rate (2026-10-29); +1: [30] instant HP bar (2026-10-28); +1: [29] battle animations off on new games (2026-10-28); +4: [29] new-game Exp. Share (2026-10-24); +3: [28] free tutors + egg relearner (2026-10-17); +1: [26] off-roster refused (2026-10-09); +3: [27] early party-wide Exp. Share (2026-10-09); +6: [26] 100% roster catch (2026-10-09); +4: [25] reusable TMs (2026-10-09); +8: [24] the overworld sprite (2026-10-03); +3: [21] the roster header + hint (2026-10-02); +1: [11] the wild stub; +4: [23] the trampolines out of the sprite frame (2026-09-29)
+EXPECT_CHECKS = 204  # +4: [24] battle back sprite (2026-12-25); +2: [24] every player state (2026-12-25); +2: [31] the Extras script, heal + PC branches (2026-11-11); +2: [18] off-roster intro record (QoL B9, 2026-11-08); +7: [31] EXP rate (2026-10-29); +1: [30] instant HP bar (2026-10-28); +1: [29] battle animations off on new games (2026-10-28); +4: [29] new-game Exp. Share (2026-10-24); +3: [28] free tutors + egg relearner (2026-10-17); +1: [26] off-roster refused (2026-10-09); +3: [27] early party-wide Exp. Share (2026-10-09); +6: [26] 100% roster catch (2026-10-09); +4: [25] reusable TMs (2026-10-09); +8: [24] the overworld sprite (2026-10-03); +3: [21] the roster header + hint (2026-10-02); +1: [11] the wild stub; +4: [23] the trampolines out of the sprite frame (2026-09-29)
 # 147: +7: [22] the PC second guard (2026-09-29)
 # was 140  # +7: [21] the roster display's entry scripts + code (2026-09-27)
                      # +8: [20] the relocated dynmultichoice callback table (2026-09-27)
@@ -338,12 +338,12 @@ def decode_bl(rom, at):
     return 0x08000000 + at + 4 + d
 
 
+_BL_PAIR = re.compile(rb"(?=.[\xf0-\xf7].[\xf8-\xff])", re.S)      # every place a Thumb BL's two halfwords could be
+
+
 def bl_callers(rom, target):
-    out = []
-    for i in range(0, len(rom) - 4, 2):
-        if decode_bl(rom, i) == target:
-            out.append(i)
-    return out
+    return [m.start() for m in _BL_PAIR.finditer(rom, 0, len(rom) - 1)
+            if not m.start() & 1 and m.start() < len(rom) - 4 and decode_bl(rom, m.start()) == target]
 
 
 def main():
@@ -355,6 +355,7 @@ def main():
 
     print("[1] source ROM sha1")
     ok(hashlib.sha1(orig).hexdigest() == ROM_SHA1, "rom.sha1 pin")
+    orig = bytearray(owp.grow(orig))       # the built ROM is 32 MB (2026-12-25): compare with the base + an erased half
 
     print("[2] BPS round-trip")
     tmp = ROOT / "build" / "_verify_rt.gba"
@@ -447,6 +448,8 @@ def main():
     windows += [(_o, len(_b)) for _o, _b in _OW[0]]
     windows += [(_o, 4) for _o, _old, _new in _OW[1]]
     windows += [(owp.R(owp.GET_INFO), 8)]
+    import back_checks   # battle back sprite (2026-12-25): tables, art, code, readers, hooks
+    windows += back_checks.windows(orig, json.loads(owp.CHAR_MANIFEST.read_text())["characters"], ROOT / "build")
     give_sites = [i for i in range(len(orig))
                   if orig[i - 1] == 0x23 and orig[i:i + 4] == struct.pack("<I", GIVE_NATIVE)]
     windows += [(s, 4) for s in give_sites]
@@ -488,9 +491,13 @@ def main():
     # tools/tests/check_behaviour.py checks their values against the CM_NO_BEHAVIOUR control and decodes their meaning
     _bc = json.load(open(Path(__file__).resolve().parents[1] / "character_mode" / "behaviour_cards.json"))["edits"]
     windows += [(int(_e["addr"], 16) - 0x08000000, len(_e["to"]) // 2) for _e in _bc]
-    def allowed(b):
-        return any(w <= b < w + n for w, n in windows)
-    bad = [b for b in range(len(orig)) if orig[b] != patched[b] and not allowed(b)]
+    allowed = bytearray(len(orig))         # 1 = inside an intended window (a map: there are thousands of windows)
+    for _w, _n in windows:
+        allowed[_w:_w + _n] = b"\x01" * _n
+    assert len(allowed) == len(orig)
+    ok(len(orig) == len(patched), f"the built ROM is {len(orig) >> 20} MB")
+    bad = [b for a in range(0, len(orig), 4096) if orig[a:a + 4096] != patched[a:a + 4096]      # block by block: 32 MB
+           for b in range(a, a + 4096) if orig[b] != patched[b] and not allowed[b]]
     ok(not bad, f"all diffs inside {len(windows)} intended windows (stray bytes: {len(bad)})")
 
     print("[4] GiveMonToPlayer BL exhaustion")
@@ -1561,7 +1568,7 @@ def main():
         pal = (owp.SHEETS / f"{e['stem']}.gbapal").read_bytes()
         tag, refl, size, w, h = struct.unpack_from("<HHHhh", patched, _R(p) + 2)
         oam, sub, anims, imgs = struct.unpack_from("<IIII", patched, _R(p) + 0x10)
-        good = ((w, h, size) == (e["width"], e["height"], fb) and anims == owp.PLAYER_ANIMS
+        good = ((w, h, size) == (e["width"], e["height"], 512) and anims == owp.PLAYER_ANIMS
                 and (oam, sub) == owp.OAM_SUB[(w, h)] and refl == tag and tag in _pals
                 and bytes(patched[_R(_pals[tag]):_R(_pals[tag]) + 32]) == pal)
         for f in range(18):
@@ -1571,6 +1578,11 @@ def main():
             _bad.append(c["character"])
     ok(not _bad, f"built: every sheet character's info draws its own sheet, palette and the "
                  f"player anims ({', '.join(_bad[:4])})")
+    import ow_states
+    for _lab, _okk, _det in ow_states.check(orig, patched, owp, _chars, _sheets, _tab, ow_states.NATIVES):
+        ok(_okk, f"{_lab} {_det}")
+    for _lab, _okk, _det in back_checks.check(orig, patched, _chars):
+        ok(_okk, f"{_lab} {_det}")
     _it = _R(owp.INFO_TABLE)
     ok(bytes(patched[_it:_it + 298 * 4]) == bytes(orig[_it:_it + 298 * 4]),
        "built: gObjectEventGraphicsInfoPointers is untouched (no NPC or opponent sprite)")

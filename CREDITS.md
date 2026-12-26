@@ -275,3 +275,26 @@ project owner's decision and listed for the permission requests. A character thi
 - **Character Mode project**: Nando (base: current sheet, stray pixels removed), Samson Oak (base: current sheet, stray pixels removed). Terms: ours
 - **ShiningStar5022, from sheets by Silentninja, Previous (TSR) and Furs the Fox**: Mallow (anime), Plumeria. game_plans/ow_generated/refs_dl/audit_2026-10-10/_shiningstar5022_sm_sheet.png. Terms: "Credit all if used"
 <!-- /sprite round 2026-12-22 -->
+
+<!-- player art 2026-12-25 -->
+## Player sprites for everything you do, drawn like Seaglass (2026-12-25)
+
+`sprites/ow_player/` was redrawn to match Seaglass's own player sprites: the walking and running sheets are the sheets credited in this file, cut down to Seaglass's colours, outlines and size, and the frames for riding, surfing, diving, fishing and using a field move put that character's head and colours on Seaglass's own player frames. The method and per-character settings are in the workspace (`game_plans/art_gaps_2026-12-25/gbc_style/`).
+
+## Battle back sprites (2026-12-25)
+
+`sprites/back/` holds five poses per character (64x64). Each was reduced from a larger drawing to Seaglass's size, outline and colour count. The base of every one is recorded in `sprites/back/manifest.json`. Used under the project owner's ruling (use, credit, ask afterwards).
+
+- **this project: head, hair and clothes drawn for Character Mode with Claude, on mid117's (https://www.deviantart.com/mid117, "Give Credit If Used.") throwing body**: Lorelei, Jessie, Will, Archer, Ariana, Wallace, Sidney, Wattson, Flannery, Winona, Archie, Bertha, Flint, Gardenia, Crasher Wake, Fantina, Byron, Candice, Cyrus, Mars, Saturn, Valerie, Kukui, Guzma, Lusamine, Milo, Chloe, Rika, Elm, Birch, Sycamore, Tobias, Brandon, Spenser, Dahlia, Darach.
+- **this project: head, hair and clothes drawn for Character Mode with Claude, on Game Freak's Generation 4 / 5 throwing body**: Giovanni, Ritchie, James, Clair, Roxanne, Brawly, Norman, Tate, Liza, Juan, Maxie, Aaron, Lucian, Roark, Maylene, Paul, Zoey, Ramos, Shauna, Elio, Selene, Hau, Molayne, Lana (anime), Hop, Bede, Marnie, Goh, Penny, Greta, Tucker.
+- **mid117 (https://www.deviantart.com/mid117, "Give Credit If Used.")**: Bruno, Agatha, Koga, Brock, Misty, Lt. Surge, Erika, Sabrina, Blaine, Karen, Janine, Falkner, Bugsy, Whitney, Morty, Chuck, Jasmine, Pryce, Cynthia, N, Anabel.
+- **the R.O.W.E. Character Mode set (https://github.com/jbfish00/ROWE-Character-Mode, donors in its CREDITS_CHARACTER_MODE.md)**: Blue, Kris, Phoebe, Barry, Calem, Serena, Gladion, Lucy, Noland.
+- **Game Freak / Nintendo / Creatures (GBA back sprites, via the R.O.W.E. Character Mode set)**: Red, Leaf, Steven, Wally, Hilbert.
+- **Game Freak (HeartGold / SoulSilver), ripped by MufasaKong for The Spriters Resource ("No credits needed.")**: Lance, Ethan, Lyra, Silver.
+- **the game's own back sprite, used as it is**: Brendan, May.
+- **Game Freak / Nintendo / Creatures**: Lucas, Dawn.
+- **robloxmaster376 (https://www.deviantart.com/robloxmaster376/art/857571918, "No credit needed")**: Ash.
+- **RadicalRaptr (https://www.deviantart.com/radicalraptr/art/355210125, no terms stated)**: Gary.
+- **art-56 (https://www.deviantart.com/art-56/art/267529646, no terms stated)**: Volkner.
+- **Boonzeet (https://www.deviantart.com/boonzeet/art/864246197, posted as PUBLIC)**: Oak.
+<!-- /player art 2026-12-25 -->
