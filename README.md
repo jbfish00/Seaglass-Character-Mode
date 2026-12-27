@@ -5,7 +5,7 @@
 
 - **[Player guide](docs/PLAYER_GUIDE.md)**: install or update, turn each feature on, and where to find everything in the game
 - **[Everything that changed](docs/changes/README.md)** from the original hack: [moves](docs/changes/MOVES.md) · [abilities](docs/changes/ABILITIES.md) · [Pokémon](docs/changes/POKEMON.md) · [evolutions](docs/changes/EVOLUTIONS.md) · [TMs, tutors and egg moves](docs/changes/TMS_AND_EGG_MOVES.md)
-- **Current release:** `seaglass_cm.bps`; the patched ROM's sha1 is `c8496e2d6ae24d5b779b99e5d2eec3a8245e5081`. Build lines further down this page are a history of older releases.
+- **Current release:** `seaglass_cm.bps`; the patched ROM's sha1 is `bb600a1ac963ef01ce5dca2757bd79ec3aa3c084`. Build lines further down this page are a history of older releases.
 
 <!-- player-docs:end -->
 

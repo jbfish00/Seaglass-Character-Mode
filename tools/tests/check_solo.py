@@ -24,7 +24,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 import inject_character_mode as inj  # noqa: E402
 
 EXPECT = 14     # +1 Solo gifts (2026-12-11): the Daycare egg special + the 4 trade wrappers
-CONTROL_SHA1 = "a4e9c332"          # 2026-12-26 second art round: = 8c42c099 but for the redrawn art (Ash, Steven, Lt. Surge, Darach ...), pointers to the tables that moved with it, and the hooks of the credits (0x080F32D4), Frontier Pass (0x0866834C), cable car / interview ids (0x080DE4A8, 0x08109BAC), every changed word looked at; before: 2026-12-26 front pictures: = 18304bf0 but for the picture tables' readers, the hooks, the picker pictures and the art region; before: 2026-12-25 player art: walking, ride, surf, dive, fishing... and battle back sprites: = d46f7cce (46d7109, 2026-12-23) but for that art, its hooks and table readers
+CONTROL_SHA1 = "730f86b8"          # 2026-12-26 late: = a4e9c332 but for the battle back pictures (hands inside the frame), nothing outside 0x09800B5E-0x0991ACB0; before: 2026-12-26 second art round: = 8c42c099 but for the redrawn art (Ash, Steven, Lt. Surge, Darach ...), pointers to the tables that moved with it, and the hooks of the credits (0x080F32D4), Frontier Pass (0x0866834C), cable car / interview ids (0x080DE4A8, 0x08109BAC), every changed word looked at; before: 2026-12-26 front pictures: = 18304bf0 but for the picture tables' readers, the hooks, the picker pictures and the art region; before: 2026-12-25 player art: walking, ride, surf, dive, fishing... and battle back sprites: = d46f7cce (46d7109, 2026-12-23) but for that art, its hooks and table readers
 GBA = 0x08000000
 BUILD = ROOT / "build"
 FREERESET, CB2 = inj.SOLO_FREERESET, inj.SOLO_CB2_INITBATTLE
