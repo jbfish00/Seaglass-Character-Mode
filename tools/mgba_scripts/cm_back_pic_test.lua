@@ -79,7 +79,12 @@ H.onFrame(function(f)
         H.assertTrue("a wild battle started", true)
         if ON then
             H.assertTrue("the character's own picture stands on the player's side, in its own palette", seen[0] and palOk > 60)
-            local want = os.getenv("CM_STILL") and "0" or GAME == "seaglass" and "0 1 2 3 4" or "0 1 3"
+            local want, had = {}, {}            -- two poses with the same picture (Steven's 1 and 2) are seen as one
+            for _, i in ipairs(os.getenv("CM_STILL") and { 0 } or GAME == "seaglass" and { 0, 1, 2, 3, 4 } or { 0, 1, 3 }) do
+                local k = WANT[blob:sub(i * 2048 + 1, (i + 1) * 2048)]
+                if not had[k] then had[k] = true; want[#want + 1] = k end
+            end
+            want = table.concat(want, " ")
             H.assertTrue(("the pictures of the throw came in the order %s"):format(want), table.concat(order, " ") == want)
         else
             H.assertTrue("Character Mode off: the character's picture never shows", #order == 0)

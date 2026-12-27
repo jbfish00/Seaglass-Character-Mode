@@ -48,6 +48,7 @@ run() { N=$((N + 1)); ( one "$@" ) > "$OUT/$(printf %02d $N).txt" 2>&1 & while [
 run misty   Misty   on 3 "$ROM" PASS
 run cynthia Cynthia on 3 "$ROM" PASS
 run paul    Paul    on 3 "$ROM" PASS
+run steven  Steven  on 3 "$ROM" PASS          # two of his five pictures are the same
 run native  $NATIVE on 3 "$ROM" PASS
 run off     Misty   off 2 "$ROM" PASS
 run safari  Misty   on 3 "$OUT/safari.gba" PASS
@@ -56,4 +57,4 @@ run NEGATIVE_CONTROL_safari_no_hook Misty on 3 "$OUT/safari_nohook.gba" FAIL
 wait
 cat "$OUT"/*.txt
 ok=$(cat "$OUT"/*.txt | grep -c "^  PASS "); rm -rf "$OUT"
-[ "$N" -eq 8 ] && [ "$ok" -eq 8 ] || { echo "  battle back sprite: $ok of 8 passed"; exit 1; }
+[ "$N" -eq 9 ] && [ "$ok" -eq 9 ] || { echo "  battle back sprite: $ok of 9 passed"; exit 1; }

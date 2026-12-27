@@ -12,7 +12,7 @@ ROW = 32
 TABLE, N = (0x083CCBC0, 93) if SEA else (0x084818B4, 134)
 READERS = 17 if SEA else 16
 NATIVES = ({"Archie": 13, "Maxie": 76, "Brawly": 41, "Brendan": 71, "Flannery": 43, "May": 72, "Norman": 44, "Phoebe": 37, "Roxanne": 40,
-            "Sidney": 36, "Steven": 81, "Wallace": 54, "Wally": 70, "Wattson": 42, "Winona": 45, "Juan": 47} if SEA
+            "Sidney": 36, "Wallace": 54, "Wally": 70, "Wattson": 42, "Winona": 45, "Juan": 47} if SEA
            else {"Ethan": 121, "Lyra": 122, "Calem": 101, "Serena": 102, "Elio": 123, "Selene": 124})
 HOOKS = ({"CM_FrontPicByGender": 0x081AE4F0, "CM_HallOfFamePic": 0x082100B8, "CM_FacilityClassPic": 0x081AE4E0} if SEA
          else {"CM_FrontPicByGender": 0x081C8044, "CM_GetPlayerTrainerPicId": 0x0818E7F8})
@@ -84,7 +84,7 @@ def check(orig, patched, chars):
             bad.append(n)
     ids = struct.pack("<%dH" % len(chars), *[want.get(c["character"], 0xFFFF) if not c.get("hidden") else 0xFFFF for c in chars])
     code = sym[next(iter(BACK_HOOKS))] & ~0x7FF
-    lits = {u32(patched, code + o) for o in range(0, 0x800, 4)}
+    lits = {u32(patched, code + o) for o in range(0, 0xA00, 4)}
     hit = {v + d for v in lits for d in (0, 2) if ROM <= v < ROM + len(patched) - len(ids) - 2 and bytes(patched[v + d - ROM:v + d - ROM + len(ids)]) == ids}
     out.append((f"front picture: every offered character's picture id ({drawn} drawn, {len(want) - drawn} the game's own)", len(hit) == 1, f"{hit}"))
     out.append((f"front picture: picture and palette of all {drawn} are the vendored art, and the picker shows the same one", not bad and drawn > 90,

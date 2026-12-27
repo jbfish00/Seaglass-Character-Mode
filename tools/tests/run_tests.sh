@@ -514,6 +514,9 @@ echo
 echo "=== Layer 9c: the front picture is the character (trainer card, Hall of Fame, Elite Four transition, call sites, + no-hook controls) ==="
 bash tools/tests/run_front_pic_test.sh || { echo "  FAIL front picture layer"; exit 1; }
 
+# --- 2026-12-26: the credits' cyclist, the Frontier Pass's head, the cable car
+bash tools/tests/run_rare_screen_test.sh || { echo "  FAIL rare screens"; exit 1; }
+
 echo
 echo "=== Layer 9: reusable TMs (2026-10-09) ==="
 # Teach TM06 through the real bag UI. The built ROM keeps it; the BASE ROM must

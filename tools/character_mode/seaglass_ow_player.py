@@ -57,8 +57,9 @@ PLAYER_GFX = (0, 89)                       # sPlayerAvatarGfxIds[NORMAL][gender]
 # sPlayerAvatarGfxIds[state][gender], every state (2026-12-25). Each state's template is the male player's own info.
 AVATAR_ROWS = (0, 89, 1, 90, 63, 91, 2, 92, 111, 112, 3, 93, 137, 138, 191, 192, 3, 93)
 STATES = (("foot", 0, (0, 89)), ("ride", 63, (63, 91)), ("mach", 1, (1, 90)), ("surf", 2, (2, 92)),
-          ("under", 111, (111, 112)), ("field", 3, (3, 93)), ("fish", 137, (137, 138)), ("water", 191, (191, 192)))
-STATE_FRAMES = dict(ride=27, mach=9, surf=12, under=9, field=5, fish=12, water=9)
+          ("under", 111, (111, 112)), ("field", 3, (3, 93)), ("fish", 137, (137, 138)), ("water", 191, (191, 192)),
+          ("deco", 193, (193, 194)))           # deco = decorating a secret base (2026-12-26)
+STATE_FRAMES = dict(ride=27, mach=9, surf=12, under=9, field=5, fish=12, water=9, deco=1)
 PAL_TAG_DIVE = 0x1115                      # the underwater frames are drawn in the game's own dive palette
 PLAYER_ANIMS = 0x085D0F98
 OAM_SUB = {(16, 32): (0x085D1234, 0x085D12C0), (32, 32): (0x085D123C, 0x085D1314)}
@@ -114,6 +115,9 @@ def check_engine(rom):
     assert tuple(rom[R(AVATAR_TABLE):R(AVATAR_TABLE) + 18]) == AVATAR_ROWS
     for st, gid, _ in STATES[1:]:
         t = rom[R(info_ptr(rom, gid)):R(info_ptr(rom, gid)) + INFO_SIZE]
+        if st == "deco":        # 16x32; build() writes a 32x32 one
+            assert struct.unpack_from("<HHHhh", t, 2) == (PAL_TAG_PLAYER, 0x1102, 256, 16, 32)
+            continue
         assert struct.unpack_from("<HHHhh", t, 2) == ((PAL_TAG_DIVE if st == "under" else PAL_TAG_PLAYER),
             struct.unpack_from("<H", t, 4)[0], 512, 32, 32) and struct.unpack_from("<II", t, 0x10) == OAM_SUB[(32, 32)], st
     pals = pal_entries(rom)

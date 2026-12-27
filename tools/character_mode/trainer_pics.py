@@ -25,7 +25,7 @@ FROW = 32
 ROM = 0x08000000
 ROW = 24
 FRAME, FRAMES = 0x800, 5
-CODE_MAX = 0x600
+CODE_MAX = 0xA00
 # Lazarus, Mugshots_CreateTrainerPics: `CreateTrainerSprite(gOutfits[outfit].trainerPics[gender][0], ...)` is computed in place (32 bytes,
 # leaving r0 = picture, r1 = 272). Rewritten to call CM_MugshotPic: ldr r3,=f; mov r2,pc; adds r2,#11; mov lr,r2; bx r3; nop; .word f; movs/lsls r1; nops
 MUGSHOT = (0x080B4CD0, bytes.fromhex("1868837d1b07190f5b0e5b185b005b188821007a1b183c4a05339b004900d05c"), "CM_MugshotPic")
@@ -53,7 +53,11 @@ CFG = {
         # PlayerGetTrainerBackPicId(); the throw and the Safari Zone's draw read the gender themselves and are only reached
         # through the controller command tables, so those two entries are repointed
         entry=(0x0805FDA8, bytes.fromhex("104b1b6800b59b07"), "CM_PlayerBackPicId"),
-        pointers=((0x084BA064, 0x080607B9, "CM_IntroTrainerBallThrow"), (0x084BAA80, 0x08062C95, "CM_SafariDrawTrainerPic")),
+        pointers=((0x084BA064, 0x080607B9, "CM_IntroTrainerBallThrow"), (0x084BAA80, 0x08062C95, "CM_SafariDrawTrainerPic"),
+                  (0x080F32D4, 0x080F3571, "CM_CreditsHero"), (0x0866834C, 0x08141345, "CM_PassHead")),
+        # map figures on other screens (2026-12-26): the cable car and the interview screen show the rival's ids (100, 105), the same
+        # pictures as the hero's own ids (0, 89), which ow_sprite.c answers with the character
+        ids=((0x080DE4A8, bytes([100, 0, 105, 0]), bytes([0, 0, 89, 0])), (0x08109BAC, bytes([5]), bytes([89])), (0x08109BBA, bytes([100]), bytes([0]))),
         fronts=0x083CCBC0, nf=93, blobs=0x08F20800,
         front_refs={0: (0x08061380, 0x08066D68, 0x08066E7C, 0x08078CE4, 0x08078D48, 0x080B3F48, 0x08125134, 0x08125170, 0x081D425C,
                         0x0820F8EC, 0x0820F92C, 0x0820FDBC, 0x0820FED4, 0x08210074), 4: (0x0820F858, 0x0820FAF0), 12: (0x0820F8E8,)},
@@ -266,6 +270,7 @@ def plan(rom, chars, build):
         patches.append((a, old, struct.pack("<6HI8H", 0x4B02, 0x467A, 0x320B, 0x4696, 0x4718, 0x46C0, sym(name), 0x2188, 0x0049, *[0x46C0] * 6)))
     for a, old, name in c["pointers"]:
         patches.append((a, struct.pack("<I", old), struct.pack("<I", sym(name))))
+    patches += c.get("ids", ())
     info = dict(fronts=a_fronts, front_ids=a_fids, front_calls=a_calls, front_drawn=frow - c["nf"], backs=a_backs, templates=a_tmpl, ids=a_ids, rows=row, drawn=row - c["n"], end=at, code=len(code),
                 native=sum(1 for i in ids if i < c["n"]))
     return writes, patches, info

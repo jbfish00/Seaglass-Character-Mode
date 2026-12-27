@@ -5,10 +5,11 @@
 
 - **[Player guide](docs/PLAYER_GUIDE.md)**: install or update, turn each feature on, and where to find everything in the game
 - **[Everything that changed](docs/changes/README.md)** from the original hack: [moves](docs/changes/MOVES.md) · [abilities](docs/changes/ABILITIES.md) · [Pokémon](docs/changes/POKEMON.md) · [evolutions](docs/changes/EVOLUTIONS.md) · [TMs, tutors and egg moves](docs/changes/TMS_AND_EGG_MOVES.md)
-- **Current release:** `seaglass_cm.bps`; the patched ROM's sha1 is `b9ecf6f3fe8cfff5e678b33b50a4f1aa5aa00053`. Build lines further down this page are a history of older releases.
+- **Current release:** `seaglass_cm.bps`; the patched ROM's sha1 is `c8496e2d6ae24d5b779b99e5d2eec3a8245e5081`. Build lines further down this page are a history of older releases.
 
 <!-- player-docs:end -->
 
+- **2026-12-26, second art round:** the end credits, the Frontier Pass and the cable car show your character too. Ash has Seaglass-style map and battle pictures from Ash Gray, Steven's hair is lighter, and Darach, Lt. Surge and Cynthia have the right hair in every picture.
 - **2026-12-26, one look for every character:** the picture you see when you pick a character is now a Game Boy Color style drawing like Seaglass's own trainers, and the same picture appears on the trainer card, the Hall of Fame and the Elite Four battle intro.
 - **2026-12-25, your character everywhere:** riding, surfing, diving, fishing, field moves and the battle back sprite now show your character too, all drawn in Seaglass's own style (artists in `CREDITS.md`). The patched ROM is now 32 MB.
 - **2026-12-23, new and better character art:** every character you can pick now has a trainer picture and a walking sprite, and the weaker ones were redrawn or replaced (artists in `CREDITS.md`).

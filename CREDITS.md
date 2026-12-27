@@ -310,7 +310,7 @@ afterwards).
 
 - **the R.O.W.E. Character Mode front pictures (https://github.com/jbfish00/ROWE-Character-Mode: Game Freak's own art and fan art by pokeemerald-rogue / Pokabbie, Pokesho, Emerald Enhanced, Wolfang62 and others, named in its CREDITS_CHARACTER_MODE.md)**: Gary, Ritchie, Lucas, Dawn, Bertha, Flint, Lucian, Roark, Gardenia, Crasher Wake, Fantina, Byron, Candice, Volkner, Cyrus, Mars, Saturn, Paul, Hilbert, N, Calem, Serena, Shauna, Elio, Selene, Hau, Gladion, Lusamine, Hop, Bede, Marnie, Penny, Brandon, Greta, Lucy, Noland, Spenser, Dahlia.
 - **Rangi42 and the Polished Crystal contributors (https://github.com/Rangi42/polishedcrystal, `gfx/trainers/`)**: Red, Leaf, Blue, Lorelei, Bruno, Agatha, Koga, Brock, Misty, Lt. Surge, Erika, Sabrina, Blaine, Giovanni, Will, Karen, Janine, Falkner, Bugsy, Whitney, Morty, Chuck, Jasmine, Pryce, Clair, Archer, Ariana, Cynthia, Maylene, Valerie, Kukui, Oak, Elm, Anabel.
-- **the game's own trainer picture, used as it is**: Brendan, May, Steven, Wallace, Sidney, Phoebe, Roxanne, Brawly, Wattson, Flannery, Norman, Winona, Juan, Wally, Maxie, Archie.
+- **the game's own trainer picture, used as it is**: Brendan, May, Wallace, Sidney, Phoebe, Roxanne, Brawly, Wattson, Flannery, Norman, Winona, Juan, Wally, Maxie, Archie.
 - **the artist credited in this file for the character's earlier 64x64 portrait**: Jessie, Aaron, Barry, Ramos, Molayne, Lana (anime), Milo, Rika, Darach.
 - **Game Freak / the project's contributors (https://github.com/Rangi42/polishedcrystal)**: Lance, Lyra, Silver.
 - **Game Freak, from https://play.pokemonshowdown.com/sprites/trainers/ (no fan artist named there)**: Ash, Tate, Liza.
@@ -323,3 +323,5 @@ afterwards).
 - **Character Mode project**: Tobias.
 - **Game Freak (https://github.com/pret/pokeemerald/blob/master/graphics/trainers/front_pics/)**: Tucker.
 <!-- /front pictures 2026-12-26 -->
+
+- **2026-12-26: Steven's hair** is a light silver-blue on every one of his pictures (front, back, map). The drawings are the ones credited above (Nemo622's own front picture, Game Freak's back picture); only the hair shades were changed by this project.

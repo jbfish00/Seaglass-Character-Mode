@@ -5,11 +5,11 @@ Used by verify_artifacts.py. Expected values are LITERALS (the stock player's gr
 import struct
 
 DIVE_TAG, NO_TAG = 0x1115, 0x11FF
-STATE_NAMES = ("foot", "ride", "mach", "surf", "under", "field", "fish", "water")
-FRAMES = dict(ride=27, mach=9, surf=12, under=9, field=5, fish=12, water=9)
-BRENDAN = (0, 63, 1, 2, 111, 3, 137, 191)
-MAY = (89, 91, 90, 92, 112, 93, 138, 192)
-IDS = [(i, k) for k in range(8) for i in (BRENDAN[k], MAY[k])]
+STATE_NAMES = ("foot", "ride", "mach", "surf", "under", "field", "fish", "water", "deco")
+FRAMES = dict(ride=27, mach=9, surf=12, under=9, field=5, fish=12, water=9, deco=1)
+BRENDAN = (0, 63, 1, 2, 111, 3, 137, 191, 193)
+MAY = (89, 91, 90, 92, 112, 93, 138, 192, 194)
+IDS = [(i, k) for k in range(9) for i in (BRENDAN[k], MAY[k])]
 NATIVES = {"Brendan": BRENDAN, "May": MAY}
 
 

@@ -11,7 +11,7 @@ set -u
 [ -z "${BASH_VERSION:-}" ] && exec bash "$0" "$@"
 cd "$(dirname "$0")/../.." || exit 1
 MGBA="${MGBA_HEADLESS:-tools/mgba_src/build/mgba-headless}"
-if grep -q "seaglass" tools/inject_character_mode.py; then G=seaglass; SS=at_8_8.ss; NATIVE=Steven; WANT=14; else G=lazarus; SS=del_end.ss; NATIVE=Serena; WANT=17; fi
+if grep -q "seaglass" tools/inject_character_mode.py; then G=seaglass; SS=at_8_8.ss; NATIVE=Wallace; WANT=14; else G=lazarus; SS=del_end.ss; NATIVE=Serena; WANT=17; fi
 ROM=build/${G}_cm.gba
 [ -x "$MGBA" ] && [ -f "$ROM" ] && [ -f tools/savestates/$SS ] || { echo "need the headless mGBA, $ROM and tools/savestates/$SS"; exit 1; }
 OUT=$(mktemp -d)

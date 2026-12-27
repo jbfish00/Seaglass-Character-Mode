@@ -118,12 +118,56 @@ local function statePal(s)
     end
     return true
 end
+-- Decorating is a sprite of its own in the game, made by CreateObjectGraphicsSprite(id, callback, x, y, subpriority)
+-- (0x0810E6BC, called with 193 / 194 at 0x080F7E8E): a stub far down the stack calls it once, in place of one FlagGet, and leaves the sprite id in the mailbox.
+local CREATE, MAIL, decoId = 0x0810E6BD, nil, nil
+local function decoStub(id)
+    local at = (emu:readRegister("sp") - 0x600) & ~3
+    MAIL = at + 0x40
+    local code = { 0xB500, 0xB082, 0x2000, 0x9000, 0x480A, 0x9001, 0x480A, 0x4684, 0x480A, 0x4686, 0x480A, 0x490B, 0x2278, 0x2328,
+                   0x4760, 0x46C0, 0x4909, 0x6008, 0x2000, 0xB002, 0xBC02, 0x4708 }
+    for i, h in ipairs(code) do emu:write16(at + 2 * (i - 1), h) end
+    -- literals from +0x30: each ldr rX,[pc] below is patched to its own slot
+    local lits, slots = { 0xFFFF, CREATE, (at + 0x20) | 1, id, 0x0, MAIL }, { 4, 6, 8, 10, 11, 16 }
+    local regs = { 0, 0, 0, 0, 1, 1 }
+    for i, k in ipairs(slots) do
+        local pcv = (at + 2 * k + 4) & ~3
+        emu:write32(at + 0x44 + 4 * (i - 1), lits[i])
+        emu:write16(at + 2 * k, 0x4800 | (regs[i] << 8) | ((at + 0x44 + 4 * (i - 1) - pcv) >> 2))
+    end
+    emu:write32(at + 0x44 + 16, 0x0800414D)     -- SpriteCallbackDummy (sprite.c, a bare bx lr)
+    emu:write32(MAIL, 0xFFFFFFFF)
+    return at | 1
+end
 local MOVES, sT0, sI, sBad, sSeen = { "DOWN", "RIGHT", "UP", "LEFT" }, nil, 1, {}, {}
+local decoPending
+if #STATES > 0 then
+    emu:setBreakpoint(function()
+        if not decoPending then return end
+        emu:writeRegister("pc", decoStub(decoPending) & ~1); decoPending = nil
+    end, FLAG_GET)
+end
+local function runDeco(s, dt, f)
+    if dt == 1 then decoPending = s.ids[female and 2 or 1]
+    elseif dt == 12 then
+        decoId = emu:read32(MAIL)
+        emu:screenshot(("%s_state_%s.png"):format(SHOTS, s.name))
+        local real = playerSprite
+        playerSprite = function() return gSprites + (decoId & 63) * SPRITE_SIZE end
+        s.stand, s.pal = stateFrame(s), statePal(s); playerSprite = real
+        H.assertTrue(("deco: the game's own sprite %d, frame %s of the character's own sheet, its palette %s"):format(
+            decoId, tostring(s.stand), tostring(s.pal)), decoId < 64 and s.stand ~= nil and s.pal)
+        sI, sT0 = sI + 1, f
+        if sI > #STATES then H.finish() end
+    end
+    return true
+end
 local function runStates(f)      -- true while it is at work
     if #STATES == 0 then return false end
     if not sT0 then sT0 = f; female = emu:read16(playerObj() + 4) == 89 end
     local s, dt = STATES[sI], f - sT0
     if not s then return false end
+    if s.name == "deco" then return runDeco(s, dt, f) end
     if restart and dt > 1 and s.count < 9 then      -- the engine starts these states with StartSpriteAnim(sprite, 0)
         local b = playerSprite(); restart = false
         emu:write8(b + 0x2A, 0); emu:write8(b + 0x3F, emu:read8(b + 0x3F) | 4)   -- animNum, animBeginning

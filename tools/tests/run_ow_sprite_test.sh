@@ -64,11 +64,11 @@ run may   May   MAY   on 3  "$ROM" PASS
 run paul  Paul  PAUL  on 12 "$ROM" PASS
 run dahlia Dahlia DAHLIA on 12 "$ROM" PASS
 run off   Misty ZZZ   off 3 "$ROM" PASS
-run states_misty  Misty  MISTY  on 10 "$ROM" PASS 1
-run states_lucas  Lucas  LUCAS  on 10 "$ROM" PASS 1
-run states_dahlia Dahlia DAHLIA on 10 "$ROM" PASS 1
+run states_misty  Misty  MISTY  on 11 "$ROM" PASS 1
+run states_lucas  Lucas  LUCAS  on 11 "$ROM" PASS 1
+run states_dahlia Dahlia DAHLIA on 11 "$ROM" PASS 1
 run NEGATIVE_CONTROL_no_hook Misty MISTY on 12 "$NEG" FAIL
-run NEGATIVE_CONTROL_no_hook_states Misty MISTY on 10 "$NEG" FAIL 1
+run NEGATIVE_CONTROL_no_hook_states Misty MISTY on 11 "$NEG" FAIL 1
 WANT=12
 wait
 cat "$OUT"/*.txt
